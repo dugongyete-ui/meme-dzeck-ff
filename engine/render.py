@@ -108,7 +108,7 @@ class Project:
         t = 0.0
         for i, seg in enumerate(self.TL):
             seg["idx"] = i; seg["start"] = round(t * FPS) / FPS
-            if seg["type"] == "game":
+            if seg["type"] in ("game", "split"):
                 s, m, pts = seg["pts"][0][0], [], seg["pts"]
                 while s < pts[-1][0]:
                     m.append(s); s += self.speed_at(pts, s) / FPS
@@ -116,9 +116,9 @@ class Project:
             seg["n"] = round(seg["dur"] * FPS); seg["dur"] = seg["n"] / FPS
             t = seg["start"] + seg["dur"]
         self.total = t
-        self.games = [s for s in self.TL if s["type"] == "game"]
+        self.games = [s for s in self.TL if s["type"] in ("game", "split")]
         self.EV = {k: v / self.srcfps for k, v in self.cfg["EVENTS"].items()}
-        self.FX = {k: [] for k in ("flash", "shake", "punch", "squash", "red", "bars", "spot", "circle", "burst")}
+        self.FX = {k: [] for k in ("flash", "shake", "punch", "squash", "red", "bars", "spot", "circle", "burst", "text")}
         self.STICK = []
         self.build_fx(); self.PREV = {}; self.reader = None; self.cache = {}
 
@@ -147,6 +147,10 @@ class Project:
         for e in self.cfg.get("EFFECTS", []):
             kind, ref, *a = e; t = self.when(ref); kw = a[0] if a else {}
             self.FX[kind].append(dict(t=t, **kw))
+            if kw.get("repeat", 1) > 1:      # burst/flash ritmis: ulang tiap gap dtk (blur beat 171 BPM ~ .35)
+                for r in range(1, kw["repeat"]):
+                    c = {k2: v2 for k2, v2 in kw.items() if k2 not in ("repeat", "gap")}
+                    self.FX[kind].append(dict(t=t + r * kw.get("gap", .35), **c))
         for i, s in enumerate(self.cfg.get("STICKERS", [])):
             s = dict(s); s["t0"] = self.when(s["at"]); s["t1"] = s["t0"] + s.get("dur", 1.5)
             seg = [g for g in self.TL if g["start"] <= s["t0"] + 1e-6][-1]
@@ -244,6 +248,12 @@ class Project:
             fall = smooth(1 - left / .27)
         elif sty == "pop":                     # membesar dari titik di tengah sambil berputar
             p = clamp(u / .2); sx = sy = .06 + .94 * back_out(p, 2.0); ang = -40 * (1 - p) ** 2; al = smooth(left / .2)
+        elif sty == "samping":                # meluncur cepat dari kiri/kanan ala loading referensi
+            p = clamp(u / .18); e = back_out(p, 1.7); side = 1 if px < .5 else -1
+            x = X - side * (1 - e) * (W * .72); sx = .45 + .55 * p
+            sy = 1 + .16 * math.sin(math.pi * p); ang = side * 12 * (1 - e) ** 2; fall = smooth(1 - left / .27)
+        elif sty == "snap":                   # potongan meme: muncul seketika penuh, tanpa pop/fade (ref v4 derp-face)
+            al = 1.0 if left > .06 else smooth(left / .06)
         n = u * FPS; q = clamp((u - .12) / .15)
         burst = 1 + max(0, math.sin(2 * math.pi * u * 1.4 + k)) ** 6
         x += q * burst * (3.6 * math.sin(n * 2.45 + k) + 6 * math.sin(u * 2.7 + k))
@@ -327,6 +337,26 @@ class Project:
             blit(img, e["a"], mid[0], mid[1], .8 * p, .8 * p, e["ang"] - want, al)
         return img
 
+    def text_fx(self, img, t):
+        """teks besar ala ref v4 (\"PEGAL\", \"AKU PERGI\"): hantaman dari atas + getar, keluar smear blur"""
+        if not self.FX["text"]: return img
+        if img.dtype != np.float32: img = img.astype(np.float32)
+        for e in self.FX["text"]:
+            u = t - e["t"]; dur = e.get("dur", 1.2)
+            if not 0 <= u < dur: continue
+            if "card" not in e:
+                e["card"] = text_card(e["lines"], e.get("size", 150), 10)
+            left = dur - u
+            ei = back_out(clamp(u / .15), 2.4)
+            y = H * e.get("y", .17) - (1 - ei) * H * .45
+            sc = 1 + .3 * (1 - ei)
+            wob = 5 * math.sin(u * 32) * math.exp(-u * 5.5)
+            ang = 7 * math.sin(u * 26) * math.exp(-u * 5)
+            al = smooth(u / .05) * smooth(left / .1)
+            prev = (W / 2, y - 150 * (1 - smooth(left / .12)), sc, sc, ang) if left < .12 else None
+            blit(img, e["card"], W / 2 + wob, y, sc, sc, ang, al, prev, 10)
+        return img
+
     # ---------------- jenis adegan
     def title(self, seg, u):
         c = self.cfg["TITLE"]
@@ -364,6 +394,10 @@ class Project:
             for x0 in (80, 150, 1110, 1190): bg[:, x0:x0 + 28] *= .72
             seg["bg"] = bg
         img = seg["bg"].copy()
+        if seg.get("rays"):                    # sunburst merah berputar (ref v4 "SKORP MODE")
+            a0 = np.arctan2(yy - H / 2, xx - W / 2)
+            rays = (np.sin(a0 * 14 + u * 2.4) * .5 + .5) ** 1.5
+            img *= (.72 + .5 * rays)[..., None]
         for j, it in enumerate(seg["items"]):
             v = u - .12 - .18 * j
             if v < 0: continue
@@ -375,8 +409,14 @@ class Project:
             if v < 0: continue
             p = back_out(clamp(v / .22), 2.0)
             blit(img, card, x, y + (1 - p) * 420 + 3 * math.sin(u * 14 + x * .02), 1.0 + .8 * (1 - clamp(v / .22)), clamp(.35 + p, 0, 1.15), 25 * (1 - clamp(v / .22)))
-        v = u - (seg["dur"] - .2)
-        if v > 0 and seg["idx"] + 1 < len(self.TL):
+        v = u - (seg["dur"] - (.35 if seg.get("exit") == "spin" else .2))
+        if v > 0 and seg.get("exit") == "spin" and seg["idx"] + 1 < len(self.TL):
+            # spin-out: kartu berputar mengecil + buram (ref v4 f756-760)
+            k = smooth(v / .35)
+            M = cv2.getRotationMatrix2D((W / 2, H / 2), 38 * k * k, 1 - .58 * k)
+            out = cv2.warpAffine(img, M, (W, H), borderMode=cv2.BORDER_REFLECT)
+            img = cv2.blur(out, (1, 1 + 2 * int(26 * math.sin(math.pi * k))))
+        elif v > 0 and seg["idx"] + 1 < len(self.TL):
             nxt = self.TL[seg["idx"] + 1]; k = smooth(v / .2)
             under = self.src_frame(float(nxt["map"][0])).astype(np.float32) if nxt["type"] == "game" else np.zeros_like(img)
             off = int(H * k * k); out = under.copy()
@@ -402,11 +442,29 @@ class Project:
         if max(h, w) < 600: out = cv2.addWeighted(out, 1.45, cv2.GaussianBlur(out, (0, 0), 2), -.45, 0)
         z = 1.14 - .14 * back_out(u / .25, 1.2) + .045 * u
         out = cv2.warpAffine(out, np.float32([[z, 0, (1 - z) * W / 2], [0, z, (1 - z) * H / 2]]), (W, H), borderMode=cv2.BORDER_REFLECT)
-        return zoom_blur(out, .16 * (1 - smooth(u / .22))).astype(np.float32)
+        out = zoom_blur(out, .16 * (1 - smooth(u / .22))).astype(np.float32)
+        cap = seg.get("caption")
+        if cap:                                 # teks kecil di bawah klip (ref v4 \"suara ziplane\")
+            if "capc" not in seg: seg["capc"] = text_card([cap], 58, 6)
+            d = seg["dur"]
+            blit(out, seg["capc"], W / 2, H * .88, 1, 1, 0, smooth(u / .2) * smooth((d - u) / .25))
+        return out
 
     def frame(self, seg, i):
         u = i / FPS; t = seg["start"] + u; d = seg["dur"]; ty = seg["type"]; idx = seg["idx"]
         if ty == "black": return np.zeros((H, W, 3), np.uint8)
+        if ty == "split":                      # gameplay jalan di atas, klip meme blur di bawah (ref v4 respawn)
+            frac = seg.get("frac", .46); hb = max(2, int(H * frac))
+            img = self.src_frame(float(seg["map"][i])).astype(np.float32)
+            rgba = media_at(seg["file"], seg.get("ss", 0) + u * seg.get("speed", 1.0))
+            rgb = rgba[..., :3]
+            if rgba[..., 3].min() < 250: rgb = (rgb * (rgba[..., 3:] / 255.0)).astype(np.uint8)
+            s = max(W / rgb.shape[1], hb / rgb.shape[0])
+            g = cv2.resize(rgb, (W, hb), interpolation=cv2.INTER_CUBIC)
+            z = 1.0 + .06 * u / max(seg["dur"], .01)
+            g = cv2.warpAffine(g, np.float32([[z, 0, (1 - z) * W / 2], [0, z, (1 - z) * hb / 2]]), (W, hb), borderMode=cv2.BORDER_REFLECT)
+            img[H - hb:] = cv2.GaussianBlur(g, (0, 0), 2.2)
+            img = self.color_fx(img, t)
         if ty == "title": return np.clip(self.title(seg, u), 0, 255).astype(np.uint8)
         nxt = self.TL[idx + 1] if idx + 1 < len(self.TL) else {}
         if ty == "game":
@@ -433,6 +491,7 @@ class Project:
         elif ty == "insert": img = self.color_fx(self.insert(seg, u), t)
         elif ty == "kartu": img = self.color_fx(self.kartu(seg, u), t)
         img = np.ascontiguousarray(img, np.float32)
+        img = self.text_fx(img, t)
         for e in self.FX["burst"]:
             v = t - e["t"]
             if 0 <= v < e["dur"]: img = cv2.GaussianBlur(img, (0, 0), .1 + 7 * (1 - smooth(v / e["dur"])))
@@ -465,6 +524,58 @@ class Project:
             if off > 0:
                 out = self.last(idx - 1).copy(); out[off:] = img[:H - off]
                 img = cv2.blur(out, (1, 1 + 2 * int(22 * (1 - u / .3))))
+        elif kind == "mosaic" and u < .45:
+            # larik pixel-mosaic: blok acak beralih dari adegan lama ke baru (ref v4 f256-266)
+            if "msc" not in seg:
+                rng = np.random.default_rng(7); by, bx = 12, 10
+                seg["msc"] = np.argsort(rng.random(by * bx)); seg["msz"] = (by, bx)
+            prev = self.last(idx - 1)
+            a = 1 - smooth(u / .45); by, bx = seg["msz"]
+            keep = (seg["msc"] < int(by * bx * a)).reshape(by, bx).astype(np.uint8) * 255
+            big = cv2.resize(keep, (W, H), interpolation=cv2.INTER_NEAREST) > 0
+            pix = lambda f: cv2.resize(cv2.resize(f, (W // 9, H // 9), interpolation=cv2.INTER_AREA), (W, H), interpolation=cv2.INTER_NEAREST)
+            old = pix(prev) if a > .02 else prev
+            img = np.where(big[..., None], old, pix(img) if a > .02 else img)
+            img = img + (255 - img) * .28 * a
+        elif kind == "shatter" and u < .62:
+            # sobekan panel merah gelap menutup layar dari tepi, lalu buka ke adegan baru (ref v4 f695-716)
+            if "shr" not in seg:
+                rng = np.random.default_rng(11); tris = []
+                for i in range(30):
+                    pts = np.array([[rng.uniform(-.08, 1.08), rng.uniform(-.08, 1.08)] for _ in range(3)]) * [W, H]
+                    c = pts.mean(0)
+                    entry = min(c[0] / W, c[1] / H, (W - c[0]) / W, (H - c[1]) / H) * (1 + .5 * rng.random())
+                    tris.append((pts.astype(np.int32), entry))
+                seg["shr"] = tris
+            prev = self.last(idx - 1).astype(np.float32)
+            k = clamp(u / .5)
+            out = prev.copy()
+            for pts, entry in seg["shr"]:
+                if entry <= k:
+                    cv2.fillConvexPoly(out, pts, (95, 18, 18))
+            out = out * (1 - .12 * k) + 18 * k
+            a = clamp((u - .5) / .1)
+            img = out * (1 - a) + img.astype(np.float32) * a
+            if .5 <= u < .58: img = img + (255 - img) * .55 * math.exp(-(u - .5) / .05)
+        elif kind == "glitch" and u < .38:
+            # blok glitch putih kelap-kelip pergantian adegan (ref v4 f272-274)
+            if "gli" not in seg:
+                rng = np.random.default_rng(23); seg["gli"] = []
+                for i in range(46):
+                    w = int(rng.uniform(.05, .3) * W); h = int(rng.uniform(.02, .12) * H)
+                    seg["gli"].append((int(rng.uniform(0, W - w)), int(rng.uniform(0, H - h)), w, h, rng.uniform(0, 1)))
+            base = (self.last(idx - 1) if u < .19 else img).astype(np.float32)
+            for x0, y0, w, h, ph in seg["gli"]:
+                if ((u * 24 + ph * 7) % 1.0) < .48:
+                    v = 255.0 if ((u * 24 + ph * 3) % 2.0) < 1.0 else 55.0
+                    base[y0:y0 + h, x0:x0 + w] = v
+            img = base
+        elif kind == "wash" and u < .55:
+            # dip ke putih lalu buka adegan baru (ref v4 ending wash 50%->0)
+            if u < .27:
+                a = smooth(u / .27); img = self.last(idx - 1).astype(np.float32) * (1 - a) + 255 * a
+            else:
+                a = smooth((u - .27) / .28); img = 255 * (1 - a) + img.astype(np.float32) * a
         if idx > 0 and self.TL[idx - 1].get("xout") and u < self.TL[idx - 1]["xout"]:
             a = smooth(u / self.TL[idx - 1]["xout"]); img = self.last(idx - 1) * (1 - a) + img * a
         return img

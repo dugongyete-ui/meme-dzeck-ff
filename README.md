@@ -36,10 +36,11 @@ Ubah config.py lalu render ulang: hapus dulu `video/video-02/build/` (potongan l
 6. `bash build.sh video/video-03`, lalu cek potongan frame dan loudness (rata-rata sekitar -15 dB, puncak di bawah 0).
 
 ## Jenis di config
-Adegan: title, black, game (pts = detik sumber dan kecepatan), insert (GIF/MP4/gambar), freeze (gambar diam), kartu (teks animasi).
-Masuk adegan: tin = zoom/flash/whip; xin = dissolve/red/push/flash; tout = flash/wave; xout = detik.
-Efek: flash, shake, punch, squash, red, bars (gepeng), spot (sorot musuh), circle (lingkaran+panah+perbesaran).
-Stiker: melar, pop, lempar, naik, koin.
+Adegan: title, black, game (pts = detik sumber dan kecepatan), insert (GIF/MP4/gambar, opsi caption="teks bawah"), freeze (gambar diam), kartu (teks animasi; opsi rays=True sunburst berputar, exit="spin" keluar berputar).
+Masuk adegan: tin = zoom/flash/whip; xin = dissolve/red/push/flash/mosaic (blok pixel)/glitch (blok putih kelap-kelip)/shatter (sobekan merah, cocok untuk kartu)/wash (dip ke putih); tout = flash/wave; xout = detik. Adegan split = gameplay atas + klip meme blur bawah (frac = porsi bawah).
+Efek: flash, shake, punch, squash, red, bars (gepeng), spot (sorot musuh), circle (lingkaran+panah+perbesaran), text (teks besar hantaman ala "PEGAL"; opsi lines, size, dur, y).
+Stiker: melar, pop, lempar, naik, koin, samping (meluncur dari sisi terdekat).
+Resep tiap referensi ada di docs/AUDIT-REFERENSI*.md; audit referensi "SKORP MODE" terbaru = docs/AUDIT-REFERENSI-V4.md.
 
 ## Keterbatasan yang jujur
 - Sound dipilih dari nama file; belum pernah didengar oleh pembuat edit. Minta pemilik cek.
