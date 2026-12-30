@@ -53,3 +53,9 @@ jadi tidak diunggah ke repo publik. Taruh sendiri di `bahan/` dan `referensi/` (
 
 ## Font
 Anton, lisensi SIL Open Font License 1.1.
+
+## Sinkronisasi bahan & rotasi
+- Manifest semua bahan ada di `docs/manifest-bahan.json`, ringkasannya di `docs/KATALOG-SINKRON.md`. Perbarui dengan `python3 tools/sinkron_bahan.py`.
+- AI memilih sound dari label `momen` + `deskripsi` (judul asli) + `durasi_detik` di manifest, bukan dari mendengar.
+- Rotasi wajib: utamakan stiker/GIF/sound berlabel `belum-pernah-dipakai` supaya tidak itu-itu saja. Yang sudah dipakai di config video sebelumnya ditandai `sudah-Nx`.
+- Rasio output selalu 4:3 (1280x960). Penyebutan 3:4 hanya untuk file referensi v1 aslinya.
