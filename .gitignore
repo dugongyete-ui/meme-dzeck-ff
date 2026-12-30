@@ -1,0 +1,11 @@
+bahan/
+referensi/
+hasil/
+momen/
+build/
+__pycache__/
+*.mp4
+*.mp3
+*.wav
+*.zip
+.env
