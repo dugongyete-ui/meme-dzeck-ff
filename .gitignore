@@ -6,3 +6,5 @@ __pycache__/
 .env
 video/*/gameplay.mp4
 video/*/build/
+bahan/
+referensi/
