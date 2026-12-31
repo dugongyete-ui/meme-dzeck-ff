@@ -26,3 +26,9 @@ Bicara dengan pemilik dalam Bahasa Indonesia santai. Output 1280x960 30 fps + ve
 - Tanpa watermark/outro pembuat referensi.
 - Stiker di sisi kiri/kanan, teks besar di bawah, banner kill tidak tertutup.
 - Klip reaksi cukup sesekali supaya gameplay tetap terasa.
+
+## Gaya bgas (lihat docs/AUDIT-BGAS-23.md)
+- `tunjuk=[(frame, x, y, "teks")]`: gameplay berhenti, musuh dilingkari. x,y = posisi 0..1; lihat frame-nya dulu.
+- Klip reaksi per suasana ada di `data/mood.json` > `reaksi`: [file, teks, pangkas_bawah]. `pangkas` 0.16 memotong watermark di bawah.
+- Otomatis: kembaran karakter di multi kill, abu-abu saat kena tembak, foto miring sebagai penutup.
+- Teks besar hanya muncul kalau ditulis di `momen`.

@@ -130,7 +130,7 @@ class Project:
         self.total = t
         self.games = [s for s in self.TL if s["type"] in ("game", "split")]
         self.EV = {k: v / self.srcfps for k, v in self.cfg["EVENTS"].items()}
-        self.FX = {k: [] for k in ("flash", "shake", "punch", "squash", "red", "bars", "spot", "circle", "burst", "text")}
+        self.FX = {k: [] for k in ("flash", "shake", "punch", "squash", "red", "bars", "spot", "circle", "burst", "text", "klon", "abu")}
         self.STICK = []
         self.build_fx(); self.PREV = {}; self.reader = None; self.cache = {}
 
@@ -414,10 +414,47 @@ class Project:
             img = cv2.blur(out, (1, 1 + 2 * int(30 * math.sin(math.pi * k))))
         return img
 
+    def klon(self, img, t):
+        """tiga kembaran karakter berjejer, ala referensi bgas"""
+        for e in self.FX["klon"]:
+            v = t - e["t"]; dur = e.get("dur", .55)
+            if 0 <= v < dur:
+                k = back_out(clamp(v / .18), 1.6) * smooth((dur - v) / .15); out = img.copy()
+                x0, x1, y0 = int(W * .30), int(W * .56), int(H * .28)
+                part = img[y0:, x0:x1]; pw = x1 - x0
+                m = np.clip(np.minimum(np.arange(pw), pw - 1 - np.arange(pw)) / 60.0, 0, 1)[None, :, None]
+                for side in (-1, 1):
+                    nx = int(x0 + side * W * .25 * k); a, b = max(0, nx), min(W, nx + pw)
+                    mm = m[:, a - nx:b - nx]
+                    out[y0:, a:b] = (out[y0:, a:b] * (1 - mm) + part[:, a - nx:b - nx] * mm).astype(out.dtype)
+                img = out
+        return img
+
+    def polaroid(self, seg, u):
+        """gambar momen dibekukan jadi foto miring, penutup ala referensi"""
+        if "foto" not in seg:
+            f = self.src_frame(seg["src"]); bg = (cv2.GaussianBlur(f, (0, 0), 14) * .35).astype(np.float32)
+            foto = cv2.copyMakeBorder(cv2.resize(f, (880, 660)), 26, 110, 26, 26, cv2.BORDER_CONSTANT, value=(248, 248, 245))
+            seg["foto"] = np.dstack([foto, np.full(foto.shape[:2], 255)]).astype(np.float32); seg["bgf"] = bg
+            seg["cap"] = text_card([seg["caption"]], 66, 7)
+        img = seg["bgf"].copy(); p = back_out(clamp(u / .35), 1.8)
+        sc = 1.7 - .7 * p; ang = -5 * p + .6 * math.sin(u * 3)
+        blit(img, seg["foto"], W / 2, H / 2, sc, sc, ang)
+        blit(img, seg["cap"], W / 2, H * .815, 1, 1, ang, smooth((u - .35) / .2))
+        return img + (255 - img) * .85 * math.exp(-u / .09)
+
     def insert(self, seg, u):
         rgba = media_at(seg["file"], seg.get("ss", 0) + u * seg.get("speed", 1.0))
         rgb = rgba[..., :3]
         if rgba[..., 3].min() < 250: rgb = (rgb * (rgba[..., 3:] / 255.0)).astype(np.uint8)
+        if "kotak" not in seg:                  # buang bilah polos kiri/kanan, sekali hitung
+            probe = media_at(seg["file"], seg.get("ss", 0) + .3)[..., :3].astype(np.float32)
+            g_hijau = (probe[..., 1] > 180) & (probe[..., 0] < 90) & (probe[..., 2] < 90)
+            isi = np.where((probe.std(axis=(0, 2)) > 9) & (g_hijau.mean(0) < .8))[0]
+            x0, x1 = (int(isi[0]), int(isi[-1]) + 1) if len(isi) else (0, probe.shape[1])
+            if x1 - x0 < probe.shape[1] * .3: x0, x1 = 0, probe.shape[1]
+            seg["kotak"] = (x0, x1, int(probe.shape[0] * (1 - seg.get("pangkas", 0))))
+        x0, x1, y1 = seg["kotak"]; rgb = np.ascontiguousarray(rgb[:y1, x0:x1])
         h, w = rgb.shape[:2]
         def cover(f):
             s = max(W / f.shape[1], H / f.shape[0]); g = cv2.resize(f, (int(math.ceil(f.shape[1] * s)), int(math.ceil(f.shape[0] * s))), interpolation=cv2.INTER_CUBIC)
@@ -469,7 +506,13 @@ class Project:
             if seg.get("tout") == "flash": img = zoom_blur(img, .22 * smooth(1 - (d - u) / .2))
             if seg.get("tout") == "wave" and u > d - .8:
                 v = u - (d - .8); img = (wave(img, smooth(v / .4), v).astype(np.float32) * (1 - .55 * smooth(v / .8))).astype(np.uint8)
+            img = self.klon(img, t)
             img = self.color_fx(img.astype(np.float32), t)
+            for e in self.FX["abu"]:                 # abu-abu saat kena tembak
+                v = t - e["t"]; dur = e.get("dur", 1.0)
+                if 0 <= v < dur:
+                    k = smooth(v / .08) * smooth((dur - v) / .3); gray = img.mean(2, keepdims=True)
+                    img = img * (1 - k) + gray * k * .92
             img = self.circle_fx(img, t)
             if tin == "flash": img = img + (255 - img) * .65 * math.exp(-u / .08)
             if seg.get("tout") == "flash": img = img + (255 - img) * .65 * smooth(1 - (d - u) / .13)
@@ -478,6 +521,7 @@ class Project:
             img = cv2.warpAffine(self.src_frame(seg["src"]), np.float32([[z, 0, (1 - z) * W / 2], [0, z, (1 - z) * H / 2]]), (W, H), borderMode=cv2.BORDER_REFLECT).astype(np.float32)
             img = img * (1 - .2 * smooth(u / .15) * np.clip(R - .5, 0, 1)[..., None])
             img = self.circle_fx(self.color_fx(img, t), t)
+        elif ty == "polaroid": img = self.polaroid(seg, u)
         elif ty == "insert": img = self.color_fx(self.insert(seg, u), t)
         elif ty == "kartu": img = self.color_fx(self.kartu(seg, u), t)
         img = np.ascontiguousarray(img, np.float32)

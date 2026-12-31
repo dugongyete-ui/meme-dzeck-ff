@@ -37,7 +37,7 @@ for s in p.TL:
     if s["type"] == "game": add(game, fade(stretch(s["map"], n), .02, .08), s["start"])
     elif s["type"] == "insert" and s["file"].lower().endswith(".mp4"):
         x = load(asset(s["file"]), s.get("ss", 0), s["dur"])
-        if len(x): x *= min(1.0, .5 / (np.abs(x).max() + 1e-6)); add(clip, fade(x, .02, .1), s["start"])
+        if len(x): x *= min(3.0, .75 / (np.abs(x).max() + 1e-6)); add(clip, fade(x, .02, .1), s["start"])
 duck = np.ones(N, np.float32)
 for name, ref, gain, maxd in p.cfg["SOUNDS"]:
     at = p.when(ref)
@@ -57,7 +57,10 @@ mus = load(asset(M), 0, p.total); mus = np.pad(mus, ((0, max(0, N - len(mus))), 
 rms = lambda x: float(np.sqrt((x[np.abs(x).max(1) > .003] ** 2).mean()))
 mus *= .14 / rms(mus); game *= .085 / rms(game)
 fo = int(2.0 * SR); mus[-fo:] *= np.linspace(1, 0, fo)[:, None]
-mix = mus * duck[:, None] + game + clip * .8 + sfx * .9
+for s in p.TL:                                 # musik & suara game mengalah saat klip reaksi bicara
+    if s["type"] == "insert":
+        i, j = int(s["start"] * SR), int((s["start"] + s["dur"]) * SR); duck[i:j] = np.minimum(duck[i:j], .3); game[i:j] *= .2
+mix = mus * duck[:, None] + game + clip * .9 + sfx * .9
 mix = np.tanh(mix * 1.05) / 1.05
 with wave.open(f"{p.work}/mix.wav", "wb") as f:
     f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())

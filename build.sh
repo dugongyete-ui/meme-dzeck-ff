@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 V="${1:?pakai: bash build.sh video/<nama>}"; NAME="$(basename "$V")"; B="$PWD/$V/build"; export WORK="$B"
 mkdir -p hasil "$B"
-STAMP="$(cat "$V/config.py" engine/*.py data/mood.json | md5sum | cut -c1-12)"
+STAMP="$(cat "$V/config.py" engine/*.py data/*.json | md5sum | cut -c1-12)"
 if [ "$(cat "$B/stamp" 2>/dev/null)" != "$STAMP" ]; then rm -rf "$B"; mkdir -p "$B"; echo "$STAMP" > "$B/stamp"; rm -f "hasil/$NAME"-*; fi
 M="hasil/$NAME-1280x960.mp4"; C="hasil/$NAME-WA-12MB.mp4"
 if [ ! -f "$M" ]; then
@@ -13,7 +13,7 @@ if [ ! -f "$M" ]; then
   case "$OUT" in *SELESAI*) ;; *) echo "Belum selesai, jalankan lagi."; exit 0;; esac
   python3 engine/audio.py "$V"
   ffmpeg -v error -y -f concat -safe 0 -i "$B/list.txt" -i "$B/mix.wav" -map 0:v -map 1:a \
-    -af "volume=1.0dB,alimiter=limit=0.91:level=false" -c:v libx264 -preset veryfast -crf 19 -maxrate 11M -bufsize 16M \
+    -af "volume=2.5dB,alimiter=limit=0.91:level=false" -c:v libx264 -preset veryfast -crf 19 -maxrate 11M -bufsize 16M \
     -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -movflags +faststart -shortest "$B/m.mp4"
   mv "$B/m.mp4" "$M"
   [ -n "${BUDGET:-}" ] && { echo "Master jadi. Jalankan sekali lagi untuk versi WA."; exit 0; }

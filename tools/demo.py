@@ -45,4 +45,14 @@ def suara():
         out.write("\n# Semua file di bahan/sound\n" + "".join(f"- {os.path.basename(p)[:-4]}\n" for p in sorted(glob.glob("bahan/sound/*.mp3"))))
 
 video("efek_masuk", anim.MASUK, "masuk"); video("efek_keluar", anim.KELUAR, "keluar"); katalog(); suara()
+def klip():
+    cells = []
+    for k, v in MOOD["reaksi"].items():
+        for file, teks, _ in v:
+            c = cv2.VideoCapture("bahan/" + file); c.set(1, int(c.get(7) // 2)); ok, x = c.read()
+            if not ok: continue
+            x = cv2.resize(x, (320, 240)); cv2.putText(x, f"{k}: {os.path.basename(file)[:26]}", (4, 16), 0, .45, (0, 255, 255), 1); cells.append(x)
+    while len(cells) % 4: cells.append(np.zeros((240, 320, 3), np.uint8))
+    cv2.imwrite(f"{D}/katalog_klip_reaksi.jpg", np.vstack([np.hstack(cells[i:i + 4]) for i in range(0, len(cells), 4)]))
+klip()
 print("demo selesai")

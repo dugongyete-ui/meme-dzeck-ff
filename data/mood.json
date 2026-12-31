@@ -104,34 +104,94 @@
   ],
   "teks": []
  },
- "reaksi": [
-  [
-   "klip/cat-huh.mp4",
-   0.6,
-   "lho kok udah?",
-   "huh_37bAoRo"
+ "reaksi": {
+  "awal": [
+   [
+    "klip/youtube-deskripsi/Good Job!.mp4",
+    "*gwe",
+    0
+   ],
+   [
+    "klip/cat-huh.mp4",
+    "musuh: hah?",
+    0.16
+   ],
+   [
+    "klip/youtube-komentar/085-mentahan meme bocah teriak Huh.mp4",
+    "*enemy",
+    0
+   ]
   ],
-  [
-   "klip/pug-side-eye.mp4",
-   0.5,
-   "musuh: serius bang?",
-   "bombastic-side-eye"
+  "hebat": [
+   [
+    "klip/youtube-komentar/093-SCENE VIDEO - FUNNY LAUGHT (EDIT).mp4",
+    "*gwe ngetawain",
+    0
+   ],
+   [
+    "klip/youtube-deskripsi/Jewish Laugh  Original Meme Video_360p.mp4",
+    "hehehe",
+    0
+   ],
+   [
+    "klip/youtube-deskripsi/Penguinz0 (cr1tikal) Yeah Baby! That’s what I’ve been waiting for!.mp4",
+    "*gwe",
+    0
+   ],
+   [
+    "klip/youtube-komentar/098-Windah kaget.mp4",
+    "SERIUS??",
+    0
+   ],
+   [
+    "klip/youtube-deskripsi/Oh My God Wow.mp4",
+    "*penonton",
+    0
+   ]
   ],
-  [
-   "klip/spongebob-terrified.mp4",
-   0,
-   "MAMAAAK!!",
-   "aaaaaaaahhh-aaaaaaa"
+  "lawan": [
+   [
+    "klip/youtube-komentar/088-Monyet Bermain laptopkomputer lucu banget guys_360p.mp4",
+    "*enemy lapor cheat",
+    0
+   ],
+   [
+    "klip/youtube-komentar/086-Orang Ketawa Langsung Nangis Meme - Mentahan meme.mp4",
+    "*enemy",
+    0
+   ],
+   [
+    "klip/pug-side-eye.mp4",
+    "musuh: serius bang?",
+    0.16
+   ],
+   [
+    "klip/youtube-komentar/081-Kevin Hart  Meme_720p.mp4",
+    "*enemy",
+    0
+   ],
+   [
+    "klip/youtube-deskripsi/hold up wait a minute meme.mp4",
+    "tunggu dulu...",
+    0
+   ]
   ],
-  [
-   "klip/popeyes-side-eye.mp4",
-   0,
-   "hmm...",
-   "huh-cat"
+  "sakit": [
+   [
+    "klip/spongebob-terrified.mp4",
+    "MAMAAAK!!",
+    0.16
+   ]
+  ],
+  "sedih": [
+   [
+    "klip/youtube-deskripsi/ORANG NANGIS_360p.mp4",
+    "*gwe sekarang",
+    0
+   ]
   ]
- ],
+ },
  "penutup": {
-  "file": "klip/pexels-kucing.mp4",
   "teks": "niatnya jadi legenda...",
   "sound": "spongebob-sad-song"
  }
