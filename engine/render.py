@@ -252,9 +252,17 @@ class Project:
             p = clamp(u / .18); e = back_out(p, 1.7); side = 1 if px < .5 else -1
             x = X - side * (1 - e) * (W * .72); sx = .45 + .55 * p
             sy = 1 + .16 * math.sin(math.pi * p); ang = side * 12 * (1 - e) ** 2; fall = smooth(1 - left / .27)
+        elif sty == "geser":                    # ref v2/v5: meluncur masuk melambat, diam tenang, fade keluar
+            dur = max(st["t1"] - st["t0"], .01)
+            masuk = min(.48, dur * .30); fade = min(.38, dur * .30)
+            p = clamp(u / masuk); e = 1 - (1 - p) ** 3
+            side = 1 if px < .5 else -1
+            x = X - side * (1 - e) * (W * .55); y = Y + 14 * (1 - e) + 3 * math.sin(u * 1.6 + k)
+            sx = sy = .92 + .08 * e; ang = side * 2.5 * (1 - e)
+            al = smooth(u / min(.22, dur * .20)) * smooth(left / fade)
         elif sty == "snap":                   # potongan meme: muncul seketika penuh, tanpa pop/fade (ref v4 derp-face)
             al = 1.0 if left > .06 else smooth(left / .06)
-        n = u * FPS; q = clamp((u - .12) / .15)
+        n = u * FPS; q = 0 if sty == "geser" else clamp((u - .12) / .15)
         burst = 1 + max(0, math.sin(2 * math.pi * u * 1.4 + k)) ** 6
         x += q * burst * (3.6 * math.sin(n * 2.45 + k) + 6 * math.sin(u * 2.7 + k))
         y += q * burst * (3.0 * math.sin(n * 2.83 + 3 * k) + 6 * math.sin(u * 3.4 + 2 * k))

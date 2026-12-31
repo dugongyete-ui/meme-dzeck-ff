@@ -49,3 +49,9 @@ gaya ada di config (TIMELINE/EFFECTS/STICKERS/SOUNDS).
   lewati stiker politik/kata kasar.
 - Bahan sangat banyak (sound/GIF/stiker/klip/overlay): selalu rotasi dari
   docs/manifest-bahan.json, utamakan belum-pernah-dipakai.
+
+## Koleksi bgas
+23 video gameplay FF @inimah.bgas diaudit per frame 2026-12-31
+(docs/AUDIT-BGAS-KOLEKSI.md, file referensi/bgas/). Gaya v2/v4/v5 adalah
+satu keluarga gaya bgas: judul chibi, intervensi rapat, dissolve,
+split-screen caption, inset panah, merah rage, bunyi tiap perubahan besar.

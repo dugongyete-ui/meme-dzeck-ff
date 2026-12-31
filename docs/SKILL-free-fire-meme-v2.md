@@ -89,3 +89,10 @@ bawah + caption kecil, inset foto + panah merah melengkung, stiker chibi
 outline putih pop, label kecil kontekstual (1./2./enemy:), panel tim
 di-zoom saat knock, merah rage penuh luntur ~10 frame, kilat kill selalu
 bareng onset suara. Detail: repo `docs/AUDIT-REFERENSI-V5.md`.
+
+## Koleksi @inimah.bgas (23 video, audit 2026-12-31)
+
+Sumber gaya v2/v4/v5 satu keluarga: judul besar + chibi/inset panah,
+intervensi rapat, dissolve di atas gameplay bergerak, split-screen +
+caption, label kecil, panel tim zoom, merah rage, bunyi di tiap perubahan
+gambar besar, durasi ~50-60 dtk. Detail: repo docs/AUDIT-BGAS-KOLEKSI.md.
