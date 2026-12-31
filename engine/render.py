@@ -468,7 +468,7 @@ class Project:
         if ty == "title": return np.clip(self.title(seg, u), 0, 255).astype(np.uint8)
         nxt = self.TL[idx + 1] if idx + 1 < len(self.TL) else {}
         if ty == "game":
-            img = self.apply_camera(self.src_frame(float(seg["map"][i])), t)
+            img = self.apply_camera(self.src_frame(float(seg["map"][min(i, len(seg["map"]) - 1)])), t)
             for e in self.FX["flash"]:               # buram menumpuk menjelang kill
                 v = t - e["t"]
                 if e.get("pre") and -.2 <= v < .12: img = zoom_blur(img, .13 * (smooth((v + .2) / .2) if v < 0 else smooth(1 - v / .12)))
@@ -515,8 +515,11 @@ class Project:
     def transition(self, seg, img, u):
         kind = seg.get("xin"); idx = seg["idx"]
         if kind == "flash": img = img + (255 - img) * .9 * math.exp(-u / .08)
-        elif kind == "dissolve" and u < .27:
-            a = smooth(u / .27); img = self.last(idx - 1) * (1 - a) + img * a
+        elif kind == "dissolve" and u < .45:
+            # crossfade di atas adegan lama yang TETAP BERGERAK (ref v5), bukan frame beku
+            a = smooth(u / .45)
+            prev = self.frame(self.TL[idx - 1], self.TL[idx - 1]["n"] + int(u * FPS)).astype(np.float32)
+            img = prev * (1 - a) + img * a
         elif kind == "red" and u < .3:
             a = smooth(u / .3); img = (self.last(idx - 1) * np.array([1, .4, .4], np.float32) + [60 * a, 0, 0]) * (1 - a) + img * a
         elif kind == "push" and u < .3:

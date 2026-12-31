@@ -1,4 +1,4 @@
-# Library gaya gabungan (v1 + v2 + v3 + v4)
+# Library gaya gabungan (v1 + v2 + v3 + v4 + v5)
 
 Prinsip pemilik (2026-12-31): referensi baru TIDAK ditiru mentah-mentah dan
 tidak menggantikan gaya lama. Tiap referensi diaudit, resepnya digabungkan ke
@@ -30,6 +30,13 @@ gaya ada di config (TIMELINE/EFFECTS/STICKERS/SOUNDS).
   sunburst spin-out, transisi mosaic/glitch/shatter, split-screen meme,
   caption klip, beat blur ritmis, bunyi di tiap perubahan gambar besar.
   Cocok: gameplay ramai banyak kill, tempo cepat.
+
+- **v5 TRIO APANIH** (AUDIT-REFERENSI-V5.md): intervensi rapat tapi semua
+  mentahan keluar-masuk crossfade/dissolve, split-screen meme separuh bawah
+  + caption, inset foto + panah merah, stiker chibi outline putih, label
+  kecil kontekstual (1./2./enemy:), panel tim di-zoom, merah rage knock.
+  Cocok: trio/squad, gameplay ramai yang mau terasa smooth.
+  Kunci smooth-nya: dissolve di insert, bukan potong kasar.
 
 ## Aturan campuran
 - Satu efek utama per momen; kepadatan dari banyak momen, bukan menumpuk.

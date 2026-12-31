@@ -80,3 +80,12 @@ mencampur gaya yang cocok dengan gameplay-nya. Library lengkap:
 v2 duo brakatak smooth, v3 katalog efek per momen, v4 SKORP MODE intervensi
 rapat + teks hantaman + kartu sunburst). Bahan sangat banyak: selalu rotasi
 dari manifest, utamakan yang belum pernah dipakai.
+
+## Gaya v5 TRIO APANIH (audit 2026-12-31, 1712 frame)
+
+Intervensi rapat seperti v4 tetapi mentahan (stiker/GIF/klip random/sound)
+keluar-masuk crossfade/dissolve sehingga smooth: split-screen meme separuh
+bawah + caption kecil, inset foto + panah merah melengkung, stiker chibi
+outline putih pop, label kecil kontekstual (1./2./enemy:), panel tim
+di-zoom saat knock, merah rage penuh luntur ~10 frame, kilat kill selalu
+bareng onset suara. Detail: repo `docs/AUDIT-REFERENSI-V5.md`.
