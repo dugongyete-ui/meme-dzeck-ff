@@ -1,8 +1,81 @@
 {
- "putih_dtk": 0.6, "judul_dtk": 3.0, "hitam_dtk": 0.5,
- "sebelum": 1.1, "sesudah": 0.9, "sambung_jika_jeda": 1.6,
- "pelan": {"biasa": 0.9, "besar": 0.65}, "cepat_antara": 1.3,
- "reaksi_tiap_dtk": 8.0, "jarak_min_reaksi": 5.0, "dur_klip": [0.9, 1.3],
- "kilat_besar": 0.6, "stiker_jarak": 6.0, "stiker_lebar": [190, 240], "stiker_dur": [1.2, 1.7],
- "kartu_dtk": 1.8
+ "putih_dtk": 0.6,
+ "judul_dtk": 3.0,
+ "hitam_dtk": 0.5,
+ "sebelum": 1.1,
+ "sesudah": 0.9,
+ "sambung_jika_jeda": 1.6,
+ "pelan": {
+  "biasa": 0.9,
+  "besar": 0.65
+ },
+ "cepat_antara": 1.3,
+ "reaksi_tiap_dtk": 8.0,
+ "jarak_min_reaksi": 5.0,
+ "dur_klip": [
+  0.9,
+  1.3
+ ],
+ "kilat_besar": 0.6,
+ "stiker_jarak": 6.0,
+ "stiker_lebar": [
+  190,
+  240
+ ],
+ "stiker_dur": [
+  1.2,
+  1.7
+ ],
+ "kartu_dtk": 1.8,
+ "cepat_awal": 1.35,
+ "cepat_akhir": 1.35,
+ "dur_klip_besar": 1.6,
+ "masuk_klip": [
+  "dissolve",
+  "dissolve",
+  "flash"
+ ],
+ "jeda_potong": 0.45,
+ "klip_di_tengah_setelah": [
+  "multi",
+  "wipe"
+ ],
+ "masuk_gameplay": [
+  "zoom",
+  "flash",
+  "whip"
+ ],
+ "klip_antar_adegan_tiap": 2,
+ "kilat": {
+  "besar": 0.8,
+  "biasa": 0.55
+ },
+ "stiker": {
+  "jarak_dtk": 3.0,
+  "lebar": [
+   300,
+   400
+  ],
+  "dur": [
+   1.1,
+   1.5
+  ]
+ },
+ "kamera_reaksi": {
+  "jenis": [
+   "kill",
+   "multi"
+  ],
+  "jarak_dtk": 6.0,
+  "posisi": [
+   0.5,
+   0.2
+  ],
+  "lebar": 300,
+  "dur": 1.2
+ },
+ "combo": {
+  "jendela": 4.0,
+  "maks": 3
+ }
 }
