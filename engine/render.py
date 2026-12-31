@@ -21,7 +21,16 @@ R = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
 EDGE = np.clip((R - .35) / .95, 0, 1)[..., None].astype(np.float32)
 CENTER = np.clip(1.15 - .35 * R, 0, 1)[..., None].astype(np.float32)
 
+_SLOT_N = {}
 def asset(p):
+    if str(p).startswith("slot:"):      # placeholder bahan: rotasi dari pool
+        import glob as _g
+        kind = p.split(":", 1)[1]
+        pats = {"stiker": "bahan/stiker/*/*", "gif": "bahan/gif/*/*",
+                "klip": "bahan/klip/*.mp4"}.get(kind, "bahan/stiker/*/*")
+        pool = sorted(_g.glob(f"{ROOT}/{pats}"))
+        n = _SLOT_N.get(kind, 0); _SLOT_N[kind] = n + 1
+        return pool[(n * 11 + 5) % len(pool)]
     q = p if os.path.isabs(p) else f"{ROOT}/bahan/{p}"
     if not os.path.exists(q): raise FileNotFoundError(q)
     return q
@@ -155,7 +164,19 @@ class Project:
             s = dict(s); s["t0"] = self.when(s["at"]); s["t1"] = s["t0"] + s.get("dur", 1.5)
             seg = [g for g in self.TL if g["start"] <= s["t0"] + 1e-6][-1]
             if not s.get("over"): s["t1"] = min(s["t1"], seg["start"] + seg["dur"] - .03)
-            s["seed"] = i * 1.7 + .3; s.setdefault("style", "melar"); s.setdefault("w", 390)
+            s["seed"] = i * 1.7 + .3; s.setdefault("w", 390)
+            # PLACEHOLDER: file "slot:stiker"/"slot:gif", style "slot" ->
+            # engine memilih bahan rotasi + efek masuk bergantian, tidak hardcode
+            if str(s.get("file", "")).startswith("slot:"):
+                pool_kind = s["file"].split(":", 1)[1]
+                import glob as _g, hashlib as _h
+                pats = {"stiker": "bahan/stiker/*/*", "gif": "bahan/gif/*/*",
+                        "klip": "bahan/klip/*"}.get(pool_kind, "bahan/stiker/*/*")
+                pool = sorted(_g.glob(pats))
+                off = int(_h.md5((self.cfg.get("NAME", "") + pool_kind).encode()).hexdigest()[:6], 16)
+                s["file"] = pool[(off + i * 7) % len(pool)].replace("bahan/", "", 1)
+            if s.get("style", "slot") == "slot":
+                s["style"] = ["geser", "pop", "naik", "samping", "melar", "lempar"][i % 6]
             media(s["file"])
             if s["style"] == "lempar": self.FX["flash"].append(dict(t=s["t0"] + .07, a=.4)); self.FX["burst"].append(dict(t=s["t0"] + .03, dur=.4))
             if s["style"] == "koin":   self.FX["flash"].append(dict(t=s["t0"] + .33, a=.7)); self.FX["burst"].append(dict(t=s["t0"] + .33, dur=.3))
