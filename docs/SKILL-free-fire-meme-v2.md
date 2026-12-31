@@ -69,3 +69,14 @@ Pengguna menilai hasil gaya v2 pertama masih kurang layak: tidak ada cahaya flas
 - Fade smooth di semua pintu: overlay fade in 0,15-0,2 detik dan fade out 0,25-0,35 detik, layar merah naik-turun alpha bertingkat halus 0,35 detik, segmen fade in/out hitam atau putih 0,15-0,25 detik di pergantian adegan besar.
 - Satu efek utama per momen: jangan menumpuk shake, flash, gepeng, dan overlay di detik yang sama kecuali flash tipis menemani punchline. Beri ruang napas antar punchline supaya tidak berantakan.
 - Semua gerakan memakai easing (smoothstep atau peluruhan eksponensial), tidak ada gerak linear kaku dan tidak ada efek yang menyala-mati mendadak tanpa fade.
+
+## Library gaya gabungan (prinsip pemilik, 2026-12-31)
+
+Referensi baru tidak ditiru mentah-mentah dan tidak menggantikan gaya lama.
+Tiap referensi diaudit frame demi frame, resepnya digabungkan ke engine
+sebagai pilihan gaya (opsi config, bukan hardcode), lalu config per video
+mencampur gaya yang cocok dengan gameplay-nya. Library lengkap:
+`~/workspace/meme-dzeck-ff/docs/GAYA-GABUNGAN.md` (v1 freeze stiker,
+v2 duo brakatak smooth, v3 katalog efek per momen, v4 SKORP MODE intervensi
+rapat + teks hantaman + kartu sunburst). Bahan sangat banyak: selalu rotasi
+dari manifest, utamakan yang belum pernah dipakai.
