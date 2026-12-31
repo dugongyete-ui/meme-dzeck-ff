@@ -138,3 +138,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    subprocess.run(["python3", os.path.join(ROOT, "tools/katalog.py")], cwd=ROOT)

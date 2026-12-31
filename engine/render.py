@@ -335,7 +335,7 @@ class Project:
             u = t - e["t"]; dur = e.get("dur", 1.2)
             if not 0 <= u < dur: continue
             if "card" not in e:
-                e["card"] = text_card(e["lines"], e.get("size", 150), 10)
+                e["card"] = text_card(e["lines"], e.get("size", 150), 10, fill=tuple(e.get("color", (255, 255, 255))))
             left = dur - u
             ei = back_out(clamp(u / .15), 2.4)
             y = H * e.get("y", .17) - (1 - ei) * H * .45
@@ -343,8 +343,8 @@ class Project:
             wob = 5 * math.sin(u * 32) * math.exp(-u * 5.5)
             ang = 7 * math.sin(u * 26) * math.exp(-u * 5)
             al = smooth(u / .05) * smooth(left / .1)
-            prev = (W / 2, y - 150 * (1 - smooth(left / .12)), sc, sc, ang) if left < .12 else None
-            blit(img, e["card"], W / 2 + wob, y, sc, sc, ang, al, prev, 10)
+            prev = (W * e.get("x", .5), y - 150 * (1 - smooth(left / .12)), sc, sc, ang) if left < .12 else None
+            blit(img, e["card"], W * e.get("x", .5) + wob, y, sc, sc, ang, al, prev, 10)
         return img
 
     # ---------------- jenis adegan
@@ -352,21 +352,22 @@ class Project:
         c = self.cfg["TITLE"]
         if "bg" not in c:
             b = self.src_frame(c["bg_src"]).copy()
-            c["bg"] = (cv2.GaussianBlur(b, (0, 0), 3) * .72).astype(np.uint8)
+            c["bg"] = (cv2.GaussianBlur(b, (0, 0), c.get("blur", 3)) * .72).astype(np.uint8)
             c["main"] = text_card(c["text"], c.get("size", 150), 10); c["sub"] = text_card([c["sub_text"]], 54, 5)
         d = seg["dur"]; z = 1.03 + .07 * smooth(u / d)
         img = cv2.warpAffine(c["bg"], np.float32([[z, 0, (1 - z) * W / 2], [0, z, (1 - z) * H / 2]]), (W, H)).astype(np.float32)
         for j, it in enumerate(c["items"]):
-            v = u - it.get("delay", .1 * j)
+            v = u - c.get("putih", 0) - it.get("delay", .1 * j)
             if v < 0: continue
             p = back_out(clamp(v / .3), 2.2); n = v * FPS
             card = make_card(media_at(it["file"], v), it["w"])
             blit(img, card, it["pos"][0] * W + 4 * math.sin(n * 2.45 + j), it["pos"][1] * H + (1 - p) * 260 + 4 * math.sin(n * 2.8 + j),
                  p, p, it.get("ang", 0) + 1.5 * math.sin(n * 2.1 + j), smooth(v / .12))
-        p = smooth((u - .15) / .6)
+        p = smooth((u - c.get("putih", 0)) / .3)
         blit(img, c["main"], W / 2, H * .76 + (1 - p) * 300)
         blit(img, c["sub"], W / 2, H * .935 + (1 - p) * 320)
-        return img + (255 - img) * (1 - smooth(u / .8))
+        hold = c.get("putih", 0)
+        return img + (255 - img) * (1 - smooth((u - hold) / .25 if hold else u / .8))
 
     def kartu(self, seg, u):
         """kartu teks: huruf masuk satu-satu, maskot menyusul, keluar meluncur turun"""

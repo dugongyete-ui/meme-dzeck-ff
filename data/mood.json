@@ -8,7 +8,13 @@
    "stiker/indo/stiker-indo-028.jpg",
    "stiker/indo/stiker-indo-031.jpg",
    "stiker/lama/CS-GO__Ngeri_Juga_Lo_Kids.jpeg",
-   "stiker/spongebob/stiker-spongebob-035.jpg"
+   "stiker/spongebob/stiker-spongebob-035.jpg",
+   "stiker/indo/stiker-indo-004.jpg",
+   "stiker/indo/stiker-indo-024.jpg",
+   "stiker/spongebob/stiker-spongebob-043.jpg",
+   "stiker/spongebob/stiker-spongebob-042.jpg",
+   "gif/gif-indo/gif-indo-017.gif",
+   "stiker/spongebob/stiker-spongebob-029.jpg"
   ],
   "sound": [
    "bonk-meme",
@@ -25,7 +31,12 @@
    "stiker/spongebob/stiker-spongebob-036.jpg",
    "stiker/spongebob/stiker-spongebob-034.jpg",
    "stiker/lama/apakah-saya-peduli.jpg",
-   "stiker/wa/stiker-wa-018.jpg"
+   "stiker/wa/stiker-wa-018.jpg",
+   "gif/gif-spongebob/gif-spongebob-015.gif",
+   "gif/gif-spongebob/gif-spongebob-017.gif",
+   "stiker/spongebob/stiker-spongebob-024.jpg",
+   "stiker/indo/stiker-indo-026.jpg",
+   "stiker/wa/stiker-wa-035.jpg"
   ],
   "sound": [
    "kerja-bagus-ff",
@@ -39,7 +50,11 @@
    "gif/gif-spongebob/gif-spongebob-014.gif",
    "stiker/spongebob/stiker-spongebob-029.jpg",
    "stiker/spongebob/stiker-spongebob-041.jpg",
-   "stiker/wa/stiker-wa-018.jpg"
+   "stiker/wa/stiker-wa-018.jpg",
+   "gif/gif-spongebob/gif-spongebob-003.gif",
+   "stiker/spongebob/stiker-spongebob-018.jpg",
+   "stiker/indo/stiker-indo-012.jpg",
+   "gif/gif-indo/gif-indo-032.gif"
   ],
   "sound": [
    "vine-boom",
@@ -56,7 +71,10 @@
    "gif/gif-indo/gif-indo-037.gif",
    "gif/gif-spongebob/gif-spongebob-014.gif",
    "stiker/spongebob/stiker-spongebob-041.jpg",
-   "stiker/indo/stiker-indo-029.jpg"
+   "stiker/indo/stiker-indo-029.jpg",
+   "stiker/wa/stiker-wa-037.jpg",
+   "stiker/spongebob/stiker-spongebob-018.jpg",
+   "gif/gif-spongebob/gif-spongebob-026.gif"
   ],
   "sound": [
    "confetti-pop-sound",
@@ -73,7 +91,11 @@
   "stiker": [
    "gif/gif-spongebob/gif-spongebob-006.gif",
    "stiker/spongebob/stiker-spongebob-040.jpg",
-   "stiker/indo/stiker-indo-039.jpg"
+   "stiker/indo/stiker-indo-039.jpg",
+   "gif/gif-spongebob/gif-spongebob-008.gif",
+   "stiker/spongebob/stiker-spongebob-026.jpg",
+   "stiker/wa/stiker-wa-033.jpg",
+   "gif/gif-indo/gif-indo-029.gif"
   ],
   "sound": [
    "aduhh",
@@ -120,17 +142,17 @@
     "klip/youtube-komentar/085-mentahan meme bocah teriak Huh.mp4",
     "*enemy",
     0
+   ],
+   [
+    "klip/youtube-deskripsi/Pewdiepie hmmm_360p.mp4",
+    "hmmm",
+    0
    ]
   ],
   "hebat": [
    [
     "klip/youtube-komentar/093-SCENE VIDEO - FUNNY LAUGHT (EDIT).mp4",
     "*gwe ngetawain",
-    0
-   ],
-   [
-    "klip/youtube-deskripsi/Jewish Laugh  Original Meme Video_360p.mp4",
-    "hehehe",
     0
    ],
    [
@@ -146,6 +168,21 @@
    [
     "klip/youtube-deskripsi/Oh My God Wow.mp4",
     "*penonton",
+    0
+   ],
+   [
+    "klip/youtube-deskripsi/mutahar laugh in hd 60 frames per second_360p.mp4",
+    "*gwe",
+    0
+   ],
+   [
+    "klip/youtube-komentar/076-Plankton yess.mp4",
+    "YESS!!",
+    0
+   ],
+   [
+    "klip/youtube-komentar/086-Orang Ketawa Langsung Nangis Meme - Mentahan meme.mp4",
+    "*gwe",
     0
    ]
   ],
@@ -174,6 +211,26 @@
     "klip/youtube-deskripsi/hold up wait a minute meme.mp4",
     "tunggu dulu...",
     0
+   ],
+   [
+    "klip/popeyes-side-eye.mp4",
+    "*enemy",
+    0.16
+   ],
+   [
+    "klip/shrek-side-eye.mp4",
+    "musuh: oh...",
+    0.16
+   ],
+   [
+    "klip/nick-young-confused.mp4",
+    "musuh: ???",
+    0.16
+   ],
+   [
+    "klip/youtube-komentar/082-What meme.mp4",
+    "*enemy",
+    0
    ]
   ],
   "sakit": [
@@ -181,6 +238,16 @@
     "klip/spongebob-terrified.mp4",
     "MAMAAAK!!",
     0.16
+   ],
+   [
+    "klip/home-alone-scream.mp4",
+    "AAAA",
+    0.16
+   ],
+   [
+    "klip/youtube-deskripsi/ORANG NANGIS_360p.mp4",
+    "sakit bang",
+    0
    ]
   ],
   "sedih": [
@@ -193,6 +260,12 @@
  },
  "penutup": {
   "teks": "niatnya jadi legenda...",
-  "sound": "spongebob-sad-song"
+  "sound": "spongebob-sad-song",
+  "teks_lain": [
+   "niatnya jadi legenda...",
+   "kondisi mental:",
+   "besok aja lah",
+   "gg, mimir dulu"
+  ]
  }
 }

@@ -22,8 +22,10 @@ def puncak(file, dur):
     e = np.convolve(np.abs(x[::80]), np.ones(n // 80), "valid")
     return round(max(0, int(np.argmax(e > e.max() * .8)) * .01 - .05), 2)
 
-def buat(momen, judul, sub="", seed=1, fps=30, musik="musik/musik-background-QKThr.mp3", sebelum=1.0, sesudah=1.0, mood=None, tunjuk=()):
+def buat(momen, judul, sub="", seed=1, fps=30, musik="musik/musik-background-QKThr.mp3", sebelum=None, sesudah=None, mood=None, tunjuk=(), gaya=None):
     M = json.load(open(mood or f"{ROOT}/data/mood.json")); rnd = random.Random(seed); pilih = Gilir(rnd)
+    G = json.load(open(gaya or f"{ROOT}/data/gaya.json"))
+    sebelum = G["sebelum"] if sebelum is None else sebelum; sesudah = G["sesudah"] if sesudah is None else sesudah
     momen = sorted((list(m) + [None])[:3] for m in momen)
     EV = {f"m{i}": m[0] for i, m in enumerate(momen)}
     grup = []                                   # momen berdekatan jadi satu adegan
@@ -31,17 +33,17 @@ def buat(momen, judul, sub="", seed=1, fps=30, musik="musik/musik-background-QKT
         t = f / fps
         if grup and t - sebelum <= grup[-1][-1][1] + sesudah + .6: grup[-1].append((i, t, jenis))
         else: grup.append([(i, t, jenis)])
-    TL = [dict(type="title", name="judul", dur=2.2)]
+    TL = [dict(type="title", name="judul", dur=G["judul_dtk"]), dict(type="black", name="jeda", dur=G["hitam_dtk"])]
     FX, ST, SND = [], [], [("vine-boom", "seg:judul+0.16", .9, 1.2)]
     ujung = 0.0; nr = nt = 0
     for g, isi in enumerate(grup):
-        a = max(ujung, isi[0][1] - sebelum); pts = [(a, 1.2)]
+        a = max(ujung, isi[0][1] - sebelum); pts = [(a, G["cepat_awal"])]
         for _, t, jenis in isi:
-            pelan = .6 if jenis in ("multi", "wipe", "mati") else .8
+            pelan = G["pelan"]["besar" if jenis in ("multi", "wipe", "mati") else "biasa"]
             for x, v in ((t - .35, 1.0), (t, pelan), (t + .5, 1.1)):
                 if x > pts[-1][0] + .05: pts.append((x, v))
         b = isi[-1][1] + sesudah
-        if b > pts[-1][0] + .05: pts.append((b, 1.15))
+        if b > pts[-1][0] + .05: pts.append((b, G["cepat_akhir"]))
         ujung = b
         potong = [(f / fps, x, y, teks) for f, x, y, teks in tunjuk if a + .1 < f / fps < b - .1]
         for n, (tt, x, y, teks) in enumerate(potong):       # berhenti sejenak, lingkari musuh
@@ -52,19 +54,26 @@ def buat(momen, judul, sub="", seed=1, fps=30, musik="musik/musik-background-QKT
             FX.append(("circle", f"seg:t{nt}+0.08", dict(x=x, y=y, dur=.92, bx=.78 if x < .55 else .22, by=.3)))
             FX.append(("text", f"seg:t{nt}+0.12", dict(lines=[teks], size=110, dur=.85, y=.8)))
             SND.append((["bonk-meme", "huh_37bAoRo"][nt % 2], f"seg:t{nt}+0.1", .9, .8)); nt += 1
-        TL.append(dict(type="game", name=f"g{g}", pts=pts, tin=["zoom", "whip", "flash"][g % 3]))
-        if g < len(grup) - 1:                               # klip reaksi sesuai suasana momen terakhir
-            jenis = {j for *_, j in isi}
-            mood_r = "sakit" if "sakit" in jenis else "hebat" if jenis & {"multi", "wipe"} else ("awal" if g < 2 else "lawan")
-            if g < 3 or jenis & {"multi", "wipe", "sakit"} or g % 2:
-                file, cap, pangkas = pilih("r" + mood_r, [tuple(r) for r in M["reaksi"][mood_r]])
-                dur = 1.3 if mood_r == "hebat" else 1.0
-                TL.append(dict(type="insert", name=f"r{nr}", file=file, ss=puncak(file, dur), dur=dur, caption=cap, pangkas=pangkas,
-                               xin=["glitch", None, "mosaic", "flash", None][nr % 5])); nr += 1
+        def klip(jenis_set):
+            nonlocal nr
+            r = "sakit" if "sakit" in jenis_set else "hebat" if jenis_set & {"multi", "wipe"} else ("awal" if g < 2 else "lawan")
+            file, cap, pangkas = pilih("r" + r, [tuple(x) for x in M["reaksi"][r]])
+            dur = G["dur_klip_besar"] if r == "hebat" else round(rnd.uniform(*G["dur_klip"]), 2)
+            TL.append(dict(type="insert", name=f"r{nr}", file=file, ss=puncak(file, dur), dur=dur, caption=cap, pangkas=pangkas,
+                           xin=G["masuk_klip"][nr % len(G["masuk_klip"])])); nr += 1
+        bagian = 0; sisa = pts                               # potong di tengah adegan panjang: kill besar -> reaksi -> lanjut
+        for k, (_, t, jenis) in enumerate(isi[:-1]):
+            c = t + G["jeda_potong"]
+            if jenis not in G["klip_di_tengah_setelah"] or isi[k + 1][1] - c < .5 or c - sisa[0][0] < .6: continue
+            kiri = [q for q in sisa if q[0] < c - .05] + [(c, 1.0)]
+            TL.append(dict(type="game", name=f"g{g}b{bagian}", pts=kiri, tin=pilih("tin", G["masuk_gameplay"])))
+            klip({jenis}); sisa = [(c, 1.0)] + [q for q in sisa if q[0] > c + .05]; bagian += 1
+        TL.append(dict(type="game", name=f"g{g}", pts=sisa, tin=pilih("tin", G["masuk_gameplay"])))
+        if g < len(grup) - 1 and (g % G["klip_antar_adegan_tiap"] == 0 or {j for *_, j in isi} & {"wipe", "sakit"}): klip({j for *_, j in isi})
     mati = next((f / fps for f, j, _ in reversed(momen) if j == "mati"), momen[-1][0] / fps)
-    akhir = M["penutup"]
+    akhir = dict(M["penutup"]); akhir["teks"] = rnd.choice(akhir.get("teks_lain") or [akhir["teks"]])
     TL.append(dict(type="polaroid", name="foto", src=mati, dur=2.0, caption=akhir["teks"]))
-    file, cap, _ = M["reaksi"]["sedih"][0]
+    file, cap, _ = rnd.choice(M["reaksi"]["sedih"])
     TL.append(dict(type="insert", name="tamat", file=file, ss=puncak(file, 1.8), dur=1.8, caption=cap, xin="dissolve", fadeout=.5))
     SND.append((akhir["sound"], "seg:foto", .7, 2.0))
     sisi = 0; akhir_stiker = -99
@@ -73,17 +82,32 @@ def buat(momen, judul, sub="", seed=1, fps=30, musik="musik/musik-background-QKT
         if jenis in ("sakit", "mati"):
             FX += [("abu" if jenis == "sakit" else "red", ev, dict(dur=1.1) if jenis == "sakit" else dict(a=.65, tau=.5)), ("shake", ev, dict(amp=24, dur=.5))]
         else:
-            FX += [("flash", ev, dict(a=.95 if besar else .75, pre=True)), ("shake", ev, dict(amp=32 if besar else 18)),
+            FX += [("flash", ev, dict(a=G["kilat"]["besar" if besar else "biasa"], pre=True)), ("shake", ev, dict(amp=32 if besar else 18)),
                    ("punch", ev, dict(z=.4 if besar else .22, x=.5, y=.45, hold=.2, out=.45))]
             if besar: FX.append(("squash", ev, dict(a=.18)))
             if jenis == "multi": FX.append(("klon", ev + "+0.3", dict(dur=.6)))
         SND.append((pilih(jenis + "s", m["sound"]), ev, 1.1 if besar else .9, 1.2))
         if teks:                                            # teks besar hanya kalau diminta
             FX.append(("text", ev + "+0.15", dict(lines=[teks], size=150, dur=.9, y=.78)))
-        if m["stiker"] and jenis in ("knock", "kill") and t - akhir_stiker > 6:
+        if m["stiker"] and jenis in ("knock", "kill") and t - akhir_stiker > G["stiker"]["jarak_dtk"]:
             sisi ^= 1; akhir_stiker = t
-            ST.append(dict(at=ev + "+0.15", file=pilih(jenis, m["stiker"]), pos=(.24 if sisi else .74, .52), w=270, dur=1.4,
+            ST.append(dict(at=ev + "+0.15", file=pilih(jenis, m["stiker"]), pos=(.24 if sisi else .74, .52), w=rnd.randint(*G["stiker"]["lebar"]), dur=round(rnd.uniform(*G["stiker"]["dur"]), 2),
                            masuk=pilih("in", anim.MASUK), keluar=pilih("out", anim.KELUAR)))
+    K = G["kamera_reaksi"]; kam = -99; muka = [r for k in ("lawan", "hebat") for r in M["reaksi"][k]]
+    dipakai = {e["file"] for e in TL if e["type"] == "insert"}
+    for i, (f, jenis, _) in enumerate(momen):            # kamera reaksi kecil ala ref 20
+        if jenis in K["jenis"] and f / fps - kam > K["jarak_dtk"] and not any(x["at"].startswith(f"ev:m{i}+") for x in ST):
+            kam = f / fps
+            ST.append(dict(at=f"ev:m{i}+0.2", file=pilih("kam", [r[0] for r in muka if r[0] not in dipakai] or [r[0] for r in muka]),
+                           pos=tuple(K["posisi"]), w=K["lebar"], dur=K["dur"], masuk="pop", keluar="kecil"))
+    combo = 0; lalu = -99                               # hitung beruntun ala ref 23: 2X, 3X COMBO
+    warna = [(80, 230, 80), (255, 215, 0), (255, 60, 50)]
+    for i, (f, jenis, teks) in enumerate(momen):
+        if jenis in ("sakit", "mati"): combo = 0; continue
+        combo = combo + 1 if f / fps - lalu <= G["combo"]["jendela"] and combo < G["combo"]["maks"] else 1; lalu = f / fps
+        if combo >= 2:
+            FX.append(("text", f"ev:m{i}+0.25", dict(lines=[f"{combo}X", "COMBO"], size=90, dur=.9, x=.82, y=.42, color=warna[min(combo - 2, 2)])))
+            SND.append(("ding-sound-effect_1", f"ev:m{i}+0.25", .5, .8))
     J = M["judul"]["stiker"]; a, b = rnd.sample(J, 2)
     TITLE = dict(bg_src=next((f / fps for f, j, _ in momen if j == "multi"), momen[0][0] / fps), text=judul, size=150, sub_text=sub,
                  items=[dict(file=a, pos=(.22, .30), w=340, ang=-8, delay=.12), dict(file=b, pos=(.78, .28), w=340, ang=8, delay=.24),
