@@ -1,0 +1,138 @@
+{
+ "knock": {
+  "stiker": [
+   "stiker/indo/stiker-indo-003.jpg",
+   "stiker/lama/05bbbd83-39b4-4537-9e4c-6d3a72cb6840.jpeg",
+   "stiker/lama/f83651b1-a2ea-49fa-b36f-4783ef68c1d6.jpeg",
+   "stiker/lama/e291fd10-2724-449b-8b52-ee79c09b40a4.jpeg",
+   "stiker/indo/stiker-indo-028.jpg",
+   "stiker/indo/stiker-indo-031.jpg",
+   "stiker/lama/CS-GO__Ngeri_Juga_Lo_Kids.jpeg",
+   "stiker/spongebob/stiker-spongebob-035.jpg"
+  ],
+  "sound": [
+   "bonk-meme",
+   "chuaks",
+   "bonk_7zPAD7C",
+   "anime-wow-sound-effect",
+   "hiyakkk"
+  ],
+  "teks": []
+ },
+ "kill": {
+  "stiker": [
+   "stiker/lama/apa-coba.jpg",
+   "stiker/spongebob/stiker-spongebob-036.jpg",
+   "stiker/spongebob/stiker-spongebob-034.jpg",
+   "stiker/lama/apakah-saya-peduli.jpg",
+   "stiker/wa/stiker-wa-018.jpg"
+  ],
+  "sound": [
+   "kerja-bagus-ff",
+   "omg-wow",
+   "vine-boom"
+  ],
+  "teks": []
+ },
+ "multi": {
+  "stiker": [
+   "gif/gif-spongebob/gif-spongebob-014.gif",
+   "stiker/spongebob/stiker-spongebob-029.jpg",
+   "stiker/spongebob/stiker-spongebob-041.jpg",
+   "stiker/wa/stiker-wa-018.jpg"
+  ],
+  "sound": [
+   "vine-boom",
+   "tadaaa",
+   "mantap",
+   "mlg-airhorn"
+  ],
+  "teks": [
+   "MAKIN GACOR"
+  ]
+ },
+ "wipe": {
+  "stiker": [
+   "gif/gif-indo/gif-indo-037.gif",
+   "gif/gif-spongebob/gif-spongebob-014.gif",
+   "stiker/spongebob/stiker-spongebob-041.jpg",
+   "stiker/indo/stiker-indo-029.jpg"
+  ],
+  "sound": [
+   "confetti-pop-sound",
+   "children-yey-sfx",
+   "vine-boom"
+  ],
+  "teks": [
+   "SATU TIM PULANG",
+   "DIBORONG",
+   "HABIS SEMUA"
+  ]
+ },
+ "sakit": {
+  "stiker": [
+   "gif/gif-spongebob/gif-spongebob-006.gif",
+   "stiker/spongebob/stiker-spongebob-040.jpg",
+   "stiker/indo/stiker-indo-039.jpg"
+  ],
+  "sound": [
+   "aduhh",
+   "aaaaaaaahhh-aaaaaaa"
+  ],
+  "teks": [
+   "ADUH!"
+  ]
+ },
+ "mati": {
+  "stiker": [],
+  "sound": [
+   "bo-womp"
+  ],
+  "teks": [
+   "YAH..."
+  ]
+ },
+ "judul": {
+  "stiker": [
+   "stiker/lama/e291fd10-2724-449b-8b52-ee79c09b40a4.jpeg",
+   "stiker/indo/stiker-indo-029.jpg",
+   "stiker/spongebob/stiker-spongebob-029.jpg",
+   "gif/gif-spongebob/gif-spongebob-014.gif"
+  ],
+  "sound": [
+   "vine-boom"
+  ],
+  "teks": []
+ },
+ "reaksi": [
+  [
+   "klip/cat-huh.mp4",
+   0.6,
+   "lho kok udah?",
+   "huh_37bAoRo"
+  ],
+  [
+   "klip/pug-side-eye.mp4",
+   0.5,
+   "musuh: serius bang?",
+   "bombastic-side-eye"
+  ],
+  [
+   "klip/spongebob-terrified.mp4",
+   0,
+   "MAMAAAK!!",
+   "aaaaaaaahhh-aaaaaaa"
+  ],
+  [
+   "klip/popeyes-side-eye.mp4",
+   0,
+   "hmm...",
+   "huh-cat"
+  ]
+ ],
+ "penutup": {
+  "file": "klip/pexels-kucing.mp4",
+  "teks": "niatnya jadi legenda...",
+  "sound": "spongebob-sad-song"
+ }
+}

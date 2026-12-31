@@ -6,6 +6,7 @@
 import os, sys, math, glob, subprocess, time, runpy, json
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
+import anim
 
 ENGINE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(ENGINE)
@@ -65,10 +66,12 @@ def make_card(rgba, w):
     h = max(2, int(round(rgba.shape[0] * w / rgba.shape[1])))
     if h > H * .62: h = int(H * .62); w = int(round(rgba.shape[1] * h / rgba.shape[0]))
     im = cv2.resize(rgba, (w, h), interpolation=cv2.INTER_CUBIC).astype(np.float32)
+    if rgba[..., 3].min() > 250:                       # bingkai putih ala stiker
+        im = cv2.copyMakeBorder(im, 10, 10, 10, 10, cv2.BORDER_CONSTANT, value=(255, 255, 255, 255)); h, w = im.shape[:2]; rgba = im
     pad = 34; cw, ch = w + 2 * pad, h + 2 * pad
     a = np.zeros((ch, cw), np.float32)
     if rgba[..., 3].min() > 250:                       # foto kotak: sudut tumpul + bayangan
-        m = Image.new("L", (cw, ch), 0); ImageDraw.Draw(m).rounded_rectangle([pad, pad, pad + w - 1, pad + h - 1], 8, fill=255)
+        m = Image.new("L", (cw, ch), 0); ImageDraw.Draw(m).rounded_rectangle([pad, pad, pad + w - 1, pad + h - 1], 22, fill=255)
         a = np.asarray(m, np.float32) / 255
     else:
         a[pad:pad + h, pad:pad + w] = im[..., 3] / 255
@@ -175,11 +178,10 @@ class Project:
                 pool = sorted(_g.glob(pats))
                 off = int(_h.md5((self.cfg.get("NAME", "") + pool_kind).encode()).hexdigest()[:6], 16)
                 s["file"] = pool[(off + i * 7) % len(pool)].replace("bahan/", "", 1)
-            if s.get("style", "slot") == "slot":
-                s["style"] = ["geser", "pop", "naik", "samping", "melar", "lempar"][i % 6]
+            seq = list(anim.MASUK), list(anim.KELUAR)
+            s.setdefault("masuk", seq[0][i % len(seq[0])]); s.setdefault("keluar", seq[1][i % len(seq[1])])
             media(s["file"])
-            if s["style"] == "lempar": self.FX["flash"].append(dict(t=s["t0"] + .07, a=.4)); self.FX["burst"].append(dict(t=s["t0"] + .03, dur=.4))
-            if s["style"] == "koin":   self.FX["flash"].append(dict(t=s["t0"] + .33, a=.7)); self.FX["burst"].append(dict(t=s["t0"] + .33, dur=.3))
+            if s["masuk"] == "hantam": self.FX["flash"].append(dict(t=s["t0"] + .1, a=.35))
             self.STICK.append(s)
 
     # ---------------- gameplay
@@ -248,48 +250,7 @@ class Project:
         return (acc / n).astype(np.uint8)
 
     # ---------------- stiker
-    def stick_state(self, st, t):
-        u = t - st["t0"]; left = st["t1"] - t; px, py = st["pos"]; sty = st["style"]; k = st["seed"]
-        X, Y = px * W, py * H; x, y, sx, sy, ang, al, fall = X, Y, 1.0, 1.0, 0.0, 1.0, 0.0
-        if sty == "melar":
-            p = clamp(u / .15); sx = .28 + .72 * back_out(p, 1.9); sy = 1.06 - .06 * p; al = smooth(u / .04) * smooth(left / .25)
-        elif sty == "lempar":
-            p = clamp(u / .22); e = back_out(p, 1.5); y = H + 260 + (Y - H - 260) * e; x = X - 120 * (1 - e)
-            ang = 55 * (1 - p) ** 2 - 7 * math.sin(math.pi * p); sx = .55 + .45 * p; sy = 1 + .25 * math.sin(math.pi * p); fall = smooth(1 - left / .27)
-        elif sty == "naik":
-            p = clamp(u / .27); e = back_out(p, 2.4); y = H + 220 + (Y - H - 220) * e
-            sy = 1 + .35 * math.sin(math.pi * p); sx = 1 - .14 * math.sin(math.pi * p)
-            ang = 9 * math.exp(-u * 1.3) * math.sin(u * 8) + 2.2 * math.sin(u * 2.6 + k); fall = smooth(1 - left / .3)
-        elif sty == "koin":
-            if u < .33:
-                p = u / .33; x = W + 180 + (W * .66 - W - 180) * smooth(p); y = H * .26 - 40 * math.sin(math.pi * p)
-                sc = .34 + .2 * p; sx = sc * max(.16, abs(math.cos(p * 3 * math.pi))); sy = sc; ang = -35 + 70 * p
-            else:
-                p = clamp((u - .33) / .22); sx = sy = .6 + .4 * back_out(p, 2.6); x += 16 * math.exp(-(u - .33) * 9) * math.sin(u * 75)
-            fall = smooth(1 - left / .27)
-        elif sty == "pop":                     # membesar dari titik di tengah sambil berputar
-            p = clamp(u / .2); sx = sy = .06 + .94 * back_out(p, 2.0); ang = -40 * (1 - p) ** 2; al = smooth(left / .2)
-        elif sty == "samping":                # meluncur cepat dari kiri/kanan ala loading referensi
-            p = clamp(u / .18); e = back_out(p, 1.7); side = 1 if px < .5 else -1
-            x = X - side * (1 - e) * (W * .72); sx = .45 + .55 * p
-            sy = 1 + .16 * math.sin(math.pi * p); ang = side * 12 * (1 - e) ** 2; fall = smooth(1 - left / .27)
-        elif sty == "geser":                    # ref v2/v5: meluncur masuk melambat, diam tenang, fade keluar
-            dur = max(st["t1"] - st["t0"], .01)
-            masuk = min(.48, dur * .30); fade = min(.38, dur * .30)
-            p = clamp(u / masuk); e = 1 - (1 - p) ** 3
-            side = 1 if px < .5 else -1
-            x = X - side * (1 - e) * (W * .55); y = Y + 14 * (1 - e) + 3 * math.sin(u * 1.6 + k)
-            sx = sy = .92 + .08 * e; ang = side * 2.5 * (1 - e)
-            al = smooth(u / min(.22, dur * .20)) * smooth(left / fade)
-        elif sty == "snap":                   # potongan meme: muncul seketika penuh, tanpa pop/fade (ref v4 derp-face)
-            al = 1.0 if left > .06 else smooth(left / .06)
-        n = u * FPS; q = 0 if sty == "geser" else clamp((u - .12) / .15)
-        burst = 1 + max(0, math.sin(2 * math.pi * u * 1.4 + k)) ** 6
-        x += q * burst * (3.6 * math.sin(n * 2.45 + k) + 6 * math.sin(u * 2.7 + k))
-        y += q * burst * (3.0 * math.sin(n * 2.83 + 3 * k) + 6 * math.sin(u * 3.4 + 2 * k))
-        ang += q * burst * .8 * math.sin(n * 2.11 + k)
-        if fall > 0: y += 820 * fall ** 2; ang += (38 if px < .5 else -38) * fall; al = smooth(left / .08)
-        return x, y, sx, sy, ang, al
+    def stick_state(self, st, t): return anim.state(st, t)
 
     def draw_stickers(self, img, t):
         for st in self.STICK:

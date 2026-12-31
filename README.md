@@ -2,6 +2,8 @@
 
 Bicara dengan pemilik dalam Bahasa Indonesia informal yang sederhana, tanpa istilah teknis editing.
 
+**Cara pakai terbaru ada di [SKILL.md](SKILL.md); demo di `demo/`.**
+
 ## Aturan dari pemilik
 - Rasio 4:3, hasil 1280x960 30 fps, plus versi sekitar 12 MB untuk WhatsApp/TikTok. (Catatan lama di bahan menyebut 3:4; yang berlaku 4:3.)
 - Semirip mungkin dengan referensi (referensi/), rapi, gerakan halus.
