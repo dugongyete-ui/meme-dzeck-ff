@@ -191,7 +191,7 @@ class Project:
         if self.reader is None or n < self.pos or n > self.pos + 90:
             if self.reader: self.reader.kill(); self.reader.wait()
             self.reader = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{n / self.srcfps:.4f}", "-i", self.src, "-vf",
-                f"scale={W}:{H}:flags=lanczos,unsharp=5:5:0.55,eq=saturation=1.14:contrast=1.05",
+                f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},unsharp=5:5:0.55,eq=saturation=1.14:contrast=1.05",
                 "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, bufsize=W * H * 3)
             self.pos = n - 1; self.cache = {}
         while self.pos < n:
