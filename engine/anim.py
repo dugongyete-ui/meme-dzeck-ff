@@ -31,18 +31,23 @@ def k_putar(s, p):   _scale(s, max(.02, 1 - p * p)); s["ang"] += 300 * p * p
 def k_terbang(s, p): s["y"] -= p ** 3 * H * .9; _scale(s, 1 - .2 * p, 1 + .3 * p)
 def k_gepeng(s, p):  _scale(s, 1 + .8 * p, max(.02, 1 - p * p)); s["al"] *= 1 - _sm(p * 2 - 1)
 def k_balik(s, p):   _scale(s, max(.03, 1 - _sm(p)), 1); s["al"] *= 1 - _sm(p * 2 - 1)
+def k_potong(s, p):  s["al"] *= 0.0 if p > .25 else 1.0          # hilang seketika (1-2 frame), paling umum di referensi
 
 MASUK = dict(geser=m_geser, pop=m_pop, naik=m_naik, jatuh=m_jatuh, lempar=m_lempar, putar=m_putar, melar=m_melar, balik=m_balik, hantam=m_hantam)
-KELUAR = dict(pudar=k_pudar, jatuh=k_jatuh, geser=k_geser, kecil=k_kecil, putar=k_putar, terbang=k_terbang, gepeng=k_gepeng, balik=k_balik)
-LAMA_MASUK, LAMA_KELUAR = .32, .26
+KELUAR = dict(pudar=k_pudar, jatuh=k_jatuh, geser=k_geser, kecil=k_kecil, putar=k_putar, terbang=k_terbang, gepeng=k_gepeng, balik=k_balik, potong=k_potong)
+# Diukur dari 27 video referensi (tools/ukur_animasi.py -> docs/ANALISIS-ANIMASI.md):
+# masuk median 4 frame (0,13 dtk); keluar 1-2 frame. Sebelumnya .32/.26 dtk = 2,5x terlalu lambat.
+LAMA_MASUK, LAMA_KELUAR = .14, .10
 
 def state(st, t):
     u = t - st["t0"]; dur = st["t1"] - st["t0"]; left = st["t1"] - t
     s = dict(x=st["pos"][0] * W, y=st["pos"][1] * H, sx=1.0, sy=1.0, ang=0.0, al=1.0)
     tm, tk = min(LAMA_MASUK, dur * .4), min(LAMA_KELUAR, dur * .35)
-    k = _sm((u - tm) / .25) * _sm((left - tk) / .2)       # DIAM: bernapas halus
-    ph = u * 6 + st.get("seed", 0)
-    s["y"] += 8 * k * math.sin(ph); s["ang"] += 2.2 * k * math.sin(ph * .7); _scale(s, 1 + .018 * k * math.sin(ph * 1.3))
+    # DIAM: referensi >=50% stiker diam total, sisanya getar kecil. getar = px (lebar 1280), 0 = diam.
+    g = st.get("getar", 0); k = _sm((u - tm) / .25) * _sm((left - tk) / .2) * g
+    if k:
+        ph = u * 6 + st.get("seed", 0)
+        s["y"] += k * math.sin(ph); s["ang"] += .25 * k * math.sin(ph * .7); _scale(s, 1 + .002 * k * math.sin(ph * 1.3))
     if u < tm: MASUK[st["masuk"]](s, _c(u / tm))
     if left < tk: KELUAR[st["keluar"]](s, _c(1 - left / tk))
     return s["x"], s["y"], s["sx"], s["sy"], s["ang"], _c(s["al"])

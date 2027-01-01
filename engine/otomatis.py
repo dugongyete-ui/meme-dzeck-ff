@@ -8,11 +8,51 @@ import anim
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 class Gilir:
-    """kocok, habiskan dulu semua, baru ulang"""
-    def __init__(self, rnd): self.rnd, self.sisa = rnd, {}
+    """Kocok, habiskan semua, baru ulang. Yang BELUM PERNAH dipakai di video lain diambil lebih dulu
+    (data/terpakai.json), supaya 2207 bahan benar-benar berputar, bukan itu-itu saja."""
+    def __init__(self, rnd): self.rnd, self.sisa, self.pakai = rnd, {}, terpakai()
     def __call__(self, key, pool):
-        if not self.sisa.get(key): self.sisa[key] = self.rnd.sample(list(pool), len(pool))
-        return self.sisa[key].pop()
+        pool = list(dict.fromkeys(pool))
+        if not self.sisa.get(key): self.sisa[key] = sorted(pool, key=lambda f: (self.pakai.get(f, 0), self.rnd.random()))
+        return self.sisa[key].pop(0)
+
+def terpakai():
+    try: return json.load(open(f"{ROOT}/data/terpakai.json", encoding="utf-8"))
+    except Exception: return {}
+
+def pool():
+    try: return json.load(open(f"{ROOT}/data/pool.json", encoding="utf-8"))
+    except Exception: return {}
+
+def stiker_pool(M, jenis):
+    P = pool().get("stiker", {}); return P.get(jenis) or M[jenis]["stiker"]
+
+def suara_pool(S, peran, besar=False):
+    """peran sutradara/otomatis -> pool besar (data/pool.json); kalau tidak ada pakai sound_peran.json"""
+    k = {"judul": "judul", "klip": "klip", "besar": "besar", "kill": "kill_besar" if besar else "kill", "sakit": "sakit",
+         "gerak": "gerak", "penutup": "penutup"}.get(peran, peran)
+    return pool().get("sound", {}).get(k) or S[peran]
+
+def reaksi_pool(M, mood):
+    """[file, caption, pangkas]; pool besar hanya punya file -> caption kosong"""
+    besar = pool().get("reaksi", {}).get(mood)
+    return [(f, "", 0) for f in besar] if besar else [tuple(x) for x in M["reaksi"][mood]]
+
+def catat(vdir):
+    """Catat bahan yang terpakai di sebuah video (dipanggil build.sh setelah render sukses)."""
+    import runpy
+    c = runpy.run_path(f"{vdir}/config.py"); T = terpakai(); n = 0
+    def add(f):
+        nonlocal n
+        if f and not f.startswith("slot:"): T[f] = T.get(f, 0) + 1; n += 1
+    for s in c.get("STICKERS", []): add(s.get("file"))
+    for s in c.get("TIMELINE", []):
+        if s.get("file"): add(s["file"])
+        for it in s.get("items", []) or []: add(it.get("file"))
+    for it in c.get("TITLE", {}).get("items", []) or []: add(it.get("file"))
+    for name, *_ in c.get("SOUNDS", []): add("sound/" + name + ".mp3")
+    json.dump(T, open(f"{ROOT}/data/terpakai.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(f"terpakai: {n} bahan dicatat ({len(T)} jenis total)")
 
 def puncak(file, dur):
     """detik mulai bagian paling ramai suaranya, supaya klip tidak dipotong di bagian hening"""

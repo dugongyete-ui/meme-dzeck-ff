@@ -23,4 +23,5 @@ KB=$(python3 -c "print(int(11.4*8000/$DUR-132))")
 ffmpeg -v error -y -i "$M" -vf scale=960:720 -c:v libx264 -preset veryfast -b:v ${KB}k -maxrate $((KB*17/10))k -bufsize $((KB*3))k \
   -c:a aac -b:a 128k -movflags +faststart "$B/wa.mp4"
 mv "$B/wa.mp4" "$C"
+python3 -c "import sys; sys.path.insert(0,'engine'); import otomatis; otomatis.catat('$V')"
 echo "Selesai: $M dan $C"

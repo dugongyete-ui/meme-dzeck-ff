@@ -3,7 +3,7 @@ putih -> kartu judul (karakter dipotong) -> hitam -> gameplay panjang + potong k
 -> tunjuk musuh -> kartu sunburst -> foto miring -> reaksi menggelap.
 Semua angka di data/gaya.json, sound di data/sound_peran.json, bahan di data/mood.json."""
 import cv2, json, os, random
-from otomatis import Gilir, puncak, ROOT
+from otomatis import Gilir, puncak, ROOT, stiker_pool, suara_pool, reaksi_pool
 from potong import pilih_karakter
 from deteksi import deteksi
 BOBOT = dict(wipe=5, multi=4, sakit=4, kill=2, knock=1, mati=0)
@@ -45,20 +45,20 @@ def buat(vdir, momen=None, judul=None, sub=None, karakter=None, kartu=None, penu
     i_kartu = wipe[0] if wipe else None
 
     TL = [dict(type="title", name="judul", dur=G["judul_dtk"]), dict(type="black", name="jeda", dur=G["hitam_dtk"])]
-    FX, ST, SND = [], [], [(S["judul"][0], "seg:judul+0.55", .9, 2.0)]
+    FX, ST, SND = [], [], [(pilih("judul", suara_pool(S, "judul")), "seg:judul+0.55", .9, 2.0)]
     n = dict(g=0, r=0, t=0)
     def game(pts, masuk=None):
         if pts[-1][0] - pts[0][0] < .25: return
         TL.append(dict(type="game", name=f"g{n['g']}", pts=pts, tin=masuk)); n["g"] += 1
     def klip(jenis, mood=None, dur=None, cap=None):
         r = mood or ("sakit" if jenis == "sakit" else "hebat" if jenis in ("multi", "wipe") else "lawan")
-        file, teks, pangkas = pilih("r" + r, [tuple(x) for x in M["reaksi"][r]])
+        file, teks, pangkas = pilih("r" + r, reaksi_pool(M, r))
         d = dur or round(rnd.uniform(*G["dur_klip"]), 2); nama = f"r{n['r']}"; n["r"] += 1
         TL.append(dict(type="insert", name=nama, file=file, ss=puncak(file, d), dur=d, caption=cap or teks, pangkas=pangkas, xin=G["transisi_klip"][(n["r"] - 1) % len(G["transisi_klip"])]))
-        SND.append((pilih("klip", S["klip"]), f"seg:{nama}", .45, d))
+        SND.append((pilih("klip", suara_pool(S, "klip")), f"seg:{nama}", .45, d))
         return TL[-1]
 
-    ujung = 0.0
+    ujung = 0.0; bekU = [-99]
     for a, isi in enumerate(adegan):
         mulai = max(ujung, isi[0][1] - G["sebelum"]); akhir = isi[-1][1] + G["sesudah"]; ujung = akhir
         pts = [(mulai, 1.0)]
@@ -74,7 +74,9 @@ def buat(vdir, momen=None, judul=None, sub=None, karakter=None, kartu=None, penu
                 if k + 1 < len(isi) and isi[k + 1][1] - c < .5: c = isi[k + 1][1] - .5
                 sela.append((min(max(c, t + .5), akhir - .05), "kartu" if i == i_kartu else "klip", jenis))
         B = G["bekukan"]
-        sela += [(t - B["sebelum"], "beku", None) for _, t, jenis in isi if jenis in B["jenis"] and mulai + .5 < t - B["sebelum"]]
+        sela += [(t - B["sebelum"], "beku", None) for _, t, jenis in isi if jenis in B["jenis"] and mulai + .5 < t - B["sebelum"]
+                and t - B["sebelum"] - bekU[-1] >= B.get("jarak", 0)]
+        bekU += [t - B["sebelum"] for _, t, jenis in isi if jenis in B["jenis"] and mulai + .5 < t - B["sebelum"]]
         masuk = "whip" if a % 4 == 3 else None
         for c, apa, isi_sela in sorted(sela, key=lambda x: x[0]):
             if c <= pts[0][0] + .2: continue
@@ -85,19 +87,19 @@ def buat(vdir, momen=None, judul=None, sub=None, karakter=None, kartu=None, penu
                 TL.append(dict(type="freeze", name=nama, src=c, dur=B["dtk"]))
                 FX += [("punch", f"seg:{nama}+0.05", dict(z=.35, x=.5, y=.45, hold=B["dtk"] - .35, out=.15)),
                        ("text", f"seg:{nama}+0.15", dict(lines=[pilih("beku", B["teks"])], size=96, dur=B["dtk"] - .2, y=.82))]
-                SND.append((pilih("gerak", S["gerak"]), f"seg:{nama}+0.05", .8, .8))
+                SND.append((pilih("gerak", suara_pool(S, "gerak")), f"seg:{nama}+0.05", .8, .8))
             elif apa == "klip": klip(isi_sela)
             elif apa == "kartu":
                 if G["gelombang_sebelum_kartu"] and TL[-1]["type"] == "game": TL[-1]["tout"] = "wave"
                 TL.append(dict(type="kartu", name="kartu", dur=G["kartu_dtk"], lines=kartu, rays=True,
                                items=[dict(file=orang, pos=tuple(T["kartu_karakter"][:2]), w=T["kartu_karakter"][2], ang=T["kartu_karakter"][3])]))
-                SND.append((S["besar"][0], "seg:kartu+0.05", .9, 1.6))
+                SND.append((pilih("besar", suara_pool(S, "besar")), "seg:kartu+0.05", .9, 1.6))
             else:
                 x, y, teks = isi_sela; nama = f"t{n['t']}"; n["t"] += 1
                 TL.append(dict(type="freeze", name=nama, src=c, dur=1.0))
                 FX.append(("circle", f"seg:{nama}+0.08", dict(x=x, y=y, dur=.92, bx=.78 if x < .55 else .22, by=.3)))
                 FX.append(("text", f"seg:{nama}+0.12", dict(lines=[teks], size=96, dur=.85, y=.82)))
-                SND.append((pilih("gerak", S["gerak"]), f"seg:{nama}+0.08", .9, 1.0))
+                SND.append((pilih("gerak", suara_pool(S, "gerak")), f"seg:{nama}+0.08", .9, 1.0))
         game(pts, masuk)
 
     stiker_akhir = -99; sisi = 0
@@ -108,29 +110,39 @@ def buat(vdir, momen=None, judul=None, sub=None, karakter=None, kartu=None, penu
         if E.get("putar"): FX.append(("putar", ev + "+0.1", dict(sudut=E["putar"] * (1 if i % 2 else -1))))
         if E.get("merah"): FX.append(("red", ev, dict(a=E["merah"])))
         if E.get("hijau"): FX.append(("hijau", ev + "+0.3", dict(a=E["hijau"])))
+        X = G.get("ekstra", {}).get(jenis)
+        if X and rnd.random() < .55:                                  # satu efek tambahan, tidak menumpuk
+            apa = rnd.choices([k for k, w in X], [w for k, w in X])[0]
+            if apa == "squash": FX.append(("squash", ev, dict(a=.2)))
+            elif apa == "flash": FX.append(("flash", ev, dict(a=.45, pre=True)))
+            elif apa == "punch": FX.append(("punch", ev, dict(z=.25, x=.5, y=.45, hold=.1, out=.35)))
+            elif apa == "putar": FX.append(("putar", ev + "+0.1", dict(sudut=4.0 * (1 if i % 2 else -1))))
         if jenis in ("sakit", "mati"):
             FX += [("abu" if jenis == "sakit" else "red", ev, dict(dur=1.0) if jenis == "sakit" else dict(a=.6, tau=.5)),
                    ("putar", ev, dict(sudut=-4.0, dur=.5)),
                    *([("shake", ev, dict(amp=22, dur=.45))] if jenis in G["goyang"]["jenis"] else [])]
-            SND.append((pilih("sakit", S["sakit"]), ev, .8, 1.2)); continue
+            SND.append((pilih("sakit", suara_pool(S, "sakit")), ev, .8, 1.2)); continue
         besar = jenis in ("multi", "wipe")
         if jenis in G["goyang"]["jenis"]: FX.append(("shake", ev, dict(amp=24)))
         if besar:
             FX += [("flash", ev, dict(a=G["kilat_besar"], pre=True)), ("punch", ev, dict(z=.3, x=.5, y=.45, hold=.2, out=.4))]
-        SND.append((pilih("besar" if besar else "kill", S["besar" if besar else "kill"]), ev, .9, 1.4))
+        SND.append((pilih("besar" if besar else "kill", suara_pool(S, "besar" if besar else "kill", besar)), ev, .9, 1.4))
         if teks: FX.append(("text", ev + "+0.15", dict(lines=[teks], size=140, dur=.9, y=.8)))
-        kumpulan = M[jenis]["stiker"]
+        kumpulan = stiker_pool(M, jenis)
         if kumpulan and i not in dipilih and i != i_kartu and t - stiker_akhir >= G["stiker_jarak"]:
             sisi ^= 1; stiker_akhir = t
             ST.append(dict(at=ev + "+0.12", file=pilih(jenis, kumpulan), pos=tuple(T["stiker_pos"][0 if sisi else 1]), w=rnd.randint(*G["stiker_lebar"]),
-                           dur=round(rnd.uniform(*G["stiker_dur"]), 2), masuk="pop", keluar=pilih("out", ["kecil", "pudar", "jatuh"])))
-            SND.append((pilih("gerak", S["gerak"]), ev + "+0.12", .5, .8))
+                           dur=round(rnd.uniform(*G["stiker_dur"]), 2), masuk=rnd.choices(*zip(*[(k, w) for k, w in G["animasi"]["masuk"].items()]))[0],
+                           keluar=rnd.choices(*zip(*[(k, w) for k, w in G["animasi"]["keluar"].items()]))[0],
+                           getar=rnd.choices(*zip(*G["animasi"]["getar"]))[0]))
+            SND.append((pilih("gerak", suara_pool(S, "gerak")), ev + "+0.12", .5, .8))
 
     mati = next((f / fps for f, j, _ in reversed(momen) if j == "mati"), momen[-1][0] / fps)
     TL.append(dict(type="polaroid", name="foto", src=mati, dur=2.0, caption=penutup))
-    SND.append((S["penutup"][0], "seg:foto", .7, 3.5))
+    SND.append((pilih("penutup", suara_pool(S, "penutup")), "seg:foto", .7, 3.5))
     TL.append(dict(klip("kill", "sedih", 1.8), name="tamat", fadeout=.9)); TL.pop(-2); SND.pop()
-    stiker = M["judul"]["stiker"]; a, b = rnd.sample(stiker, 2)
+    from otomatis import pool as _pool
+    stiker = _pool().get("judul") or M["judul"]["stiker"]; a, b = rnd.sample(stiker, 2)
     k, p = T["judul_karakter"], T["judul_panah"]
     TITLE = dict(bg_src=momen[1][0] / fps - .6, text=judul, size=T["judul_ukuran"], sub_text=sub, putih=G["putih_dtk"], blur=T["judul_blur"],
                  items=[dict(file=orang, pos=(k[0], k[1]), w=k[2], delay=0)]

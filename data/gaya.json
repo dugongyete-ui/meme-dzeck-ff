@@ -17,7 +17,7 @@
   1.3
  ],
  "kilat_besar": 0.6,
- "stiker_jarak": 6.0,
+ "stiker_jarak": 2.4,
  "stiker_lebar": [
   190,
   240
@@ -131,7 +131,7 @@
   "jeda_reaksi": 1.0
  },
  "efek": {
-  "_info": "per jenis momen; sumber angka: data/efek_referensi.json",
+  "_info": "per jenis momen (tetap); pilihan acak per momen ada di 'ekstra'. sumber: docs/ANALISIS-ANIMASI.md",
   "knock": {},
   "kill": {
    "merah": 0.4
@@ -160,14 +160,19 @@
  ],
  "bekukan": {
   "jenis": [
-   "wipe"
+   "wipe",
+   "multi",
+   "kill"
   ],
-  "sebelum": 0.25,
-  "dtk": 0.8,
+  "sebelum": 0.3,
+  "dtk": 0.45,
+  "jarak": 4.0,
   "teks": [
    "tunggu dulu...",
    "liat nih",
-   "pelan pelan"
+   "pelan pelan",
+   "sabar...",
+   "eh-"
   ]
  },
  "gelombang_sebelum_kartu": true,
@@ -175,8 +180,91 @@
   "_info": "jenis momen yang boleh mengguncang kamera; tambah/kurangi di sini",
   "jenis": [
    "wipe",
+   "multi",
    "sakit",
-   "mati"
+   "mati",
+   "kill"
+  ]
+ },
+ "ekstra": {
+  "_info": "satu efek TAMBAHAN acak per momen knock/kill (satu efek utama per momen, jangan menumpuk). Berat mengikuti laju referensi: gepeng 1,2/menit, kilat 7,6/menit",
+  "knock": [
+   [
+    "squash",
+    20
+   ],
+   [
+    "flash",
+    35
+   ],
+   [
+    "punch",
+    15
+   ],
+   [
+    "tidak",
+    30
+   ]
+  ],
+  "kill": [
+   [
+    "squash",
+    20
+   ],
+   [
+    "flash",
+    30
+   ],
+   [
+    "punch",
+    20
+   ],
+   [
+    "putar",
+    10
+   ],
+   [
+    "tidak",
+    20
+   ]
+  ]
+ },
+ "animasi": {
+  "_info": "bobot masuk/keluar/getar stiker, diukur dari 27 video referensi (626 kejadian stiker)",
+  "masuk": {
+   "pop": 70,
+   "melar": 10,
+   "naik": 8,
+   "jatuh": 7,
+   "balik": 5
+  },
+  "keluar": {
+   "potong": 34,
+   "kecil": 30,
+   "jatuh": 8,
+   "geser": 8,
+   "putar": 8,
+   "pudar": 6,
+   "terbang": 2,
+   "gepeng": 4
+  },
+  "getar": [
+   [
+    0,
+    50
+   ],
+   [
+    6,
+    30
+   ],
+   [
+    12,
+    15
+   ],
+   [
+    20,
+    5
+   ]
   ]
  }
 }
