@@ -2,18 +2,33 @@
 putih -> kartu judul (karakter dipotong) -> hitam -> gameplay panjang + potong keras ke klip reaksi
 -> tunjuk musuh -> kartu sunburst -> foto miring -> reaksi menggelap.
 Semua angka di data/gaya.json, sound di data/sound_peran.json, bahan di data/mood.json."""
-import json, os, random
+import cv2, json, os, random
 from otomatis import Gilir, puncak, ROOT
-from potong import potong
+from potong import pilih_karakter
+from deteksi import deteksi
 BOBOT = dict(wipe=5, multi=4, sakit=4, kill=2, knock=1, mati=0)
 
-def buat(vdir, momen, judul, sub, karakter, kartu, penutup, tunjuk=(), seed=1, fps=30,
+def buat(vdir, momen=None, judul=None, sub=None, karakter=None, kartu=None, penutup=None, tunjuk=(), seed=None, fps=None,
          musik="musik/musik-background-QKThr.mp3"):
     J = lambda f: json.load(open(f"{ROOT}/data/{f}.json"))
-    G, S, M = J("gaya"), J("sound_peran"), J("mood"); rnd = random.Random(seed); pilih = Gilir(rnd)
+    G, S, M, N = J("gaya"), J("sound_peran"), J("mood"), J("judul"); T = G["tata"]
+    video = f"{vdir}/gameplay.mp4"; info = cv2.VideoCapture(video)
+    fps = fps or info.get(5) or 30; total = int(info.get(7))
+    seed = total if seed is None else seed           # video lain -> pilihan bahan lain, tapi bisa diulang
+    rnd = random.Random(seed); pilih = Gilir(rnd)
+    if momen is None:                                # deteksi sekali, simpan supaya bisa dikoreksi tangan
+        cache = f"{vdir}/momen.json"
+        if not os.path.exists(cache): json.dump(deteksi(video), open(cache, "w"))
+        momen = json.load(open(cache))
     momen = sorted((list(m) + [None])[:3] for m in momen)
+    if len(momen) < 2: raise SystemExit("Momen terdeteksi kurang dari 2. Isi video/<nama>/momen.json: [[frame, jenis], ...]")
+    jumlah = lambda j: sum(m[1] == j for m in momen)
+    gol = "wipe" if jumlah("wipe") else "ramai" if jumlah("multi") >= 2 else "biasa"
+    j0, s0 = (lambda t: (t[:2], t[2]))(rnd.choice(N[gol]))
+    judul = judul or j0; sub = sub or s0; kartu = kartu or rnd.choice(N["kartu"]); penutup = penutup or rnd.choice(N["penutup"])
     EV = {f"m{i}": m[0] for i, m in enumerate(momen)}
-    orang = potong(f"{vdir}/gameplay.mp4", karakter[0], karakter[1], f"{vdir}/karakter.png")
+    contoh = [int(total * x) for x in (.02, .15, .35, .55, .7, .85)] if karakter is None else [karakter[0]]
+    orang = pilih_karakter(video, karakter[1] if karakter else T["potong_karakter"], contoh, f"{vdir}/karakter.png")
     adegan = []                                        # waktu mati dibuang, sisanya dibiarkan panjang
     for i, (f, jenis, _) in enumerate(momen):
         t = f / fps
@@ -54,7 +69,7 @@ def buat(vdir, momen, judul, sub, karakter, kartu, penutup, tunjuk=(), seed=1, f
         pts.append((max(akhir, pts[-1][0] + .1), 1.0))
         sela = [(f / fps, "tunjuk", (x, y, teks)) for f, x, y, teks in tunjuk if mulai + .2 < f / fps < akhir - .2]
         for k, (i, t, jenis) in enumerate(isi):
-            c = t + 1.0
+            c = t + T["jeda_reaksi"]
             if i in dipilih or i == i_kartu:
                 if k + 1 < len(isi) and isi[k + 1][1] - c < .5: c = isi[k + 1][1] - .5
                 sela.append((min(max(c, t + .5), akhir - .05), "kartu" if i == i_kartu else "klip", jenis))
@@ -66,7 +81,7 @@ def buat(vdir, momen, judul, sub, karakter, kartu, penutup, tunjuk=(), seed=1, f
             if apa == "klip": klip(isi_sela)
             elif apa == "kartu":
                 TL.append(dict(type="kartu", name="kartu", dur=G["kartu_dtk"], lines=kartu, rays=True,
-                               items=[dict(file=orang, pos=(.5, .34), w=300, ang=-4)]))
+                               items=[dict(file=orang, pos=tuple(T["kartu_karakter"][:2]), w=T["kartu_karakter"][2], ang=T["kartu_karakter"][3])]))
                 SND.append((S["besar"][0], "seg:kartu+0.05", .9, 1.6))
             else:
                 x, y, teks = isi_sela; nama = f"t{n['t']}"; n["t"] += 1
@@ -76,7 +91,7 @@ def buat(vdir, momen, judul, sub, karakter, kartu, penutup, tunjuk=(), seed=1, f
                 SND.append((pilih("gerak", S["gerak"]), f"seg:{nama}+0.08", .9, 1.0))
         game(pts, masuk)
 
-    stiker_akhir = -99; sisi = 0; kembar = False
+    stiker_akhir = -99; sisi = 0
     for i, (f, jenis, teks) in enumerate(momen):
         ev = f"ev:m{i}"; t = f / fps
         if jenis in ("sakit", "mati"):
@@ -87,13 +102,12 @@ def buat(vdir, momen, judul, sub, karakter, kartu, penutup, tunjuk=(), seed=1, f
         FX.append(("shake", ev, dict(amp=24 if besar else 12)))
         if besar:
             FX += [("flash", ev, dict(a=G["kilat_besar"], pre=True)), ("punch", ev, dict(z=.3, x=.5, y=.45, hold=.2, out=.4))]
-            if jenis == "multi" and not kembar: FX.append(("klon", ev + "+0.15", dict(dur=.6))); kembar = True
         SND.append((pilih("besar" if besar else "kill", S["besar" if besar else "kill"]), ev, .9, 1.4))
         if teks: FX.append(("text", ev + "+0.15", dict(lines=[teks], size=140, dur=.9, y=.8)))
         kumpulan = M[jenis]["stiker"]
         if kumpulan and i not in dipilih and i != i_kartu and t - stiker_akhir >= G["stiker_jarak"]:
             sisi ^= 1; stiker_akhir = t
-            ST.append(dict(at=ev + "+0.12", file=pilih(jenis, kumpulan), pos=(.27 if sisi else .72, .5), w=rnd.randint(*G["stiker_lebar"]),
+            ST.append(dict(at=ev + "+0.12", file=pilih(jenis, kumpulan), pos=tuple(T["stiker_pos"][0 if sisi else 1]), w=rnd.randint(*G["stiker_lebar"]),
                            dur=round(rnd.uniform(*G["stiker_dur"]), 2), masuk="pop", keluar=pilih("out", ["kecil", "pudar", "jatuh"])))
             SND.append((pilih("gerak", S["gerak"]), ev + "+0.12", .5, .8))
 
@@ -102,8 +116,9 @@ def buat(vdir, momen, judul, sub, karakter, kartu, penutup, tunjuk=(), seed=1, f
     SND.append((S["penutup"][0], "seg:foto", .7, 3.5))
     TL.append(dict(klip("kill", "sedih", 1.8), name="tamat", fadeout=.9)); TL.pop(-2); SND.pop()
     stiker = M["judul"]["stiker"]; a, b = rnd.sample(stiker, 2)
-    TITLE = dict(bg_src=momen[1][0] / fps - .6, text=judul, size=140, sub_text=sub, putih=G["putih_dtk"], blur=7,
-                 items=[dict(file=orang, pos=(.50, .40), w=340, delay=0),
-                        dict(file=a, pos=(.15, .42), w=270, ang=-7, delay=.08), dict(file=b, pos=(.85, .22), w=270, ang=7, delay=.16),
-                        dict(file="overlay/09-red-arrow.png", pos=(.68, .40), w=200, ang=15, delay=.3)])
+    k, p = T["judul_karakter"], T["judul_panah"]
+    TITLE = dict(bg_src=momen[1][0] / fps - .6, text=judul, size=T["judul_ukuran"], sub_text=sub, putih=G["putih_dtk"], blur=T["judul_blur"],
+                 items=[dict(file=orang, pos=(k[0], k[1]), w=k[2], delay=0)]
+                 + [dict(file=f, pos=(x, y), w=w, ang=g, delay=.08 * (n + 1)) for n, (f, (x, y, w, g)) in enumerate(zip((a, b), T["judul_stiker"]))]
+                 + [dict(file="overlay/09-red-arrow.png", pos=(p[0], p[1]), w=p[2], ang=p[3], delay=.3)])
     return dict(GAMEPLAY="gameplay.mp4", MUSIC=musik, EVENTS=EV, TIMELINE=TL, EFFECTS=FX, STICKERS=ST, SOUNDS=SND, TITLE=TITLE)

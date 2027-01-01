@@ -1,0 +1,8 @@
+{
+ "_info": "Kumpulan judul. Kunci dipilih dari hasil deteksi: wipe (ada team wipe), ramai (banyak multi), biasa.",
+ "wipe": [["SATU ORANG", "SATU KAMPUNG RATA", "MUSUHNYA ANTRE DIPULANGKAN"], ["NIATNYA", "SANTAI DOANG", "EH MALAH DIKEROYOK SEKAMPUNG"], ["TAMU TAK", "DIUNDANG", "SATU SQUAD PULANG BARENGAN"]],
+ "ramai": [["MUSUHNYA", "ANTRE JIR", "AMBIL NOMOR DULU BANG"], ["SOLO TAPI", "GAK SENDIRIAN", "TEMENNYA MUSUH SEMUA"]],
+ "biasa": [["PUSH RANK", "PENUH DRAMA", "NIAT JAGO HASIL BEGINI"], ["KELUH KESAH", "PEMAIN SOLO", "DOAKAN SAJA"]],
+ "kartu": [["MODE KEROYOK", "DINYALAKAN"], ["MODE SERIUS", "AKTIF"]],
+ "penutup": ["niatnya jadi legenda...", "kondisi mental:", "besok aja lah", "gg, mimir dulu"]
+}

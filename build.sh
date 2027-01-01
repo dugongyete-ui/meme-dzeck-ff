@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 V="${1:?pakai: bash build.sh video/<nama>}"; NAME="$(basename "$V")"; B="$PWD/$V/build"; export WORK="$B"
 mkdir -p hasil "$B"
-STAMP="$(cat "$V/config.py" engine/*.py data/*.json | md5sum | cut -c1-12)"
+STAMP="$(cat "$V/config.py" $(ls "$V/momen.json" 2>/dev/null) engine/*.py data/*.json | md5sum | cut -c1-12)"
 if [ "$(cat "$B/stamp" 2>/dev/null)" != "$STAMP" ]; then rm -rf "$B"; mkdir -p "$B"; echo "$STAMP" > "$B/stamp"; rm -f "hasil/$NAME"-*; fi
 M="hasil/$NAME-1280x960.mp4"; C="hasil/$NAME-WA-12MB.mp4"
 if [ ! -f "$M" ]; then
