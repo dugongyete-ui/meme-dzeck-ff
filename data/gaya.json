@@ -280,5 +280,16 @@
   "*liat nih"
  ],
  "tunjuk_maks": 2,
- "musik_tambahan": true
+ "musik_tambahan": true,
+ "volume": {
+  "musik": 0.14,
+  "suara_game": 0.085,
+  "klip": 0.9,
+  "sfx": 0.9,
+  "turun_saat_sfx": 0.5,
+  "turun_saat_klip": 0.3,
+  "game_saat_klip": 0.2,
+  "fade_musik_awal": 0.5,
+  "fade_musik_akhir": 2.0
+ }
 }
