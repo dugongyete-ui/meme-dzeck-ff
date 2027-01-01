@@ -130,7 +130,7 @@ class Project:
         self.total = t
         self.games = [s for s in self.TL if s["type"] in ("game", "split")]
         self.EV = {k: v / self.srcfps for k, v in self.cfg["EVENTS"].items()}
-        self.FX = {k: [] for k in ("flash", "shake", "punch", "squash", "red", "bars", "spot", "circle", "burst", "text", "klon", "abu")}
+        self.FX = {k: [] for k in ("flash", "shake", "punch", "squash", "red", "bars", "spot", "circle", "burst", "text", "klon", "abu", "putar", "hijau")}
         self.STICK = []
         self.build_fx(); self.PREV = {}; self.reader = None; self.cache = {}
 
@@ -222,6 +222,10 @@ class Project:
                 env = math.exp(-u * 4.2 / dur) * smooth((dur - u) / (dur * .35))
                 dx += amp * env * math.sin(2 * math.pi * 13.3 * u + .6); dy += amp * .75 * env * math.sin(2 * math.pi * 11.1 * u + 2.1)
                 ang += amp * .055 * env * math.sin(2 * math.pi * 9 * u)
+        for e in self.FX["putar"]:              # kamera miring sesaat (ref 01, 05, 18)
+            u = t - e["t"]; dur = e.get("dur", .6)
+            if 0 <= u < dur:
+                k = math.sin(math.pi * u / dur); ang += e.get("sudut", 3.0) * k; z *= 1 + .07 * k
         for e in self.FX["squash"]:
             u = t - e["t"]
             if 0 <= u < .55:
@@ -273,6 +277,11 @@ class Project:
                 k = a * (smooth((u + .04) / .09) if u < .05 else math.exp(-(u - .05) / tau) * smooth((tau * 3.5 - u) / .2))
                 tint = img * np.array([1, .28, .25], np.float32) + np.array([70, 0, 0], np.float32)
                 m = np.clip(k * (.55 + .9 * EDGE), 0, 1); img = img * (1 - m) + tint * m
+        for e in self.FX["hijau"]:
+            u = t - e["t"]; dur = e.get("dur", .7)
+            if 0 <= u < dur:
+                k = e.get("a", .55) * smooth(u / .1) * smooth((dur - u) / .2)
+                img = img * (1 - k) + (img * np.array([.45, 1.0, .45], np.float32) + np.array([0, 45, 0], np.float32)) * k
         for e in self.FX["spot"]:                # keys: [(ref, x, y), ...]
             t0 = e["t"]; t1 = t0 + e.get("dur", 1.5)
             if t0 <= t < t1:

@@ -54,7 +54,7 @@ def buat(vdir, momen=None, judul=None, sub=None, karakter=None, kartu=None, penu
         r = mood or ("sakit" if jenis == "sakit" else "hebat" if jenis in ("multi", "wipe") else "lawan")
         file, teks, pangkas = pilih("r" + r, [tuple(x) for x in M["reaksi"][r]])
         d = dur or round(rnd.uniform(*G["dur_klip"]), 2); nama = f"r{n['r']}"; n["r"] += 1
-        TL.append(dict(type="insert", name=nama, file=file, ss=puncak(file, d), dur=d, caption=cap or teks, pangkas=pangkas))
+        TL.append(dict(type="insert", name=nama, file=file, ss=puncak(file, d), dur=d, caption=cap or teks, pangkas=pangkas, xin=G["transisi_klip"][(n["r"] - 1) % len(G["transisi_klip"])]))
         SND.append((pilih("klip", S["klip"]), f"seg:{nama}", .45, d))
         return TL[-1]
 
@@ -73,13 +73,22 @@ def buat(vdir, momen=None, judul=None, sub=None, karakter=None, kartu=None, penu
             if i in dipilih or i == i_kartu:
                 if k + 1 < len(isi) and isi[k + 1][1] - c < .5: c = isi[k + 1][1] - .5
                 sela.append((min(max(c, t + .5), akhir - .05), "kartu" if i == i_kartu else "klip", jenis))
+        B = G["bekukan"]
+        sela += [(t - B["sebelum"], "beku", None) for _, t, jenis in isi if jenis in B["jenis"] and mulai + .5 < t - B["sebelum"]]
         masuk = "whip" if a % 4 == 3 else None
         for c, apa, isi_sela in sorted(sela, key=lambda x: x[0]):
             if c <= pts[0][0] + .2: continue
             game([q for q in pts if q[0] < c - .05] + [(c, 1.0)], masuk); masuk = None
             pts = [(c, 1.0)] + [q for q in pts if q[0] > c + .05]
-            if apa == "klip": klip(isi_sela)
+            if apa == "beku":
+                nama = f"t{n['t']}"; n["t"] += 1
+                TL.append(dict(type="freeze", name=nama, src=c, dur=B["dtk"]))
+                FX += [("punch", f"seg:{nama}+0.05", dict(z=.35, x=.5, y=.45, hold=B["dtk"] - .35, out=.15)),
+                       ("text", f"seg:{nama}+0.15", dict(lines=[pilih("beku", B["teks"])], size=96, dur=B["dtk"] - .2, y=.82))]
+                SND.append((pilih("gerak", S["gerak"]), f"seg:{nama}+0.05", .8, .8))
+            elif apa == "klip": klip(isi_sela)
             elif apa == "kartu":
+                if G["gelombang_sebelum_kartu"] and TL[-1]["type"] == "game": TL[-1]["tout"] = "wave"
                 TL.append(dict(type="kartu", name="kartu", dur=G["kartu_dtk"], lines=kartu, rays=True,
                                items=[dict(file=orang, pos=tuple(T["kartu_karakter"][:2]), w=T["kartu_karakter"][2], ang=T["kartu_karakter"][3])]))
                 SND.append((S["besar"][0], "seg:kartu+0.05", .9, 1.6))
@@ -94,12 +103,18 @@ def buat(vdir, momen=None, judul=None, sub=None, karakter=None, kartu=None, penu
     stiker_akhir = -99; sisi = 0
     for i, (f, jenis, teks) in enumerate(momen):
         ev = f"ev:m{i}"; t = f / fps
+        E = G["efek"].get(jenis, {})
+        if E.get("punch"): FX.append(("punch", ev, dict(z=E["punch"], x=.5, y=.5, hold=.1, out=.35)))
+        if E.get("putar"): FX.append(("putar", ev + "+0.1", dict(sudut=E["putar"] * (1 if i % 2 else -1))))
+        if E.get("merah"): FX.append(("red", ev, dict(a=E["merah"])))
+        if E.get("hijau"): FX.append(("hijau", ev + "+0.3", dict(a=E["hijau"])))
         if jenis in ("sakit", "mati"):
             FX += [("abu" if jenis == "sakit" else "red", ev, dict(dur=1.0) if jenis == "sakit" else dict(a=.6, tau=.5)),
-                   ("shake", ev, dict(amp=22, dur=.45))]
+                   ("putar", ev, dict(sudut=-4.0, dur=.5)),
+                   *([("shake", ev, dict(amp=22, dur=.45))] if jenis in G["goyang"]["jenis"] else [])]
             SND.append((pilih("sakit", S["sakit"]), ev, .8, 1.2)); continue
         besar = jenis in ("multi", "wipe")
-        FX.append(("shake", ev, dict(amp=24 if besar else 12)))
+        if jenis in G["goyang"]["jenis"]: FX.append(("shake", ev, dict(amp=24)))
         if besar:
             FX += [("flash", ev, dict(a=G["kilat_besar"], pre=True)), ("punch", ev, dict(z=.3, x=.5, y=.45, hold=.2, out=.4))]
         SND.append((pilih("besar" if besar else "kill", S["besar" if besar else "kill"]), ev, .9, 1.4))
