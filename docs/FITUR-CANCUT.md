@@ -37,3 +37,13 @@ Belum punya / bisa ditambah dari CanCut:
 4. Auto color/match color antar adegan.
 5. Subtitle gaya kata per kata (takarir) untuk caption.
 Prioritas meme FF: 3, 1, 2.
+
+## Update 2026-01-01: yang sudah ditambahkan
+1. cut_to_beat otomatis: `engine/beat.py` mendeteksi tempo musik (BPM + titik ketukan); ujung adegan judul/jeda/
+   klip reaksi/kartu/foto diajakan ke ketukan terdekat (`potong_ikuti_ketukan` di data/gaya.json).
+2. Resep filter warna: `FILTERS` di engine/render.py - hangat, dingin, bioskop, duo_ungu, duo_hijau, delapan_puluhan,
+   disposable, inframerah, koran_lama, emas_hitam. Dipilih acak tiap video (`filter_warna` di data/gaya.json),
+   atau dipaksa dari config: `buat(..., filter="bioskop")`.
+5. Subtitle kata per kata: teks momen & caption klip muncul kata demi kata (`caption_per_kata`, `teks_per_kata`
+   di data/gaya.json; opsi `per_kata=True` pada efek text dan adegan insert).
+Masih belum ada: 3 (background removal stiker) dan 4 (auto color antar adegan).

@@ -1,0 +1,32 @@
+{
+ "phonk-bed-162bpm-original.mp3": {
+  "bpm": 161.5,
+  "offset": 0.151,
+  "period": 0.3715
+ },
+ "musik-background-QKThr.mp3": {
+  "bpm": 129.2,
+  "offset": 0.337,
+  "period": 0.4644
+ },
+ "basuri-ngular-remix-panda-mboiss.mp3": {
+  "bpm": 107.7,
+  "offset": 0.244,
+  "period": 0.5573
+ },
+ "bobby-fischer-song.mp3": {
+  "bpm": 139.7,
+  "offset": 0.174,
+  "period": 0.4296
+ },
+ "verity-edit-bass-boosted.mp3": {
+  "bpm": 112.3,
+  "offset": 0.418,
+  "period": 0.5341
+ },
+ "huss-huss-huss-phonk.mp3": {
+  "bpm": 139.7,
+  "offset": 0.36,
+  "period": 0.4296
+ }
+}

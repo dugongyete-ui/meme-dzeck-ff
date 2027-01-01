@@ -56,7 +56,9 @@ if __name__ == "__main__":                     # python3 engine/audio.py video/v
             j = max(0, int(at * SR) - 2400); e = min(N, j + len(env))
             if e > j: duck[j:e] = np.minimum(duck[j:e], env[:e - j])
     M = p.cfg["MUSIC"]
-    mus = load(asset(M), 0, p.total); mus = np.pad(mus, ((0, max(0, N - len(mus))), (0, 0)))[:N]
+    mus = load(asset(M))                                   # musik diulang kalau lebih pendek dari video (dulu: sisanya hening)
+    if len(mus): mus = np.tile(mus, (int(np.ceil(N / len(mus))), 1))[:N]
+    else: mus = np.zeros((N, 2), np.float32)
     mus *= .14 / rms(mus); game *= .085 / rms(game)
     fo = int(2.0 * SR); mus[-fo:] *= np.linspace(1, 0, fo)[:, None]
     for s in p.TL:                                 # musik & suara game mengalah saat klip reaksi bicara

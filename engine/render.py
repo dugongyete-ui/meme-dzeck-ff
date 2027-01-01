@@ -107,6 +107,38 @@ def blit(dst, card, cx, cy, sx=1.0, sy=1.0, ang=0.0, alpha=1.0, prev=None, sampl
     acc *= alpha / len(states)
     roi = dst[y0:y1, x0:x1]; roi *= 1 - acc[..., 3:] / 255; roi += acc[..., :3]
 
+# ------------------------------------------------------------------ filter warna (resep ala CanCut look.rs)
+# Semua bekerja di gambar RGB float32 (H, W, 3). t = detik, dipakai untuk butiran film yang berubah tiap frame.
+def _luma(img): return img @ np.array([.299, .587, .114], np.float32)
+def _duotone(img, gelap, terang):                 # gradasi dua warna mengikuti terang-gelap
+    l = (_luma(img) / 255)[..., None]; return np.array(gelap, np.float32) * (1 - l) + np.array(terang, np.float32) * l
+def _bintik(img, t, kuat):
+    rng = np.random.default_rng(int(t * 1000) & 0xffff); return img + (rng.random(img.shape[:2])[..., None] - .5) * kuat
+def _vignette(img, k): return img * (1 - k * EDGE)
+def f_hangat(img, t):     return np.clip((img * np.array([1.08, 1.0, .90], np.float32) + np.array([10, 2, -6], np.float32)) * 1.05 - 5, 0, 255)
+def f_dingin(img, t):     return np.clip((img * np.array([.92, .99, 1.08], np.float32) + np.array([-6, 0, 10], np.float32)) * 1.05 - 5, 0, 255)
+def f_bioskop(img, t):    # teal-orange: bayangan ke biru kehijauan, yang terang ke oranye
+    l = (_luma(img) / 255)[..., None]
+    out = img * .85 + (np.array([10, 70, 80], np.float32) * (1 - l) + np.array([60, 20, -30], np.float32) * l)
+    return _vignette(np.clip((out - 128) * 1.10 + 128, 0, 255), .35)
+def f_duo_ungu(img, t):   return _duotone(img, (28, 10, 50), (255, 190, 220))
+def f_duo_hijau(img, t):  return _duotone(img, (8, 30, 20), (220, 255, 200))
+def f_delapan_puluhan(img, t):
+    l = (_luma(img) / 255)[..., None]
+    out = img * .6 + (np.array([120, 20, 160], np.float32) * (1 - l) + np.array([20, 200, 230], np.float32) * l) * .6
+    return _bintik(_vignette(np.clip(out + 18, 0, 255), t, 10), .45)
+def f_disposable(img, t): # kamera sekali pakai: pucat, sedikit kehijauan, tepi gelap
+    return _vignette(np.clip((img * np.array([1.02, 1.04, .92], np.float32) - 128) * .82 + 140, 0, 255), .55)
+def f_inframerah(img, t): # daun/tanaman jadi merah
+    r, g, b = img[..., 0], img[..., 1], img[..., 2]
+    return np.clip(np.stack([g * 1.3, (r + b) * .35, r * .45], -1), 0, 255)
+def f_koran_lama(img, t):
+    out = _luma(img)[..., None] * np.array([1.08, 1.0, .82], np.float32) + 20
+    return _bintik(_vignette(np.clip((out - 128) * .9 + 128, 0, 255), t, 26), .5)
+def f_emas_hitam(img, t): return _duotone(img, (12, 10, 8), (250, 205, 95))
+FILTERS = dict(polos=lambda img, t: img, hangat=f_hangat, dingin=f_dingin, bioskop=f_bioskop, duo_ungu=f_duo_ungu, duo_hijau=f_duo_hijau,
+               delapan_puluhan=f_delapan_puluhan, disposable=f_disposable, inframerah=f_inframerah, koran_lama=f_koran_lama, emas_hitam=f_emas_hitam)
+
 # ------------------------------------------------------------------ proyek
 class Project:
     def __init__(self, vdir):
@@ -116,6 +148,12 @@ class Project:
         if not os.path.exists(self.src): sys.exit(f"Gameplay tidak ditemukan: {self.src}\nTaruh file di situ atau set GAMEPLAY=/path/file.mp4")
         self.work = os.environ.get("WORK") or f"{self.dir}/build"; os.makedirs(self.work, exist_ok=True)
         cap = cv2.VideoCapture(self.src); self.nsrc = int(cap.get(7)); self.srcfps = cap.get(5)
+        self.FILT = FILTERS.get(self.cfg.get("FILTER"), FILTERS["polos"])
+        self.grid = None                             # ketukan musik (engine/beat.py): ujung adegan non-gameplay diajakan ke ketukan
+        if self.cfg.get("BEAT") and self.cfg.get("MUSIC"):
+            try:
+                from beat import Grid; self.grid = Grid(asset(self.cfg["MUSIC"]))
+            except Exception as e: print("ketukan musik tidak terbaca, potongan biasa saja:", e)
         self.TL = [dict(s) for s in self.cfg["TIMELINE"]]
         t = 0.0
         for i, seg in enumerate(self.TL):
@@ -126,6 +164,10 @@ class Project:
                     m.append(s); s += self.speed_at(pts, s) / FPS
                 seg["map"] = np.array(m); seg["dur"] = len(m) / FPS
             seg["n"] = round(seg["dur"] * FPS); seg["dur"] = seg["n"] / FPS
+            if self.grid and seg["type"] not in ("game", "split") and seg.get("beat", True):
+                ujung = self.grid.terdekat(seg["start"] + seg["dur"])
+                if abs(ujung - seg["start"] - seg["dur"]) < self.grid.period * .49 and ujung - seg["start"] >= 2 / FPS:
+                    seg["n"] = max(2, round((ujung - seg["start"]) * FPS)); seg["dur"] = seg["n"] / FPS
             t = seg["start"] + seg["dur"]
         self.total = t
         self.games = [s for s in self.TL if s["type"] in ("game", "split")]
@@ -343,6 +385,21 @@ class Project:
         for e in self.FX["text"]:
             u = t - e["t"]; dur = e.get("dur", 1.2)
             if not 0 <= u < dur: continue
+            left = dur - u
+            if e.get("per_kata"):                    # subtitle kata per kata: tiap kata muncul sendiri dengan hentakan
+                if "words" not in e:
+                    size = e.get("size", 150); jeda = size * .12; words = []
+                    for li, line in enumerate(e["lines"]):
+                        cards = [text_card([wd], size, 10, fill=tuple(e.get("color", (255, 255, 255)))) for wd in line.split()]
+                        x = (W - (sum(c.shape[1] for c in cards) + jeda * (len(cards) - 1))) / 2
+                        for c in cards: words.append((c, x + c.shape[1] / 2, H * e.get("y", .17) + li * size * 1.05)); x += c.shape[1] + jeda
+                    e["words"] = words
+                for k, (card, x, y) in enumerate(e["words"]):
+                    v = u - k * e.get("jeda", .14)
+                    if v < 0: continue
+                    p = back_out(clamp(v / .16), 2.4); al = smooth(v / .04) * smooth(left / .1)
+                    blit(img, card, x, y - (1 - p) * H * .35, 1 + .35 * (1 - p), 1 + .35 * (1 - p), 6 * math.sin(v * 28) * math.exp(-v * 6), al)
+                continue
             if "card" not in e:
                 e["card"] = text_card(e["lines"], e.get("size", 150), 10, fill=tuple(e.get("color", (255, 255, 255))))
             left = dur - u
@@ -482,9 +539,20 @@ class Project:
         out = zoom_blur(out, .16 * (1 - smooth(u / .22))).astype(np.float32)
         cap = seg.get("caption")
         if cap:                                 # teks kecil di bawah klip (ref v4 \"suara ziplane\")
-            if "capc" not in seg: seg["capc"] = text_card([cap], 58, 6)
-            d = seg["dur"]
-            blit(out, seg["capc"], W / 2, H * .88, 1, 1, 0, smooth(u / .2) * smooth((d - u) / .25))
+            d = seg["dur"]; al = smooth(u / .2) * smooth((d - u) / .25)
+            if seg.get("per_kata"):             # caption kata per kata
+                if "capk" not in seg:
+                    jeda = 58 * .25; cards = [text_card([wd], 58, 6) for wd in cap.split()]
+                    x = W / 2 - (sum(c.shape[1] for c in cards) + jeda * (len(cards) - 1)) / 2; seg["capk"] = []
+                    for c in cards: seg["capk"].append((c, x + c.shape[1] / 2)); x += c.shape[1] + jeda
+                for k, (card, x) in enumerate(seg["capk"]):
+                    v = u - .08 - k * .12
+                    if v < 0: continue
+                    p = back_out(clamp(v / .15), 2.2)
+                    blit(out, card, x, H * .88 - (1 - p) * 40, .7 + .3 * p, .7 + .3 * p, 0, al)
+            else:
+                if "capc" not in seg: seg["capc"] = text_card([cap], 58, 6)
+                blit(out, seg["capc"], W / 2, H * .88, 1, 1, 0, al)
         return out
 
     def frame(self, seg, i):
@@ -506,6 +574,7 @@ class Project:
         nxt = self.TL[idx + 1] if idx + 1 < len(self.TL) else {}
         if ty == "game":
             img = self.apply_camera(self.src_frame(float(seg["map"][min(i, len(seg["map"]) - 1)])), t)
+            if self.FILT is not FILTERS["polos"]: img = self.FILT(img.astype(np.float32), t)      # filter warna gameplay
             for e in self.FX["flash"]:               # buram menumpuk menjelang kill
                 v = t - e["t"]
                 if e.get("pre") and -.2 <= v < .12: img = zoom_blur(img, .13 * (smooth((v + .2) / .2) if v < 0 else smooth(1 - v / .12)))
@@ -529,6 +598,7 @@ class Project:
         elif ty == "freeze":                         # gambar dihentikan untuk menunjuk sesuatu
             z = 1.0 + .03 * smooth(u / d)
             img = cv2.warpAffine(self.src_frame(seg["src"]), np.float32([[z, 0, (1 - z) * W / 2], [0, z, (1 - z) * H / 2]]), (W, H), borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+            if self.FILT is not FILTERS["polos"]: img = self.FILT(img, t)
             img = img * (1 - .2 * smooth(u / .15) * np.clip(R - .5, 0, 1)[..., None])
             img = self.circle_fx(self.color_fx(img, t), t)
         elif ty == "polaroid": img = self.polaroid(seg, u)

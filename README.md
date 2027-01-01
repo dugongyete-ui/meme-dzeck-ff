@@ -9,7 +9,7 @@ Bicara dengan pemilik dalam Bahasa Indonesia informal yang sederhana, tanpa isti
 - Semirip mungkin dengan referensi (referensi/), rapi, gerakan halus.
 - Selingan klip reaksi di momen, stiker hidup, efek gepeng, kilat, merah halus, shake hanya di momennya.
 - Tanpa watermark/outro pembuat referensi. Tanpa label nama pemain di awal.
-- Lewati stiker tokoh politik dan yang berkata kasar.
+- Semua bahan boleh dipakai, termasuk stiker tokoh politik dan yang berkata kasar (tidak ada blokir; ini meme). Hanya file rusak yang dilewati.
 - Pastikan kill/knock diambil dari nomor frame asli, jangan dikira-kira.
 
 ## Isi
@@ -18,10 +18,11 @@ Bicara dengan pemilik dalam Bahasa Indonesia informal yang sederhana, tanpa isti
     bahan/         sound/ gif/ stiker/ overlay/ klip/ musik/
     referensi/     dua video referensi
     docs/          audit referensi dan katalog sound
-    build.sh
+    data/pool.json SEMUA bahan siap dipilih engine (dibuat tools/buat_pool.py)
+    build.sh       render + loudness otomatis
 
 ## Butuh
-ffmpeg, python3, numpy, opencv-python-headless, pillow
+ffmpeg, python3, numpy, opencv-python-headless, pillow, rembg (`pip install "rembg[cpu]"`; dipakai `engine/sutradara.py` untuk memotong karakter)
 
 ## Render ulang video 02
 Taruh rekaman `lv_0_20261230091325.mp4` di `video/video-02/gameplay.mp4`, lalu:
@@ -35,7 +36,33 @@ Ubah config.py lalu render ulang: hapus dulu `video/video-02/build/` (potongan l
 3. Detail frame: tambahkan detik awal dan akhir, mis. `... gameplay.mp4 42 44`.
 4. Isi EVENTS (nomor frame), TIMELINE, TITLE, EFFECTS, STICKERS, SOUNDS.
 5. `python3 engine/render.py video/video-03 --info` dan `--preview 3,10,20` (hasil build/preview.jpg).
-6. `bash build.sh video/video-03`, lalu cek potongan frame dan loudness (rata-rata sekitar -15 dB, puncak di bawah 0).
+6. `bash build.sh video/video-03`, lalu cek potongan frame. Loudness sudah diatur otomatis oleh build.sh
+   (rata-rata -14 LUFS, puncak -1 dBTP); cek dengan `bash tools/cek_loudness.sh hasil/<nama>-1280x960.mp4`.
+
+## Pool bahan: semua masuk (100%)
+- `python3 tools/buat_pool.py` membuat `data/pool.json` lalu mengecek cakupan, dan gagal kalau ada bahan yang tertinggal.
+  Hasil: 2185 dari 2185 bahan masuk (stiker 159, gif 75, overlay 14, klip 90, sound 1845, musik 2).
+- Satu-satunya yang tidak dipakai: 22 klip rusak (terpotong saat diunduh, tidak bisa dibuka; daftar = status `rusak`
+  di `data/status_file.json`). Unduh ulang klipnya kalau mau benar-benar lengkap.
+- Tidak ada blokir atau pengecualian lain. Label `blokir` di `data/label_visual.json` sudah diganti label momen biasa.
+- Sound tanpa label ("lain-lain") menjadi pengisi setiap peran: kira-kira 1 dari 4 pilihan, sisanya sound berlabel.
+- Overlay transparan (ledakan, api, kilat, dsb.) muncul sebentar di momen multi/wipe. Matikan dengan
+  `"efek_overlay": false` di `data/gaya.json`. Musik latar diputar bergilir dari `bahan/musik/`.
+- `otomatis.buat` dan `sutradara.buat` sama-sama mengambil stiker, sound, dan klip dari pool ini.
+
+## Fitur otomatis (sakelar di data/gaya.json)
+| Kunci | Kalau true |
+|---|---|
+| `potong_ikuti_ketukan` | Ujung adegan judul/jeda/klip reaksi/kartu/foto jatuh di ketukan musik (tempo musik dideteksi otomatis, `engine/beat.py`). |
+| `filter_warna` (`pakai`, `daftar`) | Gameplay diberi filter warna acak tiap video: hangat, dingin, bioskop, dll. `polos` = tanpa filter. Semua resep: `FILTERS` di `engine/render.py`. |
+| `caption_per_kata`, `teks_per_kata` | Caption klip dan teks besar muncul kata demi kata dengan hentakan. |
+| `tunjuk_otomatis` (+ `tunjuk_teks`, `tunjuk_maks`) | Musuh dicari otomatis di frame kill/knock (`engine/musuh.py`: nama merah; kalau tidak kelihatan, pakai tengah layar) lalu dilingkari. Tetap bisa ditulis tangan lewat `tunjuk=[(frame, x, y, "teks")]`. |
+| `musik_tambahan` | Kira-kira separuh video memakai lagu tambahan dari pool (`musik_lagu`); sisanya 2 lagu andalan. Musik pendek kini diulang, tidak hening. |
+| `efek_overlay` | Overlay ledakan/kilat/api muncul sebentar di momen multi/wipe. |
+
+Dari config juga bisa: `buat(..., filter="bioskop")` untuk memaksa satu filter.
+Setelah build, `tools/qa.py` otomatis membandingkan angka gaya hasil render (potongan/menit, % kilat, % hitam, % goyang)
+dengan video di `referensi/`, lalu mengecek rasio, fps, loudness, dan ukuran versi WA. Yang melenceng ditandai `PERINGATAN` / `di luar rentang`.
 
 ## Jenis di config
 Adegan: title, black, game (pts = detik sumber dan kecepatan), insert (GIF/MP4/gambar, opsi caption="teks bawah"), freeze (gambar diam), kartu (teks animasi; opsi rays=True sunburst berputar, exit="spin" keluar berputar).
@@ -53,6 +80,10 @@ Resep tiap referensi ada di docs/AUDIT-REFERENSI*.md; audit referensi "SKORP MOD
 ## Bahan tidak ikut di repo ini
 Sound, GIF, stiker, klip, musik, video referensi, dan rekaman gameplay milik pihak lain atau pribadi,
 jadi tidak diunggah ke repo publik. Taruh sendiri di `bahan/` dan `referensi/` (ambil dari zip project pribadi).
+Setelah menaruh bahan (mis. dari release `bahan-v1`), jalankan berurutan:
+1. `python3 tools/perbaiki_bahan.py` - perbaiki 92 klip yang terpotong di dalam arsip (wajib; kalau tidak, klip reaksi error saat render).
+2. `python3 tools/sinkron_bahan.py` - perbarui manifest dari isi `bahan/`.
+3. `python3 tools/buat_pool.py` - bangun `data/pool.json` + cek cakupan sampai "Lengkap".
 
 ## Font
 Anton, lisensi SIL Open Font License 1.1.

@@ -1,0 +1,22 @@
+{
+ "referensi-v1-bouff.mp4": {
+  "ukuran": 7354812,
+  "hasil": {
+   "detik": 51.6,
+   "potong_per_menit": 46.51162790697674,
+   "persen_kilat": 0.0,
+   "persen_hitam": 1.6149870801033592,
+   "persen_goyang": 0.710594315245478
+  }
+ },
+ "referensi-v2-duo-brakatak.mp4": {
+  "ukuran": 9250871,
+  "hasil": {
+   "detik": 63.333333333333336,
+   "potong_per_menit": 35.05263157894737,
+   "persen_kilat": 1.1578947368421053,
+   "persen_hitam": 3.9473684210526314,
+   "persen_goyang": 3.4210526315789473
+  }
+ }
+}

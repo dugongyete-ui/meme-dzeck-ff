@@ -5,12 +5,12 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 
 ## Ringkasan per kategori
 
-- **gif**: 75 file, 12 sudah pernah dipakai, 63 belum
-- **klip**: 112 file, 2 sudah pernah dipakai, 110 belum
+- **gif**: 75 file, 4 sudah pernah dipakai, 71 belum
+- **klip**: 112 file, 11 sudah pernah dipakai, 101 belum
 - **musik**: 2 file, 1 sudah pernah dipakai, 1 belum
 - **overlay**: 14 file, 6 sudah pernah dipakai, 8 belum
-- **sound**: 1845 file, 22 sudah pernah dipakai, 1823 belum
-- **stiker**: 159 file, 4 sudah pernah dipakai, 155 belum
+- **sound**: 1845 file, 28 sudah pernah dipakai, 1817 belum
+- **stiker**: 159 file, 9 sudah pernah dipakai, 150 belum
 
 ## Sound per momen (contoh pilihan, utamakan yang belum dipakai)
 
@@ -78,7 +78,6 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 - `roblox-explosion-sound.mp3` — "Roblox Explosion Sound", 1.7 dtk, belum-pernah-dipakai
 - `vine-boom-sound-effect-full.mp3` — "vine boom sound effect full", 1.88 dtk, belum-pernah-dipakai
 - `minecraft-explosion-meme-sound-effect.mp3` — "Minecraft Explosion Meme Sound Effect", 2.56 dtk, belum-pernah-dipakai
-- `metal-pipe-vine-boom.mp3` — "METAL PIPE VINE BOOM", 2.64 dtk, belum-pernah-dipakai
 - `mi-bombo-duolingo.mp3` — "mi bombo duolingo", 2.69 dtk, belum-pernah-dipakai
 - `cartoon-boomerang.mp3` — "Cartoon Boomerang", 3.16 dtk, belum-pernah-dipakai
 - `capcut-explosion-sound.mp3` — "CapCut explosion sound", 3.24 dtk, belum-pernah-dipakai
@@ -90,6 +89,7 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 - `nuke-bomb.mp3` — "Nuke Bomb!", 5.96 dtk, belum-pernah-dipakai
 - `bass-boosted-999-social-credit-siren.mp3` — "Bass boosted -999 social credit siren", 6.16 dtk, belum-pernah-dipakai
 - `bombastic-side-eye.mp3` — "BOMBASTIC SIDE EYE", 6.41 dtk, belum-pernah-dipakai
+- `explosion-sound.mp3` — "explosion sound", 8.44 dtk, belum-pernah-dipakai
 
 ### ejek-kill-menang (62)
 
@@ -179,8 +179,6 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 
 - `weak-punch.mp3` — "weak punch haha", 0.47 dtk, belum-pernah-dipakai
 - `yey.mp3` — "yey", 0.94 dtk, belum-pernah-dipakai
-- `chuaks.mp3` — "chuaks", 1.1 dtk, belum-pernah-dipakai
-- `hiyakkk.mp3` — "hiyakkk", 1.1 dtk, belum-pernah-dipakai
 - `rehehehe.mp3` — "Rehehehe", 1.38 dtk, belum-pernah-dipakai
 - `wos-haha-hiya.mp3` — "Wos haha hiya", 1.41 dtk, belum-pernah-dipakai
 - `hehe-michael-jackson.mp3` — "HEHE MICHAEL JACKSON!!!!", 1.46 dtk, belum-pernah-dipakai
@@ -199,9 +197,11 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 - `one-piece-brooks-laugh-15-minutes.mp3` — "one piece brooks laugh 15 minutes", 3.06 dtk, belum-pernah-dipakai
 - `ketawa-ketawa-rame.mp3` — "KETAWA KETAWA RAME", 3.21 dtk, belum-pernah-dipakai
 - `ketawa-yourdudh.mp3` — "Ketawa Yourdudh", 3.32 dtk, belum-pernah-dipakai
-- `tapi-boong-hahaha.mp3` — "Tapi Boong hahaha", 3.34 dtk, belum-pernah-dipakai
-- `tapi-boong-hahahaha.mp3` — "TAPI BOONG!!! HAHAHAHA", 3.34 dtk, belum-pernah-dipakai
+- `tapi-boong-hahaha.mp3` — "Tapi Boong hahaha", 3.36 dtk, belum-pernah-dipakai
+- `tapi-boong-hahahaha.mp3` — "TAPI BOONG!!! HAHAHAHA", 3.36 dtk, belum-pernah-dipakai
 - `ketawa-balaraja.mp3` — "Ketawa Balaraja", 3.53 dtk, belum-pernah-dipakai
+- `cat-laugh-meme-1.mp3` — "cat laugh meme 1", 3.63 dtk, belum-pernah-dipakai
+- `kucing-ketawa.mp3` — "kucing ketawa", 3.84 dtk, belum-pernah-dipakai
 
 ### lain-lain (971)
 
@@ -241,8 +241,8 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 - `aku-nak-kau-lompat-tali.mp3` — "Aku nak kau lompat tali", 12.09 dtk, belum-pernah-dipakai
 - `fart-funk_CjJMdYZ.mp3` — "FART FUNK", 12.09 dtk, belum-pernah-dipakai
 - `booyah-free-fire.mp3` — "booyah free fire", 12.12 dtk, belum-pernah-dipakai
-- `ketawa-jahat-milyhya.mp3` — "KETAWA JAHAT MILYHYA", 12.12 dtk, belum-pernah-dipakai
 - `please-speed-i-need-this.mp3` — "Please Speed I Need This", 12.12 dtk, belum-pernah-dipakai
+- `ketawa-jahat-milyhya.mp3` — "KETAWA JAHAT MILYHYA", 12.14 dtk, belum-pernah-dipakai
 - `roblox-in-this-town.mp3` — "Roblox in this town", 12.15 dtk, belum-pernah-dipakai
 - `y2mate.com - gah dayum Extended sound.mp3` — "y2mate.com   gah dayum Extended sound", 12.15 dtk, belum-pernah-dipakai
 - `hmt02-caprice-nokia.mp3` — "hmt02 - caprice_nokia", 12.23 dtk, belum-pernah-dipakai
@@ -265,7 +265,7 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 - `whoosh-clean.mp3` — "whoosh clean", 0.48 dtk, belum-pernah-dipakai
 - `simple-whoosh.mp3` — "Simple whoosh", 0.57 dtk, belum-pernah-dipakai
 - `funny-whoosh.mp3` — "Funny Whoosh", 0.6 dtk, belum-pernah-dipakai
-- `eksena-2-paper-moeny-combine-with-barya-coins.mp3` — "Eksena 2 Paper moeny (combine with barya/coins)", 0.7 dtk, belum-pernah-dipakai
+- `eksena-2-paper-moeny-combine-with-barya-coins.mp3` — "Eksena 2 Paper moeny (combine with barya/coins)", 0.72 dtk, belum-pernah-dipakai
 - `pop-sound-effect_AsEdnw2.mp3` — "Pop Sound Effect", 0.73 dtk, belum-pernah-dipakai
 - `record-scratch-2_WF2Sj1c.mp3` — "Record Scratch WUUUT", 0.81 dtk, belum-pernah-dipakai
 - `anime-cute-pop-estrecho.mp3` — "Anime Cute- POP estrecho", 0.84 dtk, belum-pernah-dipakai
@@ -279,13 +279,13 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 - `Discord Join.mp3` — "Discord Join", 1.25 dtk, belum-pernah-dipakai
 - `messnger-notif.mp3` — "Messnger Notif", 1.31 dtk, belum-pernah-dipakai
 - `yt1s_nYWSz5R.mp3` — "discord join call", 1.31 dtk, belum-pernah-dipakai
-- `error-glitch.mp3` — "Error glitch", 1.33 dtk, belum-pernah-dipakai
-- `tv-error.mp3` — "Tv error", 1.33 dtk, belum-pernah-dipakai
 - `proper-ding_IbfMQYw.mp3` — "Proper Ding", 1.38 dtk, belum-pernah-dipakai
 - `whoosh-dark.mp3` — "whoosh dark", 1.38 dtk, belum-pernah-dipakai
 - `anime-pop-sfx.mp3` — "Anime Pop SFX", 1.46 dtk, belum-pernah-dipakai
 - `pokeball-pokemon-pop.mp3` — "pokeball Pokemon pop", 1.49 dtk, belum-pernah-dipakai
 - `Mario Coin Sound - Sound Effect (HD).mp3` — "Mario Coin Sound   Sound Effect (HD)", 1.74 dtk, belum-pernah-dipakai
+- `confetti-pop-sound-effect.mp3` — "confetti pop sound effect", 1.78 dtk, belum-pernah-dipakai
+- `y2mate.com - Taco Bell  Sound Effect Free No Copyright Sounds.mp3` — "y2mate.com   Taco Bell  Sound Effect Free No Copyright Sounds", 1.88 dtk, belum-pernah-dipakai
 
 ### sedih-kalah-mati (34)
 
@@ -321,7 +321,7 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 - `hansen-damn-bro.mp3` — "Hansen damn bro", 1.2 dtk, belum-pernah-dipakai
 - `are-you-serious-right-neow-bro.mp3` — "Are you serious right neow bro", 1.54 dtk, belum-pernah-dipakai
 - `obrolan-haaaa-heran_w1DjOm5.mp3` — "OBROLAN - Haaaa (Heran)", 1.54 dtk, belum-pernah-dipakai
-- `kobo-absen-bang.mp3` — "kobo absen bang", 1.91 dtk, belum-pernah-dipakai
+- `kobo-absen-bang.mp3` — "kobo absen bang", 1.93 dtk, belum-pernah-dipakai
 - `kita-goyang-lagi-brow.mp3` — "Kita goyang lagi brow", 2.56 dtk, belum-pernah-dipakai
 - `goyang-lagi-bro.mp3` — "Goyang Lagi Bro", 2.59 dtk, belum-pernah-dipakai
 - `astaghfirullah-kamu-ini-berdosa-banget.mp3` — "Astaghfirullah kamu ini berdosa banget", 3.14 dtk, belum-pernah-dipakai
@@ -346,17 +346,8 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 ## Stiker/GIF belum pernah dipakai (kandidat rotasi berikutnya)
 
 
-### stiker (155 belum dipakai)
+### stiker (150 belum dipakai)
 
-- `stiker/indo/stiker-indo-001.jpg`
-- `stiker/indo/stiker-indo-002.jpg`
-- `stiker/indo/stiker-indo-003.jpg`
-- `stiker/indo/stiker-indo-004.jpg`
-- `stiker/indo/stiker-indo-005.jpg`
-- `stiker/indo/stiker-indo-006.jpg`
-- `stiker/indo/stiker-indo-007.jpg`
-- `stiker/indo/stiker-indo-008.jpg`
-- `stiker/indo/stiker-indo-009.jpg`
 - `stiker/indo/stiker-indo-010.jpg`
 - `stiker/indo/stiker-indo-011.jpg`
 - `stiker/indo/stiker-indo-012.jpg`
@@ -388,17 +379,25 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 - `stiker/indo/stiker-indo-038.jpg`
 - `stiker/indo/stiker-indo-039.jpg`
 - `stiker/indo/stiker-indo-040.jpg`
-- …dan 115 lainnya di manifest
+- `stiker/indo/stiker-indo-041.jpg`
+- `stiker/indo/stiker-indo-042.jpg`
+- `stiker/spongebob/stiker-spongebob-001.jpg`
+- `stiker/spongebob/stiker-spongebob-002.jpg`
+- `stiker/spongebob/stiker-spongebob-003.jpg`
+- `stiker/spongebob/stiker-spongebob-004.jpg`
+- `stiker/spongebob/stiker-spongebob-005.jpg`
+- `stiker/spongebob/stiker-spongebob-006.jpg`
+- `stiker/spongebob/stiker-spongebob-007.jpg`
+- …dan 110 lainnya di manifest
 
-### gif (63 belum dipakai)
+### gif (71 belum dipakai)
 
-- `gif/gif-indo/gif-indo-001.gif`
-- `gif/gif-indo/gif-indo-009.gif`
 - `gif/gif-indo/gif-indo-010.gif`
+- `gif/gif-indo/gif-indo-011.gif`
 - `gif/gif-indo/gif-indo-012.gif`
-- `gif/gif-indo/gif-indo-013.gif`
 - `gif/gif-indo/gif-indo-014.gif`
-- `gif/gif-indo/gif-indo-016.gif`
+- `gif/gif-indo/gif-indo-015.gif`
+- `gif/gif-indo/gif-indo-017.gif`
 - `gif/gif-indo/gif-indo-018.gif`
 - `gif/gif-indo/gif-indo-019.gif`
 - `gif/gif-indo/gif-indo-020.gif`
@@ -411,11 +410,14 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 - `gif/gif-indo/gif-indo-027.gif`
 - `gif/gif-indo/gif-indo-028.gif`
 - `gif/gif-indo/gif-indo-029.gif`
+- `gif/gif-indo/gif-indo-030.gif`
 - `gif/gif-indo/gif-indo-031.gif`
 - `gif/gif-indo/gif-indo-032.gif`
 - `gif/gif-indo/gif-indo-033.gif`
+- `gif/gif-indo/gif-indo-034.gif`
 - `gif/gif-indo/gif-indo-035.gif`
 - `gif/gif-indo/gif-indo-036.gif`
+- `gif/gif-indo/gif-indo-037.gif`
 - `gif/gif-indo/gif-indo-038.gif`
 - `gif/gif-indo/gif-indo-039.gif`
 - `gif/gif-indo/gif-indo-040.gif`
@@ -430,9 +432,7 @@ Aturan rotasi: utamakan bahan berlabel `belum-pernah-dipakai` supaya stiker/GIF/
 - `gif/gif-spongebob/gif-spongebob-008.gif`
 - `gif/gif-spongebob/gif-spongebob-009.gif`
 - `gif/gif-spongebob/gif-spongebob-010.gif`
-- `gif/gif-spongebob/gif-spongebob-011.gif`
-- `gif/gif-spongebob/gif-spongebob-012.gif`
-- …dan 23 lainnya di manifest
+- …dan 31 lainnya di manifest
 
 ### overlay (8 belum dipakai)
 

@@ -4,1244 +4,12 @@
  "catatan": "Pilih bahan dari label momen di manifest ini. Utamakan rotasi=belum-pernah-dipakai supaya stiker/gif/sound tidak itu-itu saja.",
  "bahan": [
   {
-   "file": "klip/angry-birds-surprised.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 100,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/bruh.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 150,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/cat-huh.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 114,
-   "dipakai": 1,
-   "momen": "bingung",
-   "rotasi": "sudah-1x",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/cat-scream.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 272,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/cat-strut.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 689,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/explosion.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 167,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/home-alone-scream.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 259,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/nick-young-confused.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 272,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/pexels-anjing-gonggong.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 2236,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/pexels-kucing.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 12428,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/popeyes-side-eye.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 195,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/pug-side-eye.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 122,
-   "dipakai": 1,
-   "momen": "bingung",
-   "rotasi": "sudah-1x",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/shrek-side-eye.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 222,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/spongebob-terrified.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 121,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/071-hehe 720p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 560,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/072-Michael Rosen - Nice.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 176,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/073-mentahan kucing tolol ft (Dedy Corbuzier).mp4",
-   "kategori": "klip",
-   "ukuran_kb": 368,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-komentar/074-videoplayback.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 108,
-   "dipakai": 0,
-   "momen": "transisi",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/075-Metal Gear Solid Game Over screen Clean background_1080pFHR.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 448,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-komentar/076-Plankton yess.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 192,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/077-Scene Meme Lempar Komputer Ke Tempat Sampah.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 480,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/078-Ksi and Deji screaming facecam.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 528,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/079-Eww dude WTF (Original meme HD).mp4",
-   "kategori": "klip",
-   "ukuran_kb": 432,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-komentar/080-BRUH meme (ORIGINAL).mp4",
-   "kategori": "klip",
-   "ukuran_kb": 64,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-komentar/081-Kevin Hart  Meme_720p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 208,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/082-What meme.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 608,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/083-Budi 01.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 560,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/084-Ngiong sound effects_1080pFHR.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 304,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-komentar/085-mentahan meme bocah teriak Huh.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 192,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/086-Orang Ketawa Langsung Nangis Meme - Mentahan meme.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 464,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/087-Speedrun.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 3568,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/088-Monyet Bermain laptopkomputer lucu banget guys_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 272,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/089-TEPUK JIDAT  Scene Meme HD_1080p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 464,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-komentar/090-Man Ray Slap .mp4",
-   "kategori": "klip",
-   "ukuran_kb": 64,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/091-Try_me_bitch_original_3XXpcVt0dLo_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 286,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-komentar/092-Selamat anda kena prank.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 1593,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/093-SCENE VIDEO - FUNNY LAUGHT (EDIT).mp4",
-   "kategori": "klip",
-   "ukuran_kb": 416,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/094-summit1rage.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 608,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-komentar/095-iyak .mp4",
-   "kategori": "klip",
-   "ukuran_kb": 320,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/096-40.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 224,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/097-Ini Ngelek Ini Ngelek Ini Ngelek Jaringan Telkomsel Macam Tai Kang Tower_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 320,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/098-Windah kaget.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 464,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/099-Angry gamer.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 528,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-komentar/100-CallMeCarson Crying Original Meme.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 160,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Anime Speed Lines v 4_480p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 368,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/Bald head slap meme_1080p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 336,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/Berlama-lama Kemudian - Spongebob Time Card Indonesia - HD.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 96,
-   "dipakai": 0,
-   "momen": "transisi",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/Black guy crying meme_480p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 272,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/Dedy Corbuzier Tolol banget.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 464,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/EFFECT TV RUSAK DOWLOAD(720P_HD).mp4",
-   "kategori": "klip",
-   "ukuran_kb": 385,
-   "dipakai": 0,
-   "momen": "transisi",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/GG.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 624,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Good Job!.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 80,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/IM GUY.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 592,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/Ih WIBU!!! - Eno Bening (HD).mp4",
-   "kategori": "klip",
-   "ukuran_kb": 240,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Imam joming ketawa.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 432,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Jewish Laugh  Original Meme Video_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 112,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/KEKEYI O O YA O YA O YA BONGKAR _480p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 160,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/KSI - NO NO NO YES YES YES __ GREEN SCREEN.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 736,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/KUNGFU car gear shifting_480p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 272,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/Ketawa ngakak wkwk.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 480,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Kodok bhizer madefake men Viral Tik tok_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 176,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Korean gamer.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 416,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Lets Go Car Meme Original Clip.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 432,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Lima menit kemudian.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 112,
-   "dipakai": 0,
-   "momen": "transisi",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/MLI eh tapi boong hahaha buat videoexe_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 192,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Macam Tak Betul Budak Ni - Scene Meme HD.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 128,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Meme scene __ Ledakan nuklir.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 328,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Minion what .mp4",
-   "kategori": "klip",
-   "ukuran_kb": 16,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/Ngeteh asu _360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 336,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/ORANG NANGIS_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 240,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Oh My God Wow.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 1120,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/POLOSAN BANG BUDI NGOMONG _GAK USAH KETAWA KALIAN!_.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 160,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Penguinz0 (cr1tikal) Yeah Baby! That’s what I’ve been waiting for!.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 400,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Pewdiepie hmmm_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 192,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Please Stand By meme_1080pFHR.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 224,
-   "dipakai": 0,
-   "momen": "transisi",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/Reaction for empty wallet_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 80,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Runn 51.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 576,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/Scene tv rusak.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 384,
-   "dipakai": 0,
-   "momen": "transisi",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Screaming BeaverMarmot LOL_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 240,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Sementara itu di Suatu Dimensi yang Lain.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 32,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Sound Effect- ORANG LATAH NGOMONG KONTOL.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 400,
-   "dipakai": 0,
-   "momen": "transisi",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Suami ahhhahaha.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 480,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/TOlol.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 672,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/TV ErrorStand By Screen SoundVideo Effect_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 208,
-   "dipakai": 0,
-   "momen": "transisi",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Tak Bilangin Mamaku Kau_480p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 608,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/That was easy.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 160,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/The Next Day _ SpongeBob Time Card #47.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 64,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/UHHH... _ SpongeBob Time Card #19.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 48,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Wait A Minute, Who Are You Meme.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 624,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/What The Fuck.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 544,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/What the Fu Who Killed Captain Alex_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 96,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/Yametekudasai_480p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 288,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/Zias laughing_480p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 112,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/[Green Screen] YouTube Rewind 2018 Will Smith Ending \\'That\\'s Hot\\' Meme Template.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 448,
-   "dipakai": 0,
-   "momen": "transisi",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/a few moment.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 112,
-   "dipakai": 0,
-   "momen": "transisi",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/all scene tolol deady.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 480,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/black guy walking.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 304,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/diam dul_540p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 192,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/explosion meme_bcsB3W8Bwp4_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 121,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/fat guy laughing in car meme  big guy laughing in car meme  big guy laughing in car meme template_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 208,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/gottem.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 10688,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/hold up wait a minute meme.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 160,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/japanese win.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 144,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/ketawa asep 1_1080p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 352,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/komputer dirusak.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 560,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/lets go.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 592,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "rusak",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/mutahar laugh in hd 60 frames per second_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 320,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/okeh.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 720,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/rasanya anjing banget_360p.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 192,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "klip/youtube-deskripsi/supa Hot Fire Oooohhhhh meme.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 352,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/tidur ditabok.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 608,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "klip/youtube-deskripsi/why u crying vine.mp4",
-   "kategori": "klip",
-   "ukuran_kb": 96,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diperbaiki",
-   "boleh_dipakai": true
-  },
-  {
    "file": "gif/gif-indo/gif-indo-001.gif",
    "kategori": "gif",
    "ukuran_kb": 822,
-   "dipakai": 0,
+   "dipakai": 1,
    "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
+   "rotasi": "sudah-1x",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1250,9 +18,9 @@
    "file": "gif/gif-indo/gif-indo-009.gif",
    "kategori": "gif",
    "ukuran_kb": 15,
-   "dipakai": 0,
+   "dipakai": 1,
    "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
+   "rotasi": "sudah-1x",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1272,9 +40,9 @@
    "file": "gif/gif-indo/gif-indo-011.gif",
    "kategori": "gif",
    "ukuran_kb": 94,
-   "dipakai": 1,
+   "dipakai": 0,
    "momen": "menang",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1294,12 +62,12 @@
    "file": "gif/gif-indo/gif-indo-013.gif",
    "kategori": "gif",
    "ukuran_kb": 198,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
+   "dipakai": 1,
+   "momen": "kill",
+   "rotasi": "sudah-1x",
    "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
+   "status": "ok",
+   "boleh_dipakai": true
   },
   {
    "file": "gif/gif-indo/gif-indo-014.gif",
@@ -1316,9 +84,9 @@
    "file": "gif/gif-indo/gif-indo-015.gif",
    "kategori": "gif",
    "ukuran_kb": 892,
-   "dipakai": 1,
+   "dipakai": 0,
    "momen": "ketawa",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1327,9 +95,9 @@
    "file": "gif/gif-indo/gif-indo-016.gif",
    "kategori": "gif",
    "ukuran_kb": 380,
-   "dipakai": 0,
+   "dipakai": 1,
    "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
+   "rotasi": "sudah-1x",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1338,9 +106,9 @@
    "file": "gif/gif-indo/gif-indo-017.gif",
    "kategori": "gif",
    "ukuran_kb": 482,
-   "dipakai": 1,
+   "dipakai": 0,
    "momen": "kill",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1394,11 +162,11 @@
    "kategori": "gif",
    "ukuran_kb": 22,
    "dipakai": 0,
-   "momen": "blokir",
+   "momen": "netral",
    "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
+   "status": "ok",
+   "boleh_dipakai": true
   },
   {
    "file": "gif/gif-indo/gif-indo-023.gif",
@@ -1449,11 +217,11 @@
    "kategori": "gif",
    "ukuran_kb": 67,
    "dipakai": 0,
-   "momen": "blokir",
+   "momen": "netral",
    "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
+   "status": "ok",
+   "boleh_dipakai": true
   },
   {
    "file": "gif/gif-indo/gif-indo-028.gif",
@@ -1481,9 +249,9 @@
    "file": "gif/gif-indo/gif-indo-030.gif",
    "kategori": "gif",
    "ukuran_kb": 1674,
-   "dipakai": 1,
+   "dipakai": 0,
    "momen": "netral",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1525,9 +293,9 @@
    "file": "gif/gif-indo/gif-indo-034.gif",
    "kategori": "gif",
    "ukuran_kb": 92,
-   "dipakai": 1,
+   "dipakai": 0,
    "momen": "kaget",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1558,9 +326,9 @@
    "file": "gif/gif-indo/gif-indo-037.gif",
    "kategori": "gif",
    "ukuran_kb": 365,
-   "dipakai": 1,
+   "dipakai": 0,
    "momen": "bingung",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1570,11 +338,11 @@
    "kategori": "gif",
    "ukuran_kb": 343,
    "dipakai": 0,
-   "momen": "blokir",
+   "momen": "kaget",
    "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
+   "status": "ok",
+   "boleh_dipakai": true
   },
   {
    "file": "gif/gif-indo/gif-indo-039.gif",
@@ -1756,9 +524,9 @@
    "file": "gif/gif-spongebob/gif-spongebob-014.gif",
    "kategori": "gif",
    "ukuran_kb": 144,
-   "dipakai": 1,
+   "dipakai": 0,
    "momen": "menang",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1789,9 +557,9 @@
    "file": "gif/gif-spongebob/gif-spongebob-017.gif",
    "kategori": "gif",
    "ukuran_kb": 138,
-   "dipakai": 3,
+   "dipakai": 0,
    "momen": "kill",
-   "rotasi": "sudah-3x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1899,9 +667,9 @@
    "file": "gif/gif-spongebob/gif-spongebob-027.gif",
    "kategori": "gif",
    "ukuran_kb": 32,
-   "dipakai": 1,
+   "dipakai": 0,
    "momen": "netral",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1932,9 +700,9 @@
    "file": "gif/gif-spongebob/gif-spongebob-030.gif",
    "kategori": "gif",
    "ukuran_kb": 408,
-   "dipakai": 1,
+   "dipakai": 0,
    "momen": "kill",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -1965,9 +733,9 @@
    "file": "gif/gif-spongebob/gif-spongebob-033.gif",
    "kategori": "gif",
    "ukuran_kb": 341,
-   "dipakai": 1,
+   "dipakai": 0,
    "momen": "netral",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -2053,10 +821,3021 @@
    "file": "gif/gif-spongebob/gif-spongebob-041.gif",
    "kategori": "gif",
    "ukuran_kb": 117,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/angry-birds-surprised.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 100,
+   "dipakai": 1,
+   "momen": "netral",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/bruh.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 150,
+   "dipakai": 1,
+   "momen": "kill",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/cat-huh.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 114,
+   "dipakai": 1,
+   "momen": "bingung",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/cat-scream.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 272,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/cat-strut.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 689,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/explosion.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 167,
+   "dipakai": 1,
+   "momen": "netral",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/home-alone-scream.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 259,
    "dipakai": 1,
    "momen": "kaget",
    "rotasi": "sudah-1x",
    "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/nick-young-confused.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 272,
+   "dipakai": 1,
+   "momen": "kaget",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/pexels-anjing-gonggong.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 2236,
+   "dipakai": 2,
+   "momen": "netral",
+   "rotasi": "sudah-2x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/pexels-kucing.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 12428,
+   "dipakai": 1,
+   "momen": "netral",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/popeyes-side-eye.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 195,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/pug-side-eye.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 122,
+   "dipakai": 1,
+   "momen": "bingung",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/shrek-side-eye.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 222,
+   "dipakai": 1,
+   "momen": "kill",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/spongebob-terrified.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 121,
+   "dipakai": 1,
+   "momen": "kaget",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/071-hehe 720p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 302,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/072-Michael Rosen - Nice.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 203,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/073-mentahan kucing tolol ft (Dedy Corbuzier).mp4",
+   "kategori": "klip",
+   "ukuran_kb": 378,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/074-videoplayback.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 108,
+   "dipakai": 0,
+   "momen": "transisi",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/075-Metal Gear Solid Game Over screen Clean background_1080pFHR.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 448,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-komentar/076-Plankton yess.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 187,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/077-Scene Meme Lempar Komputer Ke Tempat Sampah.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 515,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/078-Ksi and Deji screaming facecam.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 609,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/079-Eww dude WTF (Original meme HD).mp4",
+   "kategori": "klip",
+   "ukuran_kb": 385,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/080-BRUH meme (ORIGINAL).mp4",
+   "kategori": "klip",
+   "ukuran_kb": 64,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-komentar/081-Kevin Hart  Meme_720p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 279,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/082-What meme.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 459,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/083-Budi 01.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 291,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/084-Ngiong sound effects_1080pFHR.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 304,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-komentar/085-mentahan meme bocah teriak Huh.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 182,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/086-Orang Ketawa Langsung Nangis Meme - Mentahan meme.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 457,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/087-Speedrun.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 2175,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/088-Monyet Bermain laptopkomputer lucu banget guys_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 311,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/089-TEPUK JIDAT  Scene Meme HD_1080p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 464,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-komentar/090-Man Ray Slap .mp4",
+   "kategori": "klip",
+   "ukuran_kb": 36,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/091-Try_me_bitch_original_3XXpcVt0dLo_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 286,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/092-Selamat anda kena prank.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 1593,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/093-SCENE VIDEO - FUNNY LAUGHT (EDIT).mp4",
+   "kategori": "klip",
+   "ukuran_kb": 531,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/094-summit1rage.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 608,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-komentar/095-iyak .mp4",
+   "kategori": "klip",
+   "ukuran_kb": 275,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/096-40.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 223,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/097-Ini Ngelek Ini Ngelek Ini Ngelek Jaringan Telkomsel Macam Tai Kang Tower_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 490,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/098-Windah kaget.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 172,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/099-Angry gamer.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 217,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-komentar/100-CallMeCarson Crying Original Meme.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 179,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Anime Speed Lines v 4_480p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 368,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/Bald head slap meme_1080p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 336,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/Berlama-lama Kemudian - Spongebob Time Card Indonesia - HD.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 96,
+   "dipakai": 0,
+   "momen": "transisi",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/Black guy crying meme_480p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 272,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/Dedy Corbuzier Tolol banget.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 309,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/EFFECT TV RUSAK DOWLOAD(720P_HD).mp4",
+   "kategori": "klip",
+   "ukuran_kb": 385,
+   "dipakai": 0,
+   "momen": "transisi",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/GG.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 122,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Good Job!.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 89,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/IM GUY.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 592,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/Ih WIBU!!! - Eno Bening (HD).mp4",
+   "kategori": "klip",
+   "ukuran_kb": 169,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Imam joming ketawa.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 486,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Jewish Laugh  Original Meme Video_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 135,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/KEKEYI O O YA O YA O YA BONGKAR _480p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 160,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/KSI - NO NO NO YES YES YES __ GREEN SCREEN.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 680,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/KUNGFU car gear shifting_480p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 272,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/Ketawa ngakak wkwk.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 205,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Kodok bhizer madefake men Viral Tik tok_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 227,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Korean gamer.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 202,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Lets Go Car Meme Original Clip.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 443,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Lima menit kemudian.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 105,
+   "dipakai": 0,
+   "momen": "transisi",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/MLI eh tapi boong hahaha buat videoexe_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 249,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Macam Tak Betul Budak Ni - Scene Meme HD.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 103,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Meme scene __ Ledakan nuklir.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 328,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Minion what .mp4",
+   "kategori": "klip",
+   "ukuran_kb": 16,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/Ngeteh asu _360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 366,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/ORANG NANGIS_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 225,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Oh My God Wow.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 260,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/POLOSAN BANG BUDI NGOMONG _GAK USAH KETAWA KALIAN!_.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 176,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Penguinz0 (cr1tikal) Yeah Baby! That’s what I’ve been waiting for!.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 373,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Pewdiepie hmmm_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 244,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Please Stand By meme_1080pFHR.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 224,
+   "dipakai": 0,
+   "momen": "transisi",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/Reaction for empty wallet_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 46,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Runn 51.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 576,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/Scene tv rusak.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 737,
+   "dipakai": 0,
+   "momen": "transisi",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Screaming BeaverMarmot LOL_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 210,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Sementara itu di Suatu Dimensi yang Lain.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 28,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Sound Effect- ORANG LATAH NGOMONG KONTOL.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 436,
+   "dipakai": 0,
+   "momen": "transisi",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Suami ahhhahaha.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 138,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/TOlol.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 204,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/TV ErrorStand By Screen SoundVideo Effect_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 390,
+   "dipakai": 0,
+   "momen": "transisi",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Tak Bilangin Mamaku Kau_480p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 608,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/That was easy.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 187,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/The Next Day _ SpongeBob Time Card #47.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 64,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/UHHH... _ SpongeBob Time Card #19.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 58,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Wait A Minute, Who Are You Meme.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 595,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/What The Fuck.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 544,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/What the Fu Who Killed Captain Alex_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 105,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/Yametekudasai_480p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 288,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/Zias laughing_480p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 112,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/[Green Screen] YouTube Rewind 2018 Will Smith Ending \\'That\\'s Hot\\' Meme Template.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 368,
+   "dipakai": 0,
+   "momen": "transisi",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/a few moment.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 151,
+   "dipakai": 0,
+   "momen": "transisi",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/all scene tolol deady.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 431,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/black guy walking.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 327,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/diam dul_540p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 120,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/explosion meme_bcsB3W8Bwp4_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 121,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/fat guy laughing in car meme  big guy laughing in car meme  big guy laughing in car meme template_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 196,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/gottem.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 2106,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/hold up wait a minute meme.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 170,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/japanese win.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 129,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/ketawa asep 1_1080p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 352,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/komputer dirusak.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 448,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/lets go.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 592,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "rusak",
+   "boleh_dipakai": false
+  },
+  {
+   "file": "klip/youtube-deskripsi/mutahar laugh in hd 60 frames per second_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 391,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/okeh.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 174,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/rasanya anjing banget_360p.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 200,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/supa Hot Fire Oooohhhhh meme.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 414,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/tidur ditabok.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 410,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "klip/youtube-deskripsi/why u crying vine.mp4",
+   "kategori": "klip",
+   "ukuran_kb": 122,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "diperbaiki",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-001.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 58,
+   "dipakai": 1,
+   "momen": "netral",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-002.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 33,
+   "dipakai": 1,
+   "momen": "netral",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-003.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 32,
+   "dipakai": 1,
+   "momen": "netral",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-004.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 36,
+   "dipakai": 1,
+   "momen": "kill",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-005.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 40,
+   "dipakai": 1,
+   "momen": "kaget",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-006.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 55,
+   "dipakai": 1,
+   "momen": "netral",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-007.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 29,
+   "dipakai": 1,
+   "momen": "bingung",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-008.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 51,
+   "dipakai": 1,
+   "momen": "netral",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-009.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 25,
+   "dipakai": 1,
+   "momen": "kaget",
+   "rotasi": "sudah-1x",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-010.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 29,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-011.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 53,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-012.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 39,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-013.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 33,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-014.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 23,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-015.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 23,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-016.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 57,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-017.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 32,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-018.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 73,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-019.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 32,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-020.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 67,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-021.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 62,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-022.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 37,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-023.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 55,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-024.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 36,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-025.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 70,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-026.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 57,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-027.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 12,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-028.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 44,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-029.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 102,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-030.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 24,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-031.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 51,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-032.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 51,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-033.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 40,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-034.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 47,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-035.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 54,
+   "dipakai": 0,
+   "momen": "tunjuk",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-036.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 40,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-037.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 19,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-038.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 99,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-039.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 37,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-040.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 40,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-041.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 80,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/indo/stiker-indo-042.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 22,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-001.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 38,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-002.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 41,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-003.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 22,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-004.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 33,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-005.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 46,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-006.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 59,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-007.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 19,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-008.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 23,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-009.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 18,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-010.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 46,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-011.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 38,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-012.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 41,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-013.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 27,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-014.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 26,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-015.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 19,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-016.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 43,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-017.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 16,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-018.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 20,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-019.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 41,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-020.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 36,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-021.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 27,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-022.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 40,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-023.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 72,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-024.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 38,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-025.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 24,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-026.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 55,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-027.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 42,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-028.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 35,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-029.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 42,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-030.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 37,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-031.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 46,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-032.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 55,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-033.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 32,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-034.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 41,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-035.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 43,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-036.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 34,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-037.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 29,
+   "dipakai": 0,
+   "momen": "tunjuk",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-038.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 21,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-039.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 55,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-040.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 52,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-041.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 51,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-042.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 45,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/spongebob/stiker-spongebob-043.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 64,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-001.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 51,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "kembar_dari": "stiker/lama/apakah-saya-peduli.jpg",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-002.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 37,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-003.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 15,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-004.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 66,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-005.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 16,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-006.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 49,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-007.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 48,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-008.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 28,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-009.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 43,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-010.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 33,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-011.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 15,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-012.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 20,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-013.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 42,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-014.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 39,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-015.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 29,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-016.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 25,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-017.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 37,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-018.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 43,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-019.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 57,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-020.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 58,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-021.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 40,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-022.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 25,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-023.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 41,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-024.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 38,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "kembar_dari": "stiker/lama/ea-spongebob.jpg",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-025.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 30,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-026.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 48,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-027.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 28,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-028.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 18,
+   "dipakai": 0,
+   "momen": "tunjuk",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-029.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 25,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-030.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 33,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-031.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 27,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-032.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 12,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-033.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 82,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-034.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 42,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-035.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 37,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-036.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 37,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-037.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 44,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/wa/stiker-wa-038.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 27,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/05bbbd83-39b4-4537-9e4c-6d3a72cb6840.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 14,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/1235fd1d-2af2-46be-ba7b-24a09914e439.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 14,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/25-08-2023-09-24-592syf6-sticker0.webp",
+   "kategori": "stiker",
+   "ukuran_kb": 11,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/263275f2-4219-4c64-9926-e1bfeadfe424.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 37,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/31f541b9-61b1-4df7-8359-ff06dcbff1a0.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 42,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/370499cf8480bf30875ab6c787aefe50.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 45,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/69d87d13-67fc-4c56-874e-1720277739ca.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 30,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/74ec567e-29d6-42f3-a5fc-3eafcfdb998a.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 68,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/CS-GO__Ngeri_Juga_Lo_Kids.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 7,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/Naruto_Orochimaru.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 10,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/Uni_bakwan.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 46,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/apa-coba.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 12,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/apakah-saya-peduli.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 51,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/c5891f06-b177-4a1a-a3cc-59727fb2980b.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 54,
+   "dipakai": 0,
+   "momen": "menang",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/damn-bro.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 40,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "kembar_dari": "stiker/indo/stiker-indo-005.jpg",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/e291fd10-2724-449b-8b52-ee79c09b40a4.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 30,
+   "dipakai": 0,
+   "momen": "ketawa",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/ea-spongebob.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 38,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/f83651b1-a2ea-49fa-b36f-4783ef68c1d6.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 13,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/hati2-bang.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 24,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/ijin-tampil.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 36,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "kembar_dari": "stiker/indo/stiker-indo-004.jpg",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/images__1.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 19,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/images__2.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 24,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/images__4.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 29,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/images__5.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 30,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/images__6.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 28,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/images__7.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 24,
+   "dipakai": 0,
+   "momen": "mati",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/images__8.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 17,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/jangan-dikasitau.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 55,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "kembar_dari": "stiker/indo/stiker-indo-006.jpg",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/kucing.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 46,
+   "dipakai": 0,
+   "momen": "sakit",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/logikanya_dimana.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 40,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/mikir_kids_meme.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 31,
+   "dipakai": 0,
+   "momen": "bingung",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/nah-ini.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 57,
+   "dipakai": 0,
+   "momen": "kill",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "kembar_dari": "stiker/indo/stiker-indo-026.jpg",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/pura-pura_gak_liat.jpeg",
+   "kategori": "stiker",
+   "ukuran_kb": 34,
+   "dipakai": 0,
+   "momen": "tunjuk",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/survei-membuktikan.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 13,
+   "dipakai": 0,
+   "momen": "tunjuk",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/verifikasi-selesai.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 32,
+   "dipakai": 0,
+   "momen": "netral",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "kembar_dari": "stiker/indo/stiker-indo-003.jpg",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "stiker/lama/wo-ya-boleh.jpg",
+   "kategori": "stiker",
+   "ukuran_kb": 33,
+   "dipakai": 0,
+   "momen": "kaget",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "dilihat",
+   "status": "ok",
+   "kembar_dari": "stiker/indo/stiker-indo-002.jpg",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "musik/musik-background-QKThr.mp3",
+   "kategori": "musik",
+   "ukuran_kb": 2197,
+   "dipakai": 2,
+   "momen": "musik-background",
+   "rotasi": "sudah-2x",
+   "sumber_label": "nama-file",
+   "status": "ok",
+   "boleh_dipakai": true
+  },
+  {
+   "file": "musik/phonk-bed-162bpm-original.mp3",
+   "kategori": "musik",
+   "ukuran_kb": 1124,
+   "dipakai": 0,
+   "momen": "musik-background",
+   "rotasi": "belum-pernah-dipakai",
+   "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
   },
@@ -2371,7 +4150,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "musik/musik-background-QKThr.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/Awkward Moment.mp3",
@@ -2892,7 +4671,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-e-lutador.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/aaaiiiaiiii-aiiiiii.mp3",
@@ -3132,11 +4911,11 @@
    "file": "sound/aduhh.mp3",
    "kategori": "sound",
    "ukuran_kb": 8,
-   "dipakai": 2,
+   "dipakai": 3,
    "durasi_detik": 0.5,
    "deskripsi": "Aduhh",
    "momen": "sedih-kalah-mati",
-   "rotasi": "sudah-2x",
+   "rotasi": "sudah-3x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -3249,11 +5028,11 @@
    "file": "sound/ahh-disappearing-scream.mp3",
    "kategori": "sound",
    "ukuran_kb": 37,
-   "dipakai": 0,
+   "dipakai": 1,
    "durasi_detik": 2.35,
    "deskripsi": "Ahh disappearing scream",
    "momen": "kaget-teriak",
-   "rotasi": "belum-pernah-dipakai",
+   "rotasi": "sudah-1x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -3261,9 +5040,9 @@
   {
    "file": "sound/ahh-jangan-dong.mp3",
    "kategori": "sound",
-   "ukuran_kb": 127,
+   "ukuran_kb": 51,
    "dipakai": 0,
-   "durasi_detik": 3.24,
+   "durasi_detik": 3.27,
    "deskripsi": "Ahh Jangan Dong",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
@@ -3426,7 +5205,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/akh.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/aku-berlutut.mp3",
@@ -3639,9 +5418,9 @@
   {
    "file": "sound/all-my-fellaz.mp3",
    "kategori": "sound",
-   "ukuran_kb": 277,
+   "ukuran_kb": 278,
    "dipakai": 0,
-   "durasi_detik": 17.74,
+   "durasi_detik": 17.76,
    "deskripsi": "all my fellaz",
    "momen": "musik-atau-klip-panjang",
    "rotasi": "belum-pernah-dipakai",
@@ -3795,9 +5574,9 @@
   {
    "file": "sound/ambatukum-3000.mp3",
    "kategori": "sound",
-   "ukuran_kb": 120,
+   "ukuran_kb": 121,
    "dipakai": 0,
-   "durasi_detik": 7.68,
+   "durasi_detik": 7.7,
    "deskripsi": "ambatukum 3000",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
@@ -3912,9 +5691,9 @@
   {
    "file": "sound/ampun-dijee.mp3",
    "kategori": "sound",
-   "ukuran_kb": 231,
+   "ukuran_kb": 232,
    "dipakai": 0,
-   "durasi_detik": 14.81,
+   "durasi_detik": 14.83,
    "deskripsi": "AMPUN DIJEE",
    "momen": "musik-atau-klip-panjang",
    "rotasi": "belum-pernah-dipakai",
@@ -4090,7 +5869,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/anime-ahh.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/anime-ahhhh.mp3",
@@ -4200,11 +5979,11 @@
    "file": "sound/anime-wow-sound-effect.mp3",
    "kategori": "sound",
    "ukuran_kb": 66,
-   "dipakai": 1,
+   "dipakai": 2,
    "durasi_detik": 4.21,
    "deskripsi": "Anime Wow",
    "momen": "kaget-teriak",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -4356,11 +6135,11 @@
    "file": "sound/apaan-tuh.mp3",
    "kategori": "sound",
    "ukuran_kb": 225,
-   "dipakai": 1,
+   "dipakai": 0,
    "durasi_detik": 9.59,
    "deskripsi": "Apaan Tuh",
    "momen": "kaget-teriak",
-   "rotasi": "sudah-1x",
+   "rotasi": "belum-pernah-dipakai",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -4403,7 +6182,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/aplausos_2.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/aplausos_3.mp3",
@@ -4963,7 +6742,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/awas-ombak-awas-ombak-tetteetet.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/awas-ombakkks.mp3",
@@ -5276,7 +7055,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/bad-to-the-bone-meme (1).mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/baiklah-bodoh-waktumu-habis.mp3",
@@ -5576,7 +7355,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/average-truck-in-indonesia-sound-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/basuri-funk.mp3",
@@ -5681,7 +7460,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/average-truck-in-indonesia-sound-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/bats-activation.mp3",
@@ -6076,9 +7855,9 @@
   {
    "file": "sound/blush-rizz-sound-effect.mp3",
    "kategori": "sound",
-   "ukuran_kb": 76,
+   "ukuran_kb": 31,
    "dipakai": 0,
-   "durasi_detik": 1.93,
+   "durasi_detik": 1.96,
    "deskripsi": "blush (rizz) sound effect",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
@@ -6090,11 +7869,11 @@
    "file": "sound/bo-womp.mp3",
    "kategori": "sound",
    "ukuran_kb": 64,
-   "dipakai": 1,
+   "dipakai": 2,
    "durasi_detik": 1.18,
    "deskripsi": "Bo-womp",
    "momen": "ejek-kill-menang",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -6176,7 +7955,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/bone-crack-meme.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/bongo-hit.mp3",
@@ -6208,11 +7987,11 @@
    "file": "sound/bonk-meme.mp3",
    "kategori": "sound",
    "ukuran_kb": 4,
-   "dipakai": 2,
+   "dipakai": 5,
    "durasi_detik": 0.47,
    "deskripsi": "bonk meme",
    "momen": "ejek-kill-menang",
-   "rotasi": "sudah-2x",
+   "rotasi": "sudah-5x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -6229,7 +8008,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/bonk-meme.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/bonnies-lullaby.mp3",
@@ -6724,7 +8503,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/candyland-cat-meme (1).mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/cantik-banget.mp3",
@@ -7276,11 +9055,11 @@
    "file": "sound/children-yey-sfx.mp3",
    "kategori": "sound",
    "ukuran_kb": 131,
-   "dipakai": 1,
+   "dipakai": 2,
    "durasi_detik": 5.36,
    "deskripsi": "CHILDREN YEY (SFX)",
    "momen": "ketawa-ngeledek",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -7367,11 +9146,11 @@
    "file": "sound/chuaks.mp3",
    "kategori": "sound",
    "ukuran_kb": 17,
-   "dipakai": 0,
+   "dipakai": 2,
    "durasi_detik": 1.1,
    "deskripsi": "chuaks",
    "momen": "ketawa-ngeledek",
-   "rotasi": "belum-pernah-dipakai",
+   "rotasi": "sudah-2x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -7588,15 +9367,15 @@
    "file": "sound/confetti-pop-sound.mp3",
    "kategori": "sound",
    "ukuran_kb": 28,
-   "dipakai": 1,
+   "dipakai": 2,
    "durasi_detik": 1.78,
    "deskripsi": "confetti pop sound",
    "momen": "notifikasi-ui",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/confetti-pop-sound-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/confused-cross-eyed-kitten-meme.mp3",
@@ -7857,7 +9636,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/chuaks.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/cuffem-fart.mp3",
@@ -7988,7 +9767,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/dana-notification.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/danger-alarm-sound-effect-meme.mp3",
@@ -8015,7 +9794,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/999-social-credit-siren.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/dari-mana-duit-nya.mp3",
@@ -8112,11 +9891,11 @@
    "file": "sound/deg-deg-sussy.mp3",
    "kategori": "sound",
    "ukuran_kb": 274,
-   "dipakai": 1,
+   "dipakai": 2,
    "durasi_detik": 17.54,
    "deskripsi": "( ͠° ͟ʖ ͡°) sussy?",
    "momen": "musik-atau-klip-panjang",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -8289,7 +10068,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/diantara-ku-dan-sawit.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/ding-sound-effect_1.mp3",
@@ -8316,7 +10095,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/ding-sound-effect_1.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/discord-boom.mp3",
@@ -8369,7 +10148,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/discord-nofications.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/divine-secret-catch-fisch.mp3",
@@ -8968,7 +10747,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/eh-eh-eh-ehhhhhhhhhhh.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/ehh-ehh-ehhhh.mp3",
@@ -8982,7 +10761,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/eh-eh-eh-ehhhhhhhhhhh.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/eits-tidak-kenaa.mp3",
@@ -9002,7 +10781,7 @@
    "kategori": "sound",
    "ukuran_kb": 11,
    "dipakai": 0,
-   "durasi_detik": 0.7,
+   "durasi_detik": 0.72,
    "deskripsi": "Eksena 2 Paper moeny (combine with barya/coins)",
    "momen": "notifikasi-ui",
    "rotasi": "belum-pernah-dipakai",
@@ -9144,11 +10923,11 @@
    "file": "sound/error-glitch.mp3",
    "kategori": "sound",
    "ukuran_kb": 32,
-   "dipakai": 0,
+   "dipakai": 1,
    "durasi_detik": 1.33,
    "deskripsi": "Error glitch",
    "momen": "notifikasi-ui",
-   "rotasi": "belum-pernah-dipakai",
+   "rotasi": "sudah-1x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -9236,7 +11015,7 @@
    "kategori": "sound",
    "ukuran_kb": 180,
    "dipakai": 0,
-   "durasi_detik": 11.5,
+   "durasi_detik": 11.52,
    "deskripsi": "ewe ewe deankt",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
@@ -9249,14 +11028,14 @@
    "kategori": "sound",
    "ukuran_kb": 180,
    "dipakai": 0,
-   "durasi_detik": 11.5,
+   "durasi_detik": 11.52,
    "deskripsi": "ewe ewe",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
    "sumber_label": "nama-file",
    "status": "diperbaiki",
    "kembar_dari": "sound/ewe-ewe-deankt.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/ewek-ewek-ewek.mp3",
@@ -9452,7 +11231,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/faaah.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/fading-scream.mp3",
@@ -9557,7 +11336,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/fahh-pump.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/fahhh_KcgAXfs.mp3",
@@ -9584,7 +11363,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/fahhh_KcgAXfs.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/fahhhhh.mp3",
@@ -9611,7 +11390,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/fahh-pump.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/fahhhhhhhhh_KSB1Rm5.mp3",
@@ -9651,7 +11430,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/fahhhhhhhhhhhhhh.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/falling-whistle.mp3",
@@ -9761,11 +11540,11 @@
    "file": "sound/fast-whoosh.mp3",
    "kategori": "sound",
    "ukuran_kb": 38,
-   "dipakai": 2,
+   "dipakai": 3,
    "durasi_detik": 1.2,
    "deskripsi": "Fast whoosh",
    "momen": "notifikasi-ui",
-   "rotasi": "sudah-2x",
+   "rotasi": "sudah-3x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -10094,7 +11873,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/foto_btYFRHF.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/foxy-jumpscare-fnaf-2_wQsvjbR.mp3",
@@ -10173,7 +11952,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/baby-laughing-meme.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/frog-laughing-meme.mp3",
@@ -10304,7 +12083,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/1-000-000-000-iq.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/garett.mp3",
@@ -10812,7 +12591,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/ghop-gop-gop.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/goyang-dumang-dance-by-ikok.mp3",
@@ -11866,7 +13645,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/hidup-jokowi-prabowo.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/hidup-jokowi.mp3",
@@ -11880,7 +13659,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/hidup-jokowi-prabowo.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/hidup-mcm-apa-ni-guru.mp3",
@@ -11964,11 +13743,11 @@
    "file": "sound/hiyakkk.mp3",
    "kategori": "sound",
    "ukuran_kb": 17,
-   "dipakai": 0,
+   "dipakai": 1,
    "durasi_detik": 1.1,
    "deskripsi": "hiyakkk",
    "momen": "ketawa-ngeledek",
-   "rotasi": "belum-pernah-dipakai",
+   "rotasi": "sudah-1x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -12557,7 +14336,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/5-adegan-semua-ketawa.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/indian-remix-christmas.mp3",
@@ -12597,7 +14376,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/indian-song-meme.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/indihome-paket-phoenix.mp3",
@@ -13313,7 +15092,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/jojos-golden-wind.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/jokowi-dan-basuki.mp3",
@@ -13899,7 +15678,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/dry-fart.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/kentut_6Txp6Ml.mp3",
@@ -13913,7 +15692,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/dry-fart.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/kenut-prindapan.mp3",
@@ -13971,11 +15750,11 @@
    "file": "sound/kerja-bagus-ff.mp3",
    "kategori": "sound",
    "ukuran_kb": 18,
-   "dipakai": 1,
+   "dipakai": 2,
    "durasi_detik": 1.04,
    "deskripsi": "Kerja bagus ff",
    "momen": "ejek-kill-menang",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -14074,9 +15853,9 @@
   {
    "file": "sound/ketawa-jahat-milyhya.mp3",
    "kategori": "sound",
-   "ukuran_kb": 189,
+   "ukuran_kb": 190,
    "dipakai": 0,
-   "durasi_detik": 12.12,
+   "durasi_detik": 12.14,
    "deskripsi": "KETAWA JAHAT MILYHYA",
    "momen": "musik-atau-klip-panjang",
    "rotasi": "belum-pernah-dipakai",
@@ -14330,7 +16109,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/keyboard-sound-effect-typing.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/ki-kore.mp3",
@@ -14504,9 +16283,9 @@
   {
    "file": "sound/kobo-absen-bang.mp3",
    "kategori": "sound",
-   "ukuran_kb": 30,
+   "ukuran_kb": 31,
    "dipakai": 0,
-   "durasi_detik": 1.91,
+   "durasi_detik": 1.93,
    "deskripsi": "kobo absen bang",
    "momen": "ucapan-indo",
    "rotasi": "belum-pernah-dipakai",
@@ -15007,7 +16786,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/lego-breaking.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/leng-geleng-geleng.mp3",
@@ -15164,7 +16943,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/lagging-sfx.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/loh-awas.mp3",
@@ -15516,7 +17295,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/bus-honk-meme.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/magic-reveal-audio.mp3",
@@ -15621,7 +17400,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/anime-mambo.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/man-screaming-aaaah.mp3",
@@ -15679,11 +17458,11 @@
    "file": "sound/mantap.mp3",
    "kategori": "sound",
    "ukuran_kb": 49,
-   "dipakai": 1,
+   "dipakai": 2,
    "durasi_detik": 2.09,
    "deskripsi": "Mantap",
    "momen": "ejek-kill-menang",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -15895,7 +17674,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/biola-sedih.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/memento-mancing-mania_ymrKDvh.mp3",
@@ -16052,7 +17831,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/metal-gear-alert-sound-effect_XKoHReZ.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/metal-pipe-clang.mp3",
@@ -16066,7 +17845,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/besi.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/metal-pipe-falling-sound-effect.mp3",
@@ -16080,7 +17859,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/jixaw-metal-pipe-falling-sound.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/metal-pipe-sound.mp3",
@@ -16094,17 +17873,17 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/jixaw-metal-pipe-falling-sound.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/metal-pipe-vine-boom.mp3",
    "kategori": "sound",
    "ukuran_kb": 41,
-   "dipakai": 0,
+   "dipakai": 1,
    "durasi_detik": 2.64,
    "deskripsi": "METAL PIPE VINE BOOM",
    "momen": "boom-punchline",
-   "rotasi": "belum-pernah-dipakai",
+   "rotasi": "sudah-1x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -16212,7 +17991,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/hehe-michael-jackson.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/mickey-mouses-belt-slap-meme.mp3",
@@ -16400,11 +18179,11 @@
    "file": "sound/minecraft-water-splash-sound-effect.mp3",
    "kategori": "sound",
    "ukuran_kb": 60,
-   "dipakai": 0,
+   "dipakai": 1,
    "durasi_detik": 2.53,
    "deskripsi": "Minecraft water splash sound effect",
    "momen": "anime-game",
-   "rotasi": "belum-pernah-dipakai",
+   "rotasi": "sudah-1x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -16603,7 +18382,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/money-soundfx.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/mongraal-shing-shing-sound-for-twitch.mp3",
@@ -16734,7 +18513,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/bruh-sound-effect_WstdzdM.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/moving-stone.mp3",
@@ -16878,7 +18657,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/free-fire-musuh-terlihat.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/mwehehe-roblox.mp3",
@@ -17360,7 +19139,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/engineer_no01_1.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/no-no-wait-wait.mp3",
@@ -17465,7 +19244,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/notification_o14egLP.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/notifikasi-gopay.mp3",
@@ -17583,7 +19362,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/5-adegan-semua-ketawa.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/nyong-ketawa.mp3",
@@ -18624,7 +20403,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/perlahan-engkau-xxknjt.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/persona-5-real-notification.mp3",
@@ -18664,7 +20443,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/camera-flash-sound-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/piccolo-aura-farming.mp3",
@@ -19263,7 +21042,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/correct.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/quiz-salah.mp3",
@@ -19498,7 +21277,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/re-zero-respawn.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/reaction-pembohong_pnpQw6f.mp3",
@@ -19544,7 +21323,7 @@
    "kategori": "sound",
    "ukuran_kb": 102,
    "dipakai": 0,
-   "durasi_detik": 6.5,
+   "durasi_detik": 6.53,
    "deskripsi": "red circle meme",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
@@ -19724,30 +21503,30 @@
   {
    "file": "sound/rizz-sound-effect.mp3",
    "kategori": "sound",
-   "ukuran_kb": 76,
+   "ukuran_kb": 31,
    "dipakai": 0,
-   "durasi_detik": 1.93,
+   "durasi_detik": 1.96,
    "deskripsi": "rizz sound effect",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
    "sumber_label": "nama-file",
    "status": "diperbaiki",
    "kembar_dari": "sound/blush-rizz-sound-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/rizz-sounds.mp3",
    "kategori": "sound",
-   "ukuran_kb": 76,
+   "ukuran_kb": 31,
    "dipakai": 0,
-   "durasi_detik": 1.93,
+   "durasi_detik": 1.96,
    "deskripsi": "rizz sounds",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
    "sumber_label": "nama-file",
    "status": "diperbaiki",
    "kembar_dari": "sound/blush-rizz-sound-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/rizz-x-aura-farm.mp3",
@@ -19995,7 +21774,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/romanceeeeeeeeeee.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/ronaldo-siuu.mp3",
@@ -20165,7 +21944,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/sad-meow-song-meme-mp3.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/sad-violin_guTFcJc.mp3",
@@ -20348,7 +22127,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/huss-huss-huss_LEJDb5h.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/sari-roti.mp3",
@@ -21116,7 +22895,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/discord-boom.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/smth-inforamtion-6.mp3",
@@ -21130,7 +22909,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/discord-boom.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/snail-call-one-piece.mp3",
@@ -21326,7 +23105,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/perlahan-engkau-xxknjt.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/sound-effect-panik-gak-panik-lah-masa-enggak-256-kbps.mp3",
@@ -21541,7 +23320,7 @@
    "kategori": "sound",
    "ukuran_kb": 51,
    "dipakai": 0,
-   "durasi_detik": 3.24,
+   "durasi_detik": 3.26,
    "deskripsi": "Spongebob Bubble Transition",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
@@ -21587,7 +23366,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/sponge-bob-sad.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/spongebob-fog-horn.mp3",
@@ -21653,7 +23432,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/spongebob-walk.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/squeaky-clean.mp3",
@@ -21706,7 +23485,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/squidward-walk-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/squidward-walking.mp3",
@@ -21720,7 +23499,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/squidward-walk-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/starcasm-nyx-yandere-laugh_RTnF27y.mp3",
@@ -21933,9 +23712,9 @@
   {
    "file": "sound/suara-jarjit.mp3",
    "kategori": "sound",
-   "ukuran_kb": 49,
+   "ukuran_kb": 50,
    "dipakai": 0,
-   "durasi_detik": 3.14,
+   "durasi_detik": 3.17,
    "deskripsi": "suara jarjit",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
@@ -22020,7 +23799,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/kuntilanak.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/suara-telpon-mati.mp3",
@@ -22390,11 +24169,11 @@
    "file": "sound/tadaaa.mp3",
    "kategori": "sound",
    "ukuran_kb": 41,
-   "dipakai": 2,
+   "dipakai": 3,
    "durasi_detik": 2.59,
    "deskripsi": "Tadaaa!",
    "momen": "ketawa-ngeledek",
-   "rotasi": "sudah-2x",
+   "rotasi": "sudah-3x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -22476,7 +24255,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/tamatlah-sudah-kita-ke-comeback.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/tante-anaknya-nonton_xsF23zv.mp3",
@@ -22494,9 +24273,9 @@
   {
    "file": "sound/tapi-boong-hahaha.mp3",
    "kategori": "sound",
-   "ukuran_kb": 52,
+   "ukuran_kb": 53,
    "dipakai": 0,
-   "durasi_detik": 3.34,
+   "durasi_detik": 3.36,
    "deskripsi": "Tapi Boong hahaha",
    "momen": "ketawa-ngeledek",
    "rotasi": "belum-pernah-dipakai",
@@ -22507,16 +24286,16 @@
   {
    "file": "sound/tapi-boong-hahahaha.mp3",
    "kategori": "sound",
-   "ukuran_kb": 52,
+   "ukuran_kb": 53,
    "dipakai": 0,
-   "durasi_detik": 3.34,
+   "durasi_detik": 3.36,
    "deskripsi": "TAPI BOONG!!! HAHAHAHA",
    "momen": "ketawa-ngeledek",
    "rotasi": "belum-pernah-dipakai",
    "sumber_label": "nama-file",
    "status": "diperbaiki",
    "kembar_dari": "sound/tapi-boong-hahaha.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/tapi-kenapa-semua-dunia-mengencam-agus.mp3",
@@ -22885,9 +24664,9 @@
   {
    "file": "sound/the-rock-meme-sound-effect.mp3",
    "kategori": "sound",
-   "ukuran_kb": 58,
+   "ukuran_kb": 59,
    "dipakai": 0,
-   "durasi_detik": 3.71,
+   "durasi_detik": 3.74,
    "deskripsi": "the rock meme sound effect",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
@@ -22972,7 +24751,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/the-weekend-rizz.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/the-weeknd-rizzz.mp3",
@@ -22986,7 +24765,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/the-weekend-rizz.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/this-is-kiboy.mp3",
@@ -23143,7 +24922,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/aura-tiki-tiki.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/tiktok-core-sound-effect.mp3",
@@ -23170,7 +24949,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/core-sound-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/tiktok-negoro-angin.mp3",
@@ -23366,7 +25145,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/tmpq7mpzzl9 (1).mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/toing_ic7x6Wj.mp3",
@@ -23462,9 +25241,9 @@
   {
    "file": "sound/tolong_BPxrsyS.mp3",
    "kategori": "sound",
-   "ukuran_kb": 34,
+   "ukuran_kb": 23,
    "dipakai": 0,
-   "durasi_detik": 1.44,
+   "durasi_detik": 1.46,
    "deskripsi": "Tolong",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
@@ -23514,9 +25293,9 @@
   {
    "file": "sound/toothless-dance.mp3",
    "kategori": "sound",
-   "ukuran_kb": 285,
+   "ukuran_kb": 286,
    "dipakai": 0,
-   "durasi_detik": 18.26,
+   "durasi_detik": 18.29,
    "deskripsi": "Toothless Dance",
    "momen": "musik-atau-klip-panjang",
    "rotasi": "belum-pernah-dipakai",
@@ -23540,16 +25319,16 @@
   {
    "file": "sound/toto-follow.mp3",
    "kategori": "sound",
-   "ukuran_kb": 76,
+   "ukuran_kb": 31,
    "dipakai": 0,
-   "durasi_detik": 1.93,
+   "durasi_detik": 1.96,
    "deskripsi": "toto follow",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
    "sumber_label": "nama-file",
    "status": "diperbaiki",
    "kembar_dari": "sound/blush-rizz-sound-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/train-horn-long-and-bass.mp3",
@@ -23693,7 +25472,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/mlg-airhorn.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/truck-horn-pls.mp3",
@@ -23746,7 +25525,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/get-out-meme.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/tukang-tambal-ban.mp3",
@@ -23812,7 +25591,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/tuturu_1.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/tuturu_1_mduEcc3.mp3",
@@ -23826,17 +25605,17 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/tuturu_1.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/tv-error.mp3",
    "kategori": "sound",
    "ukuran_kb": 32,
-   "dipakai": 0,
+   "dipakai": 1,
    "durasi_detik": 1.33,
    "deskripsi": "Tv error",
    "momen": "notifikasi-ui",
-   "rotasi": "belum-pernah-dipakai",
+   "rotasi": "sudah-1x",
    "sumber_label": "nama-file",
    "status": "ok",
    "boleh_dipakai": true
@@ -24126,7 +25905,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/matrix-phonk.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/vestia-zeta-ah-jangan-dong.mp3",
@@ -24218,7 +25997,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/discord-boom.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/vine-boom-sound-effect-full.mp3",
@@ -24258,21 +26037,21 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/discord-boom.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/vine-boom.mp3",
    "kategori": "sound",
    "ukuran_kb": 21,
-   "dipakai": 9,
+   "dipakai": 19,
    "durasi_detik": 1.31,
    "deskripsi": "VINE BOOM SOUND",
    "momen": "boom-punchline",
-   "rotasi": "sudah-9x",
+   "rotasi": "sudah-19x",
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/discord-boom.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/vine-boom_YDQ8w79.mp3",
@@ -24312,7 +26091,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/dexter-meme.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/vn-cewe.mp3",
@@ -24508,14 +26287,14 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/duck-sound-meme.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/wega-jumpscare.mp3",
    "kategori": "sound",
-   "ukuran_kb": 143,
+   "ukuran_kb": 58,
    "dipakai": 0,
-   "durasi_detik": 3.66,
+   "durasi_detik": 3.68,
    "deskripsi": "Wega Jumpscare",
    "momen": "lain-lain",
    "rotasi": "belum-pernah-dipakai",
@@ -24600,7 +26379,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/what-bottom-text-meme-sanctuary-guardian-sound-effect-hd.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/what-despicable-me-text-ringtone.mp3",
@@ -24692,7 +26471,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/notification_o14egLP.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/whatsapp-notification-sound-meme.mp3",
@@ -24914,7 +26693,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/alamak-cantiknya.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/windah-horror-basudara.mp3",
@@ -24980,7 +26759,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/erro_5kzwjlL.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/windows-xp-critical-error-full-version.mp3",
@@ -25150,7 +26929,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/anime-wow-sound-effect.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/woi-woi-siapa-itu.mp3",
@@ -25255,7 +27034,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/whoosh-wind.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/woosh_CgcHxGh.mp3",
@@ -25399,7 +27178,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/quiz-salah.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/wtf-sound_AUXiDNl.mp3",
@@ -25855,7 +27634,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/yiipppeeee.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/yntkts-yo-ndak-tahu-kok-tanya-saya.mp3",
@@ -25921,7 +27700,7 @@
    "sumber_label": "nama-file",
    "status": "ok",
    "kembar_dari": "sound/yooooooooooooooooooooooooo_4.mp3",
-   "boleh_dipakai": false
+   "boleh_dipakai": true
   },
   {
    "file": "sound/yosha.mp3",
@@ -26145,1785 +27924,6 @@
    "boleh_dipakai": true
   },
   {
-   "file": "musik/musik-background-QKThr.mp3",
-   "kategori": "musik",
-   "ukuran_kb": 2197,
-   "dipakai": 1,
-   "momen": "musik-background",
-   "rotasi": "sudah-1x",
-   "sumber_label": "nama-file",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "musik/phonk-bed-162bpm-original.mp3",
-   "kategori": "musik",
-   "ukuran_kb": 1124,
-   "dipakai": 0,
-   "momen": "musik-background",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "nama-file",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-001.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 58,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-002.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 33,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-003.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 32,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-004.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 36,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-005.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 40,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-006.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 55,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/indo/stiker-indo-007.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 29,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-008.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 51,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-009.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 25,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/indo/stiker-indo-010.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 29,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/indo/stiker-indo-011.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 53,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/indo/stiker-indo-012.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 39,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-013.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 33,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/indo/stiker-indo-014.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 23,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-015.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 23,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/indo/stiker-indo-016.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 57,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/indo/stiker-indo-017.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 32,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-018.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 73,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-019.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 32,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-020.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 67,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-021.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 62,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-022.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 37,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-023.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 55,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-024.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 36,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-025.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 70,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-026.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 57,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-027.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 12,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/indo/stiker-indo-028.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 44,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-029.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 102,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-030.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 24,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-031.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 51,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-032.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 51,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-033.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 40,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-034.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 47,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/indo/stiker-indo-035.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 54,
-   "dipakai": 0,
-   "momen": "tunjuk",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-036.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 40,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-037.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 19,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-038.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 99,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-039.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 37,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-040.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 40,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-041.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 80,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/indo/stiker-indo-042.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 22,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-001.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 38,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-002.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 41,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-003.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 22,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-004.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 33,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-005.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 46,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-006.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 59,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-007.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 19,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-008.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 23,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-009.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 18,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-010.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 46,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-011.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 38,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-012.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 41,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-013.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 27,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-014.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 26,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-015.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 19,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-016.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 43,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-017.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 16,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-018.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 20,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-019.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 41,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-020.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 36,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-021.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 27,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-022.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 40,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-023.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 72,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-024.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 38,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-025.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 24,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-026.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 55,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-027.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 42,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-028.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 35,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-029.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 42,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-030.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 37,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-031.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 46,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-032.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 55,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-033.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 32,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-034.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 41,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-035.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 43,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-036.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 34,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-037.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 29,
-   "dipakai": 0,
-   "momen": "tunjuk",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-038.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 21,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-039.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 55,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-040.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 52,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-041.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 51,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-042.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 45,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/spongebob/stiker-spongebob-043.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 64,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/05bbbd83-39b4-4537-9e4c-6d3a72cb6840.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 14,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/1235fd1d-2af2-46be-ba7b-24a09914e439.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 14,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/25-08-2023-09-24-592syf6-sticker0.webp",
-   "kategori": "stiker",
-   "ukuran_kb": 11,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/263275f2-4219-4c64-9926-e1bfeadfe424.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 37,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/lama/31f541b9-61b1-4df7-8359-ff06dcbff1a0.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 42,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/370499cf8480bf30875ab6c787aefe50.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 45,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/69d87d13-67fc-4c56-874e-1720277739ca.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 30,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/lama/74ec567e-29d6-42f3-a5fc-3eafcfdb998a.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 68,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/CS-GO__Ngeri_Juga_Lo_Kids.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 7,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/Naruto_Orochimaru.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 10,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/Uni_bakwan.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 46,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/apa-coba.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 12,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/apakah-saya-peduli.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 51,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/c5891f06-b177-4a1a-a3cc-59727fb2980b.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 54,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/damn-bro.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 40,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "kembar_dari": "stiker/indo/stiker-indo-005.jpg",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/lama/e291fd10-2724-449b-8b52-ee79c09b40a4.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 30,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/ea-spongebob.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 38,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/f83651b1-a2ea-49fa-b36f-4783ef68c1d6.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 13,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/hati2-bang.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 24,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/lama/ijin-tampil.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 36,
-   "dipakai": 2,
-   "momen": "kill",
-   "rotasi": "sudah-2x",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "kembar_dari": "stiker/indo/stiker-indo-004.jpg",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/lama/images__1.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 19,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/images__2.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 24,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/images__4.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 29,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/images__5.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 30,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/lama/images__6.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 28,
-   "dipakai": 1,
-   "momen": "blokir",
-   "rotasi": "sudah-1x",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/lama/images__7.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 24,
-   "dipakai": 0,
-   "momen": "mati",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/images__8.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 17,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/jangan-dikasitau.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 55,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "kembar_dari": "stiker/indo/stiker-indo-006.jpg",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/lama/kucing.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 46,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/logikanya_dimana.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 40,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/mikir_kids_meme.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 31,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/nah-ini.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 57,
-   "dipakai": 1,
-   "momen": "kill",
-   "rotasi": "sudah-1x",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "kembar_dari": "stiker/indo/stiker-indo-026.jpg",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/lama/pura-pura_gak_liat.jpeg",
-   "kategori": "stiker",
-   "ukuran_kb": 34,
-   "dipakai": 0,
-   "momen": "tunjuk",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/survei-membuktikan.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 13,
-   "dipakai": 0,
-   "momen": "tunjuk",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/lama/verifikasi-selesai.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 32,
-   "dipakai": 1,
-   "momen": "netral",
-   "rotasi": "sudah-1x",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "kembar_dari": "stiker/indo/stiker-indo-003.jpg",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/lama/wo-ya-boleh.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 33,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "kembar_dari": "stiker/indo/stiker-indo-002.jpg",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/wa/stiker-wa-001.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 51,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "kembar_dari": "stiker/lama/apakah-saya-peduli.jpg",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/wa/stiker-wa-002.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 37,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-003.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 15,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-004.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 66,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-005.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 16,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-006.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 49,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-007.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 48,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-008.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 28,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-009.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 43,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-010.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 33,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-011.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 15,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-012.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 20,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-013.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 42,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-014.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 39,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-015.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 29,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-016.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 25,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-017.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 37,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-018.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 43,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-019.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 57,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-020.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 58,
-   "dipakai": 0,
-   "momen": "bingung",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-021.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 40,
-   "dipakai": 0,
-   "momen": "kaget",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-022.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 25,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/wa/stiker-wa-023.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 41,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-024.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 38,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "kembar_dari": "stiker/lama/ea-spongebob.jpg",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/wa/stiker-wa-025.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 30,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-026.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 48,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-027.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 28,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/wa/stiker-wa-028.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 18,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/wa/stiker-wa-029.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 25,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-030.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 33,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/wa/stiker-wa-031.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 27,
-   "dipakai": 0,
-   "momen": "netral",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-032.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 12,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/wa/stiker-wa-033.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 82,
-   "dipakai": 0,
-   "momen": "sakit",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-034.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 42,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-035.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 37,
-   "dipakai": 0,
-   "momen": "kill",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-036.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 37,
-   "dipakai": 0,
-   "momen": "blokir",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "diblokir",
-   "boleh_dipakai": false
-  },
-  {
-   "file": "stiker/wa/stiker-wa-037.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 44,
-   "dipakai": 0,
-   "momen": "menang",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
-   "file": "stiker/wa/stiker-wa-038.jpg",
-   "kategori": "stiker",
-   "ukuran_kb": 27,
-   "dipakai": 0,
-   "momen": "ketawa",
-   "rotasi": "belum-pernah-dipakai",
-   "sumber_label": "dilihat",
-   "status": "ok",
-   "boleh_dipakai": true
-  },
-  {
    "file": "overlay/01-cartoon-explosion-boom.png",
    "kategori": "overlay",
    "ukuran_kb": 48,
@@ -27938,9 +27938,9 @@
    "file": "overlay/02-smoke-puff.png",
    "kategori": "overlay",
    "ukuran_kb": 13,
-   "dipakai": 1,
+   "dipakai": 2,
    "momen": "transisi",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -27960,9 +27960,9 @@
    "file": "overlay/04-sparks-burst.png",
    "kategori": "overlay",
    "ukuran_kb": 28,
-   "dipakai": 1,
+   "dipakai": 2,
    "momen": "netral",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -27971,9 +27971,9 @@
    "file": "overlay/05-confetti-burst.png",
    "kategori": "overlay",
    "ukuran_kb": 31,
-   "dipakai": 1,
+   "dipakai": 2,
    "momen": "menang",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -27993,9 +27993,9 @@
    "file": "overlay/07-screen-crack.png",
    "kategori": "overlay",
    "ukuran_kb": 32,
-   "dipakai": 1,
+   "dipakai": 2,
    "momen": "transisi",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true
@@ -28015,9 +28015,9 @@
    "file": "overlay/09-red-arrow.png",
    "kategori": "overlay",
    "ukuran_kb": 10,
-   "dipakai": 1,
+   "dipakai": 2,
    "momen": "tunjuk",
-   "rotasi": "sudah-1x",
+   "rotasi": "sudah-2x",
    "sumber_label": "dilihat",
    "status": "ok",
    "boleh_dipakai": true

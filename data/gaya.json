@@ -266,5 +266,29 @@
     5
    ]
   ]
- }
+ },
+ "efek_overlay": true,
+ "filter_warna": {
+  "_info": "filter warna gameplay ala CanCut, dipilih acak tiap video dari 'daftar'. 'polos' = tanpa filter. Pilihan lain: duo_ungu, duo_hijau, delapan_puluhan, disposable, inframerah, koran_lama, emas_hitam (lihat FILTERS di engine/render.py)",
+  "pakai": true,
+  "daftar": [
+   "polos",
+   "polos",
+   "hangat",
+   "dingin",
+   "bioskop"
+  ]
+ },
+ "caption_per_kata": true,
+ "teks_per_kata": true,
+ "potong_ikuti_ketukan": true,
+ "tunjuk_otomatis": true,
+ "tunjuk_teks": [
+  "*korban",
+  "*gak sadar",
+  "*sini",
+  "*liat nih"
+ ],
+ "tunjuk_maks": 2,
+ "musik_tambahan": true
 }
