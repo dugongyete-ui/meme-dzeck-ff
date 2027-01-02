@@ -18,6 +18,7 @@ def haluskan(x, ms=60):  # rata-rata bergerak, menghilangkan patahan volume
 def load(p, ss=0, d=None):
     c = ["ffmpeg", "-v", "quiet", "-ss", str(ss), "-i", p] + (["-t", str(d)] if d else []) + ["-vn", "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"]
     return np.frombuffer(subprocess.run(c, capture_output=True).stdout, np.float32).reshape(-1, 2).copy()
+if __name__ != "__main__": raise SystemExit("audio.py dijalankan langsung: python3 engine/audio.py video/<nama>")
 p = Project(sys.argv[1]); N = int(round(p.total * SR))
 def add(bus, x, at, g=1.0):
     i = int(round(at * SR))
@@ -65,7 +66,8 @@ for name, ref, gain, maxd in p.cfg["SOUNDS"]:
         j = max(0, int(at * SR) - turun); e = min(N, j + len(env))
         if e > j: duck[j:e] = np.minimum(duck[j:e], env[:e - j])
 M = p.cfg["MUSIC"]
-mus = load(asset(M), 0, p.total); mus = np.pad(mus, ((0, max(0, N - len(mus))), (0, 0)))[:N]
+mus = load(asset(M))                                   # musik diulang kalau lebih pendek dari video (tidak hening di belakang)
+mus = np.tile(mus, (int(np.ceil(N / max(1, len(mus)))), 1))[:N] if len(mus) else np.zeros((N, 2), np.float32)
 rms = lambda x: float(np.sqrt((x[np.abs(x).max(1) > .003] ** 2).mean()))
 mus *= VOL["musik"] / rms(mus); game *= VOL["suara_game"] / rms(game)
 fi = min(N, int(VOL["fade_musik_awal"] * SR)); fo = min(N, int(VOL["fade_musik_akhir"] * SR))
