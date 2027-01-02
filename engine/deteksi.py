@@ -48,6 +48,9 @@ def deteksi(video, langkah=3):
             if banner and ev[-1][1] in ("knock", "kill"): ev[-1] = [ev[-1][0], jenis, teks]
         else: ev.append([f, jenis, teks])
         terakhir = f
+    if not any(e[1] == "kill" for e in ev):        # tidak ada satu pun lambang kill di rekaman ini = game menampilkan
+        for e in ev:                                # lambang yang sama untuk semua takedown (mode tanpa knock), hitung kill
+            if e[1] == "knock": e[1] = "kill"
     for k in range(1, len(hp)):
         f = kena[k][0]
         if hp[k] > 60 and hp[k - 1] <= 60 and all(abs(f - e[0]) > fps for e in ev if e[1] == "sakit"): ev.append([f, "sakit", None])

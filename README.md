@@ -11,6 +11,10 @@ Bicara dengan pemilik dalam Bahasa Indonesia informal yang sederhana, tanpa isti
 - Tanpa watermark/outro pembuat referensi. Tanpa label nama pemain di awal.
 - Semua bahan boleh dipakai, termasuk stiker tokoh politik dan yang berkata kasar (tidak ada blokir; ini meme). Hanya file rusak yang dilewati.
 - Pastikan kill/knock diambil dari nomor frame asli, jangan dikira-kira.
+- Deteksi otomatis: `python3 -c "import sys; sys.path.insert(0,'engine'); import deteksi, json; json.dump(deteksi.deteksi('video/video-XX/gameplay.mp4'), open('video/video-XX/momen.json','w'))"`
+  membaca lambang HUD (knock, kill, double/triple/quadra, team wipe), bar HP merah (sakit), dan HUD hilang di akhir (mati).
+  Kalau di satu rekaman tidak ada satu pun lambang kill (game menampilkan lambang yang sama untuk semua takedown),
+  semua lambang itu dihitung kill, jadi jumlah momen cocok dengan kill di layar hasil.
 
 ## Isi
     engine/        render.py (gambar), audio.py (suara), cari_momen.py, font/

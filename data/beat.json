@@ -33,5 +33,10 @@
   "bpm": 120.2,
   "offset": 0.279,
   "period": 0.4992
+ },
+ "british-music.mp3": {
+  "bpm": 178.2,
+  "offset": 0.255,
+  "period": 0.3367
  }
 }
