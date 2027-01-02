@@ -204,9 +204,6 @@ def buat(momen, judul, sub="", seed=1, fps=30, musik=None, sebelum=None, sesudah
                 ST.append(dict(at=ev + "+0.04", file=pilih("efek", besar_efek), pos=(.5, .46), w=820, dur=.5, masuk="pop", keluar="pudar"))
         if G.get("efek_kecil", True) and kecil and jenis == "knock" and rnd.random() < .4:   # bintang pusing / asap / tinta
             ST.append(dict(at=ev + "+0.06", file=pilih("efek-kecil", kecil), pos=(.5, .46), w=700, dur=.5, masuk="pop", keluar="pudar"))
-        PH = G.get("penghitung") or {}
-        if PH.get("pakai", True) and jenis in ("knock", "kill", "multi", "wipe"):                       # penghitung di pojok
-            FX.append(("counter", ev, dict(jenis="knock" if jenis == "knock" else "kill", label="KNOCK" if jenis == "knock" else "KILL", x=PH.get("x", .86), y=PH.get("y", .17))))
         SND.append((pilih(jenis + "s", suara_pool(S, jenis, besar)), ev, 1.1 if besar else .9, 1.2))
         if teks:                                            # teks besar hanya kalau diminta
             FX.append(("text", ev + "+0.15", dict(lines=[teks], size=150, dur=.9, y=.78, per_kata=len(teks.split()) > 1 and G.get("teks_per_kata", True))))

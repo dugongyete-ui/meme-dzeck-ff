@@ -63,7 +63,6 @@ Tabel lengkap teknik referensi vs engine: [docs/KESESUAIAN-REFERENSI.md](docs/KE
 | `efek_kecil` | Bintang pusing / asap / tinta muncul sebentar di momen knock. |
 | `stiker_potong`, `stiker_outline` | Latar polos stiker dibuang supaya jadi potongan bebas, dengan garis putih di pinggir (ala stiker chibi referensi v5). |
 | `kamera_jatuh` | Layar turun dan miring saat pemain kena/roboh (referensi v2 & v5). |
-| `penghitung` | Penghitung KILL / KNOCK di pojok kanan atas, bertambah tiap momen. |
 | `loading` (`pakai`, `peluang`, `dtk`, `caption`) | Adegan "loading" ala referensi v2: gambar masuk bergantian dari samping, kartu, bilah progres. |
 | `split_awal` | Adegan gameplay pertama jadi split-screen: meme di bawah + caption (referensi v5). |
 | `judul_bars` | Bilah hitam atas-bawah saat judul (referensi video 22). |

@@ -57,7 +57,7 @@ def buat(vdir, momen=None, judul=None, sub=None, karakter=None, kartu=None, penu
     FX, ST, SND = [], [], [(pilih("judul", suara_pool(S, "judul")), "seg:judul+0.55", .9, 2.0)]
     if G.get("judul_bars", True): FX.append(("bars", "seg:judul", dict(dur=G["judul_dtk"], h=.07)))       # bilah hitam di judul (ref 22)
     if (G.get("bingkai") or {}).get("pakai"): FX.append(("bingkai", 0.0, dict(dur=1e9, **{k: v for k, v in G["bingkai"].items() if k not in ("_info", "pakai")})))
-    kecil = _pool().get("efek", {}).get("kecil") or []; PH = G.get("penghitung") or {}; SA = G.get("split_awal") or {}
+    kecil = _pool().get("efek", {}).get("kecil") or []; SA = G.get("split_awal") or {}
     n = dict(g=0, r=0, t=0)
     def game(pts, masuk=None):
         if pts[-1][0] - pts[0][0] < .25: return
@@ -143,8 +143,6 @@ def buat(vdir, momen=None, judul=None, sub=None, karakter=None, kartu=None, penu
                 FX.append(("jatuh", ev + "+0.05", dict(dur=G["kamera_jatuh"].get("dur", 1.3), arah=-1 if i % 2 else 1)))
         if G.get("efek_kecil", True) and kecil and jenis == "knock" and rnd.random() < .4:   # bintang pusing / asap / tinta
             ST.append(dict(at=ev + "+0.06", file=pilih("efek-kecil", kecil), pos=(.5, .46), w=700, dur=.5, masuk="pop", keluar="pudar"))
-        if PH.get("pakai", True) and jenis in ("knock", "kill", "multi", "wipe"):                       # penghitung di pojok
-            FX.append(("counter", ev, dict(jenis="knock" if jenis == "knock" else "kill", label="KNOCK" if jenis == "knock" else "KILL", x=PH.get("x", .86), y=PH.get("y", .17))))
             SND.append((pilih("sakit", suara_pool(S, "sakit")), ev, .8, 1.2)); continue
         besar = jenis in ("multi", "wipe")
         if jenis in G["goyang"]["jenis"]: FX.append(("shake", ev, dict(amp=24)))

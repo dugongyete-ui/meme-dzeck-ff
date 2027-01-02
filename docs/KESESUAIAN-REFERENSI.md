@@ -30,7 +30,7 @@ Kolom "Sejak": `lama` = sudah ada sebelumnya, `2027-01-01` / `2027-01-02` = dita
 | Stiker diam/getar halus, keluar 1-2 frame (626 kejadian) | `anim.py` (`getar`, `potong`) | 2027-01-01 |
 | Stiker potongan tanpa latar + garis putih (chibi v5) | `stiker_potong`, `stiker_outline` (latar polos dibuang) | 2027-01-02 |
 | GIF bergerak sebagai stiker | `media()` membaca semua frame GIF | lama |
-| Penghitung kill/knock di pojok (video 13, 16, 23) | efek `counter` (`penghitung`) | 2027-01-02 |
+| Penghitung kill/knock di pojok (video 13, 16, 23) | pernah dibuat, dihapus atas permintaan pemilik (2027-01-02) | - |
 | Combo 2X / 3X (ref 23) | teks combo di kedua direktur | sutradara: 2027-01-02 |
 | Bingkai HUD bertema (video 22) | efek `bingkai` (`bingkai`, nonaktif default) | 2027-01-02 |
 | Reaksi wajah kecil di atas gameplay (ref 20) | `kamera_reaksi` | lama |
