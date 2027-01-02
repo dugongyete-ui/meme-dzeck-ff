@@ -46,4 +46,6 @@ Prioritas meme FF: 3, 1, 2.
    atau dipaksa dari config: `buat(..., filter="bioskop")`.
 5. Subtitle kata per kata: teks momen & caption klip muncul kata demi kata (`caption_per_kata`, `teks_per_kata`
    di data/gaya.json; opsi `per_kata=True` pada efek text dan adegan insert).
-Masih belum ada: 3 (background removal stiker) dan 4 (auto color antar adegan).
+Masih belum ada: 4 (auto color antar adegan).
+3. Background removal stiker (2026-01-02): latar polos stiker dibuang saat dimuat (`potong_latar` di
+   engine/render.py, sakelar `stiker_potong`), plus garis putih di pinggir potongan (`stiker_outline`).

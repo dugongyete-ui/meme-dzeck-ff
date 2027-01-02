@@ -38,6 +38,22 @@ def asset(p):
 
 # ------------------------------------------------------------------ aset
 MEDIA = {}
+POTONG_LATAR = [False]        # diset Project dari config STIKER_POTONG: latar polos stiker (putih/warna satu) dibuang
+def potong_latar(fr):
+    """Buang latar polos stiker (contoh: karakter di atas putih) supaya jadi potongan bebas tanpa kotak.
+    Hanya latar yang seragam di tepi dan tersambung ke tepi yang dibuang; teks/gambar di dalam tetap."""
+    rgb = fr[..., :3].astype(np.float32)
+    tepi = np.concatenate([rgb[0], rgb[-1], rgb[:, 0], rgb[:, -1]]); warna = np.median(tepi, 0)
+    if tepi.std(0).mean() > 30 or fr[..., 3].min() < 250: return fr        # tepi tidak polos / sudah transparan
+    jarak = np.sqrt(((rgb - warna) ** 2).sum(-1))
+    n, lab = cv2.connectedComponents((jarak < 28).astype(np.uint8), connectivity=4)
+    if n < 2: return fr
+    sentuh = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    if not sentuh: return fr
+    latar = np.isin(lab, list(sentuh)); out = fr.copy()
+    out[..., 3] = np.where(latar, np.clip((jarak - 28) / 26, 0, 1) * 255, fr[..., 3])
+    return out
+
 def media(path, limit=10.0):
     """gambar / GIF / video -> (daftar frame RGBA, durasi tiap frame)"""
     if path in MEDIA: return MEDIA[path]
@@ -54,6 +70,7 @@ def media(path, limit=10.0):
             im.seek(i)
             fr.append(np.array(im.convert("RGBA"))); du.append(max(im.info.get("duration", 100), 20) / 1000)
             if sum(du) > limit: break
+        if POTONG_LATAR[0] and path.startswith("stiker/") and len(fr) == 1: fr[0] = potong_latar(fr[0])
     MEDIA[path] = (fr, np.cumsum(du))
     return MEDIA[path]
 
@@ -61,8 +78,12 @@ def media_at(path, t):
     fr, cum = media(path)
     return fr[min(len(fr) - 1, int(np.searchsorted(cum, t % cum[-1], side="right")))]
 
-def make_card(rgba, w):
-    """kartu premultiplied RGBA float; gambar transparan dipakai sebagai potongan bebas"""
+def make_card(rgba, w, outline=0):
+    """kartu premultiplied RGBA float; gambar transparan dipakai sebagai potongan bebas.
+    outline > 0: garis putih mengelilingi potongan (ala stiker chibi referensi v5)"""
+    if outline and rgba[..., 3].min() <= 250:
+        a = cv2.dilate((rgba[..., 3] > 40).astype(np.uint8) * 255, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * outline + 1,) * 2))
+        rgba = rgba.copy(); sel = a > rgba[..., 3]; rgba[sel] = (255, 255, 255, 255)
     h = max(2, int(round(rgba.shape[0] * w / rgba.shape[1])))
     if h > H * .62: h = int(H * .62); w = int(round(rgba.shape[1] * h / rgba.shape[0]))
     im = cv2.resize(rgba, (w, h), interpolation=cv2.INTER_CUBIC).astype(np.float32)
@@ -149,6 +170,7 @@ class Project:
         self.work = os.environ.get("WORK") or f"{self.dir}/build"; os.makedirs(self.work, exist_ok=True)
         cap = cv2.VideoCapture(self.src); self.nsrc = int(cap.get(7)); self.srcfps = cap.get(5)
         self.FILT = FILTERS.get(self.cfg.get("FILTER"), FILTERS["polos"])
+        POTONG_LATAR[0] = bool(self.cfg.get("STIKER_POTONG", False)); self.outline = int(self.cfg.get("STIKER_OUTLINE", 0))
         self.grid = None                             # ketukan musik (engine/beat.py): ujung adegan non-gameplay diajakan ke ketukan
         if self.cfg.get("BEAT") and self.cfg.get("MUSIC"):
             try:
@@ -172,9 +194,9 @@ class Project:
         self.total = t
         self.games = [s for s in self.TL if s["type"] in ("game", "split")]
         self.EV = {k: v / self.srcfps for k, v in self.cfg["EVENTS"].items()}
-        self.FX = {k: [] for k in ("flash", "shake", "punch", "squash", "red", "bars", "spot", "circle", "burst", "text", "klon", "abu", "putar", "hijau")}
+        self.FX = {k: [] for k in ("flash", "shake", "punch", "squash", "red", "bars", "spot", "circle", "burst", "text", "klon", "abu", "putar", "hijau", "jatuh", "counter", "bingkai")}
         self.STICK = []
-        self.build_fx(); self.PREV = {}; self.reader = None; self.cache = {}
+        self.build_fx(); self.PREV = {}; self.reader = None; self.cache = {}; self.cache_badge = {}
 
     @staticmethod
     def speed_at(pts, s):
@@ -273,6 +295,11 @@ class Project:
             if 0 <= u < .55:
                 o = e.get("a", .2) * math.exp(-u * 6) * math.sin(2 * math.pi * 3.9 * u) * smooth((.55 - u) / .15)
                 sy *= 1 - o * 1.25; sx *= 1 + o * .55
+        for e in self.FX["jatuh"]:               # kamera jatuh: layar turun & miring seolah pemain roboh (knock/mati)
+            u = t - e["t"]; dur = e.get("dur", 1.3)
+            if 0 <= u < dur:
+                k = smooth(u / .22) * smooth((dur - u) / .45); sisi = e.get("arah", 1)
+                dy += H * .16 * k; dx += sisi * W * .03 * k; ang += sisi * e.get("miring", 7.0) * k; z *= 1 - .05 * k
         return z, cx, cy, dx, dy, ang, sx, sy
 
     @staticmethod
@@ -305,8 +332,8 @@ class Project:
             prev = self.stick_state(st, max(st["t0"], t - 1 / FPS))[:5]
             fr, cum = media(st["file"])
             i = 0 if len(fr) == 1 else min(len(fr) - 1, int(np.searchsorted(cum, (t - st["t0"]) % cum[-1], side="right")))
-            key = (st["file"], i, st["w"])
-            if key not in self.cache_cards: self.cache_cards[key] = make_card(fr[i], st["w"])
+            key = (st["file"], i, st["w"], st.get("outline", self.outline))
+            if key not in self.cache_cards: self.cache_cards[key] = make_card(fr[i], st["w"], st.get("outline", self.outline))
             dist = math.hypot(x - prev[0], y - prev[1]) + abs(sx - prev[2]) * st["w"]
             blit(img, self.cache_cards[key], x, y, sx, sy, ang, al, prev, int(clamp(dist / 9, 2, 12)))
     cache_cards = {}
@@ -431,7 +458,7 @@ class Project:
                  p, p, it.get("ang", 0) + 1.5 * math.sin(n * 2.1 + j), smooth(v / .12))
         p = smooth((u - c.get("putih", 0)) / .3)
         blit(img, c["main"], W / 2, H * .76 + (1 - p) * 300)
-        blit(img, c["sub"], W / 2, H * .935 + (1 - p) * 320)
+        blit(img, c["sub"], W / 2, H * c.get("geser", .935) + (1 - p) * 320)
         hold = c.get("putih", 0)
         return img + (255 - img) * (1 - smooth((u - hold) / .25 if hold else u / .8))
 
@@ -479,6 +506,47 @@ class Project:
             off = int(H * k * k); out = under.copy()
             if off < H: out[off:] = img[:H - off]
             img = cv2.blur(out, (1, 1 + 2 * int(30 * math.sin(math.pi * k))))
+        return img
+
+    def loading(self, seg, u):
+        """adegan 'loading' ala referensi v2 (f184-255): latar gameplay gelap-buram, caption besar,
+        gambar masuk satu per satu bergantian dari kiri/kanan, kartu nama naik dari bawah, bilah progres."""
+        if "bg" not in seg:
+            b = self.src_frame(seg.get("src", 0.0)); seg["bg"] = (cv2.GaussianBlur(b, (0, 0), 18) * .42).astype(np.float32)
+            seg["cap"] = text_card([seg["caption"]], 62, 7); seg["kartu"] = text_card(seg.get("kartu", ["LOADING..."]), 54, 6)
+        img = seg["bg"].copy(); d = seg["dur"]
+        for j, it in enumerate(seg.get("items", [])):
+            v = u - .12 - j * .26
+            if v < 0: continue
+            p = 1 - (1 - smooth(v / .34)) ** 3; sisi = -1 if j % 2 == 0 else 1
+            x = it["pos"][0] * W + sisi * (1 - p) * W * .75; y = it["pos"][1] * H
+            card = make_card(media_at(it["file"], v), it["w"])
+            blit(img, card, x, y, 1, 1, sisi * 22 * (1 - p), smooth(v / .14))
+        v = u - seg.get("kartu_dtk", 1.0)
+        if v > 0:
+            p = back_out(clamp(v / .38), 1.6); kotak = np.zeros((150, 470, 4), np.float32); kotak[..., :3] = 22; kotak[..., 3] = 225
+            blit(img, kotak, W / 2, H * .83 + (1 - p) * 320, 1, 1, 0, p); blit(img, seg["kartu"], W / 2, H * .83 + (1 - p) * 320, 1, 1, 0, p)
+        bw = int(W * .46 * clamp(u / d)); bar = np.zeros((16, max(2, bw), 4), np.float32); bar[..., :3] = (255, 215, 0); bar[..., 3] = 255
+        blit(img, bar, W / 2 - W * .23 + bw / 2, H * .905, 1, 1, 0, smooth(u / .2))
+        blit(img, seg["cap"], W / 2, H * .955, 1, 1, 0, smooth(u / .25))
+        return img
+
+    def overlay_fx(self, img, t):
+        """penghitung kill di pojok (efek 'counter') dan bingkai bertema (efek 'bingkai')"""
+        if self.FX["counter"]:
+            y = H * self.FX["counter"][0].get("y", .17)
+            for jenis in dict.fromkeys(e["jenis"] for e in self.FX["counter"] if e["t"] <= t):
+                ev = [e for e in self.FX["counter"] if e["jenis"] == jenis and e["t"] <= t]; e = ev[-1]; n = len(ev); u = t - e["t"]
+                if (jenis, n) not in self.cache_badge:
+                    teks = text_card([f"{e.get('label', 'KILL')} {n}"], 46, 6, fill=tuple(e.get("warna", (255, 215, 0))))
+                    kotak = np.zeros((teks.shape[0] + 20, teks.shape[1] + 44, 4), np.float32); kotak[..., :3] = 20 * .85; kotak[..., 3] = 215
+                    self.cache_badge[(jenis, n)] = kotak + np.pad(teks, ((10, 10), (22, 22), (0, 0)))
+                p = 1 + .28 * math.exp(-u * 7) * math.sin(u * 26) if u < .5 else 1
+                blit(img, self.cache_badge[(jenis, n)], W * e.get("x", .86), y, p, p, 0, 1); y += self.cache_badge[(jenis, n)].shape[0] + 8
+        for e in self.FX["bingkai"]:
+            if e["t"] <= t < e["t"] + e.get("dur", 1e9):
+                tebal = int(H * e.get("tebal", .012)); warna = tuple(e.get("warna", (255, 40, 40)))
+                img[:tebal] = warna; img[-tebal:] = warna; img[:, :tebal] = warna; img[:, -tebal:] = warna
         return img
 
     def klon(self, img, t):
@@ -569,10 +637,14 @@ class Project:
             z = 1.0 + .06 * u / max(seg["dur"], .01)
             g = cv2.warpAffine(g, np.float32([[z, 0, (1 - z) * W / 2], [0, z, (1 - z) * hb / 2]]), (W, hb), borderMode=cv2.BORDER_REFLECT)
             img[H - hb:] = cv2.GaussianBlur(g, (0, 0), 2.2)
+            if seg.get("caption"):                    # caption kecil di bawah klip meme (ref v5 "*sedang menyepam")
+                if "capc" not in seg: seg["capc"] = text_card([seg["caption"]], 50, 6)
+                blit(img, seg["capc"], W / 2, H * .965, 1, 1, 0, smooth(u / .3))
             img = self.color_fx(img, t)
-        if ty == "title": return np.clip(self.title(seg, u), 0, 255).astype(np.uint8)
+        if ty == "title": img = self.title(seg, u)                 # judul tetap lewat jalur efek (bilah hitam, dll.)
         nxt = self.TL[idx + 1] if idx + 1 < len(self.TL) else {}
-        if ty == "game":
+        if ty == "title": pass
+        elif ty == "game":
             img = self.apply_camera(self.src_frame(float(seg["map"][min(i, len(seg["map"]) - 1)])), t)
             if self.FILT is not FILTERS["polos"]: img = self.FILT(img.astype(np.float32), t)      # filter warna gameplay
             for e in self.FX["flash"]:               # buram menumpuk menjelang kill
@@ -604,8 +676,10 @@ class Project:
         elif ty == "polaroid": img = self.polaroid(seg, u)
         elif ty == "insert": img = self.color_fx(self.insert(seg, u), t)
         elif ty == "kartu": img = self.color_fx(self.kartu(seg, u), t)
+        elif ty == "loading": img = self.loading(seg, u)
         img = np.ascontiguousarray(img, np.float32)
         img = self.text_fx(img, t)
+        img = self.overlay_fx(img, t)
         for e in self.FX["burst"]:
             v = t - e["t"]
             if 0 <= v < e["dur"]: img = cv2.GaussianBlur(img, (0, 0), .1 + 7 * (1 - smooth(v / e["dur"])))

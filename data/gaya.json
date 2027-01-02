@@ -230,7 +230,8 @@
    "melar": 10,
    "naik": 8,
    "jatuh": 7,
-   "balik": 5
+   "balik": 5,
+   "koin": 6
   },
   "keluar": {
    "potong": 34,
@@ -263,8 +264,8 @@
  },
  "efek_overlay": true,
  "filter_warna": {
-  "_info": "filter warna gameplay ala CanCut, dipilih acak tiap video dari 'daftar'. 'polos' = tanpa filter. Pilihan lain: duo_ungu, duo_hijau, delapan_puluhan, disposable, inframerah, koran_lama, emas_hitam (lihat FILTERS di engine/render.py)",
-  "pakai": true,
+  "_info": "filter warna gameplay ala CanCut, dipilih acak tiap video dari 'daftar'. 'polos' = tanpa filter. Pilihan lain: duo_ungu, duo_hijau, delapan_puluhan, disposable, inframerah, koran_lama, emas_hitam (lihat FILTERS di engine/render.py). NONAKTIF secara default karena pemilik ingin warna asli; aktifkan dengan pakai=true.",
+  "pakai": false,
   "daftar": [
    "polos"
   ]
@@ -291,5 +292,57 @@
   "game_saat_klip": 0.2,
   "fade_musik_awal": 0.5,
   "fade_musik_akhir": 2.0
- }
+ },
+ "stiker_potong": true,
+ "stiker_outline": 6,
+ "kamera_jatuh": {
+  "_info": "layar turun & miring saat pemain roboh (ref v2 f424-470, v5)",
+  "jenis": [
+   "sakit",
+   "mati"
+  ],
+  "dur": 1.3
+ },
+ "penghitung": {
+  "_info": "penghitung kill/knock di pojok kanan atas (ref video 13/16/23)",
+  "pakai": true,
+  "x": 0.86,
+  "y": 0.17
+ },
+ "loading": {
+  "_info": "adegan loading ala ref v2 f184-255: gambar masuk bergantian dari samping + kartu + bilah progres",
+  "pakai": true,
+  "peluang": 0.6,
+  "dtk": 2.4,
+  "jumlah": 4,
+  "caption": [
+   "*lagi loading coy",
+   "*sabar bang",
+   "*connect ke server dulu",
+   "*tunggu, Bentar NYET",
+   "*map masih dimuat"
+  ]
+ },
+ "bingkai": {
+  "_info": "bingkai warna mengelilingi layar (ref video 22)",
+  "pakai": false,
+  "tebal": 0.012,
+  "warna": [
+   255,
+   40,
+   40
+  ]
+ },
+ "judul_bars": true,
+ "split_awal": {
+  "_info": "adegan gameplay pertama jadi split-screen: meme di bawah + caption (ref v5 '*sedang menyepam')",
+  "pakai": true,
+  "frac": 0.42,
+  "caption": [
+   "*sedang menyepam",
+   "*chatSend dulu",
+   "*salam dulu bang"
+  ]
+ },
+ "efek_kecil": true
 }

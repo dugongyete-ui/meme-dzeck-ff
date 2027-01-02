@@ -133,7 +133,15 @@ def buat(momen, judul, sub="", seed=1, fps=30, musik=None, sebelum=None, sesudah
         if grup and t - sebelum <= grup[-1][-1][1] + sesudah + .6: grup[-1].append((i, t, jenis))
         else: grup.append([(i, t, jenis)])
     TL = [dict(type="title", name="judul", dur=G["judul_dtk"]), dict(type="black", name="jeda", dur=G["hitam_dtk"])]
+    LD = G.get("loading") or {}
+    if LD.get("pakai") and rnd.random() < LD.get("peluang", .5):          # adegan loading ala ref v2 (f184-255)
+        posisi = [(.22, .36), (.78, .34), (.25, .60), (.75, .58)]; sumber = pool().get("judul") or M["judul"]["stiker"]
+        TL.append(dict(type="loading", name="loading", dur=LD.get("dtk", 2.4), src=momen[0][0] / fps, caption=rnd.choice(LD.get("caption") or ["*loading"]),
+                       kartu=[judul[0] if judul else "LOADING..."], items=[dict(file=pilih("loading-stiker", sumber), pos=posisi[j % 4], w=300) for j in range(min(LD.get("jumlah", 4), 4))]))
     FX, ST, SND = [], [], [(pilih("judul", suara_pool(S, "judul")), "seg:judul+0.16", .9, 1.2)]
+    if G.get("judul_bars", True): FX.append(("bars", "seg:judul", dict(dur=G["judul_dtk"], h=.07)))       # bilah hitam di judul (ref 22)
+    if (G.get("bingkai") or {}).get("pakai"): FX.append(("bingkai", 0.0, dict(dur=1e9, **{k: v for k, v in G["bingkai"].items() if k not in ("_info", "pakai")})))
+    kecil = pool().get("efek", {}).get("kecil") or []; besar_efek = pool().get("efek", {}).get("besar") or []
     ujung = 0.0; nr = nt = 0
     for g, isi in enumerate(grup):
         a = max(ujung, isi[0][1] - sebelum); pts = [(a, G["cepat_awal"])]
@@ -167,7 +175,13 @@ def buat(momen, judul, sub="", seed=1, fps=30, musik=None, sebelum=None, sesudah
             kiri = [q for q in sisa if q[0] < c - .05] + [(c, 1.0)]
             TL.append(dict(type="game", name=f"g{g}b{bagian}", pts=kiri, tin=pilih("tin", G["masuk_gameplay"])))
             klip({jenis}); sisa = [(c, 1.0)] + [q for q in sisa if q[0] > c + .05]; bagian += 1
-        TL.append(dict(type="game", name=f"g{g}", pts=sisa, tin=pilih("tin", G["masuk_gameplay"])))
+        SA = G.get("split_awal") or {}; rsplit = reaksi_pool(M, "awal")
+        if g == 0 and SA.get("pakai") and rsplit:                           # adegan pertama = split-screen meme (ref v5)
+            sf, _, _ = pilih("r-split", rsplit)
+            TL.append(dict(type="split", name=f"g{g}", pts=sisa, tin=pilih("tin", G["masuk_gameplay"]), file=sf, ss=puncak(sf, 3.0),
+                           frac=SA.get("frac", .42), caption=rnd.choice(SA.get("caption") or ["*sedang menyepam"])))
+        else:
+            TL.append(dict(type="game", name=f"g{g}", pts=sisa, tin=pilih("tin", G["masuk_gameplay"])))
         if g < len(grup) - 1 and (g % G["klip_antar_adegan_tiap"] == 0 or {j for *_, j in isi} & {"wipe", "sakit"}): klip({j for *_, j in isi})
     mati = next((f / fps for f, j, _ in reversed(momen) if j == "mati"), momen[-1][0] / fps)
     akhir = dict(M["penutup"]); akhir["teks"] = rnd.choice(akhir.get("teks_lain") or [akhir["teks"]])
@@ -180,12 +194,19 @@ def buat(momen, judul, sub="", seed=1, fps=30, musik=None, sebelum=None, sesudah
         ev = f"ev:m{i}"; t = f / fps; m = M[jenis]; besar = jenis in ("multi", "wipe", "mati")
         if jenis in ("sakit", "mati"):
             FX += [("abu" if jenis == "sakit" else "red", ev, dict(dur=1.1) if jenis == "sakit" else dict(a=.65, tau=.5)), ("shake", ev, dict(amp=24, dur=.5))]
+            if jenis in G.get("kamera_jatuh", {}).get("jenis", ["sakit", "mati"]):       # layar turun & miring (ref v2/v5)
+                FX.append(("jatuh", ev + "+0.05", dict(dur=G["kamera_jatuh"].get("dur", 1.3), arah=-1 if i % 2 else 1)))
         else:
             FX += [("flash", ev, dict(a=G["kilat"]["besar" if besar else "biasa"], pre=True)), ("shake", ev, dict(amp=32 if besar else 18)),
                    ("punch", ev, dict(z=.4 if besar else .22, x=.5, y=.45, hold=.2, out=.45))]
             if besar: FX.append(("squash", ev, dict(a=.18)))
-            if besar and jenis != "mati" and G.get("efek_overlay", True) and pool().get("efek", {}).get("besar"):
-                ST.append(dict(at=ev + "+0.04", file=pilih("efek", pool()["efek"]["besar"]), pos=(.5, .46), w=820, dur=.5, masuk="pop", keluar="pudar"))
+            if besar and jenis != "mati" and G.get("efek_overlay", True) and besar_efek:
+                ST.append(dict(at=ev + "+0.04", file=pilih("efek", besar_efek), pos=(.5, .46), w=820, dur=.5, masuk="pop", keluar="pudar"))
+        if G.get("efek_kecil", True) and kecil and jenis == "knock" and rnd.random() < .4:   # bintang pusing / asap / tinta
+            ST.append(dict(at=ev + "+0.06", file=pilih("efek-kecil", kecil), pos=(.5, .46), w=700, dur=.5, masuk="pop", keluar="pudar"))
+        PH = G.get("penghitung") or {}
+        if PH.get("pakai", True) and jenis in ("knock", "kill", "multi", "wipe"):                       # penghitung di pojok
+            FX.append(("counter", ev, dict(jenis="knock" if jenis == "knock" else "kill", label="KNOCK" if jenis == "knock" else "KILL", x=PH.get("x", .86), y=PH.get("y", .17))))
         SND.append((pilih(jenis + "s", suara_pool(S, jenis, besar)), ev, 1.1 if besar else .9, 1.2))
         if teks:                                            # teks besar hanya kalau diminta
             FX.append(("text", ev + "+0.15", dict(lines=[teks], size=150, dur=.9, y=.78, per_kata=len(teks.split()) > 1 and G.get("teks_per_kata", True))))
@@ -210,8 +231,8 @@ def buat(momen, judul, sub="", seed=1, fps=30, musik=None, sebelum=None, sesudah
             FX.append(("text", f"ev:m{i}+0.25", dict(lines=[f"{combo}X", "COMBO"], size=90, dur=.9, x=.82, y=.42, color=warna[min(combo - 2, 2)])))
             SND.append(("ding-sound-effect_1", f"ev:m{i}+0.25", .5, .8))
     J = pool().get("judul") or M["judul"]["stiker"]; a, b = rnd.sample(J, 2)
-    TITLE = dict(bg_src=next((f / fps for f, j, _ in momen if j == "multi"), momen[0][0] / fps), text=judul, size=150, sub_text=sub,
+    TITLE = dict(geser=.89 if G.get("judul_bars", True) else .935, bg_src=next((f / fps for f, j, _ in momen if j == "multi"), momen[0][0] / fps), text=judul, size=150, sub_text=sub,
                  items=[dict(file=a, pos=(.22, .30), w=340, ang=-8, delay=.12), dict(file=b, pos=(.78, .28), w=340, ang=8, delay=.24),
                         dict(file="overlay/10-red-circle.png", pos=(.45, .50), w=300, delay=.4), dict(file="overlay/09-red-arrow.png", pos=(.62, .37), w=210, ang=15, delay=.55)])
     return dict(GAMEPLAY="gameplay.mp4", MUSIC=musik, EVENTS=EV, TIMELINE=TL, EFFECTS=FX, STICKERS=ST, SOUNDS=SND, TITLE=TITLE,
-                FILTER=FILTER, BEAT=G.get("potong_ikuti_ketukan", True))
+                FILTER=FILTER, BEAT=G.get("potong_ikuti_ketukan", True), STIKER_POTONG=G.get("stiker_potong", True), STIKER_OUTLINE=G.get("stiker_outline", 0))

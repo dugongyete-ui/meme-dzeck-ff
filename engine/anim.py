@@ -21,6 +21,9 @@ def m_putar(s, p):  _scale(s, .1 + .9 * _out(p)); s["ang"] += 360 * (1 - _out(p)
 def m_melar(s, p):  _scale(s, .2 + .8 * _bo(p, 2.2), 1.2 - .2 * _sm(p))
 def m_balik(s, p):  _scale(s, max(.04, _bo(p, 1.6)), 1); s["al"] *= _sm(p * 4)
 def m_hantam(s, p): _scale(s, 2.6 - 1.6 * _out(p)); s["al"] *= _sm(p * 2.5); s["ang"] += 8 * math.sin(p * 9) * (1 - p)
+def m_koin(s, p):    # item pop-up ala game: meluncur dari kanan sambil berputar (lebar flip 3D), lalu memantul sedikit
+    e = _out(p); s["x"] += (1 - e) * W * .42; s["sx"] *= max(.06, abs(math.cos(math.pi * (1 - e) * 1.5))); s["ang"] += 18 * (1 - e)
+    _scale(s, 1 + .22 * math.sin(math.pi * _c((p - .55) / .45)) if p > .55 else 1)
 
 # ---------- KELUAR (p: 0 = masih utuh, 1 = hilang)
 def k_pudar(s, p):   s["al"] *= 1 - _sm(p); _scale(s, 1 - .08 * p)
@@ -33,7 +36,7 @@ def k_gepeng(s, p):  _scale(s, 1 + .8 * p, max(.02, 1 - p * p)); s["al"] *= 1 - 
 def k_balik(s, p):   _scale(s, max(.03, 1 - _sm(p)), 1); s["al"] *= 1 - _sm(p * 2 - 1)
 def k_potong(s, p):  s["al"] *= 0.0 if p > .25 else 1.0          # hilang seketika (1-2 frame), paling umum di referensi
 
-MASUK = dict(geser=m_geser, pop=m_pop, naik=m_naik, jatuh=m_jatuh, lempar=m_lempar, putar=m_putar, melar=m_melar, balik=m_balik, hantam=m_hantam)
+MASUK = dict(geser=m_geser, pop=m_pop, naik=m_naik, jatuh=m_jatuh, lempar=m_lempar, putar=m_putar, melar=m_melar, balik=m_balik, hantam=m_hantam, koin=m_koin)
 KELUAR = dict(pudar=k_pudar, jatuh=k_jatuh, geser=k_geser, kecil=k_kecil, putar=k_putar, terbang=k_terbang, gepeng=k_gepeng, balik=k_balik, potong=k_potong)
 # Diukur dari 27 video referensi (tools/ukur_animasi.py -> docs/ANALISIS-ANIMASI.md):
 # masuk median 4 frame (0,13 dtk); keluar 1-2 frame. Sebelumnya .32/.26 dtk = 2,5x terlalu lambat.

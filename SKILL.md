@@ -20,6 +20,7 @@ Bicara dengan pemilik dalam Bahasa Indonesia santai. Output 1280x960 30 fps + ve
 - `data/pool.json`: SEMUA bahan (2185), dibuat `tools/buat_pool.py`. Engine memilih lewat `Gilir` di `engine/otomatis.py`: yang belum pernah dipakai lebih dulu.
 - `data/gaya.json`: semua sakelar gaya (filter warna, potongan ikut ketukan, caption kata per kata, tunjuk otomatis, musik tambahan, overlay). Daftar kuncinya di README.
 - `engine/beat.py`: tempo musik; `engine/musuh.py`: cari posisi musuh untuk momen tunjuk.
+- `docs/KESESUAIAN-REFERENSI.md`: tabel teknik video referensi vs engine (apa yang sudah & belum ada).
 - `data/mood.json`: daftar kecil (caption klip, teks, penutup); bahan dari sini hanya dipakai kalau pool kosong.
 - `tools/demo.py`: bikin ulang folder `demo/` (lihat `demo/PANDUAN.md`).
 - Config lama (gaya manual) tetap bisa dipakai.

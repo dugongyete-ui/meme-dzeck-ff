@@ -51,30 +51,39 @@ Ubah config.py lalu render ulang: hapus dulu `video/video-02/build/` (potongan l
 - `otomatis.buat` dan `sutradara.buat` sama-sama mengambil stiker, sound, dan klip dari pool ini.
 
 ## Fitur otomatis (sakelar di data/gaya.json)
+Tabel lengkap teknik referensi vs engine: [docs/KESESUAIAN-REFERENSI.md](docs/KESESUAIAN-REFERENSI.md).
 | Kunci | Kalau true |
 |---|---|
 | `potong_ikuti_ketukan` | Ujung adegan judul/jeda/klip reaksi/kartu/foto jatuh di ketukan musik (tempo musik dideteksi otomatis, `engine/beat.py`). |
-| `filter_warna` (`pakai`, `daftar`) | Gameplay diberi filter warna acak tiap video: hangat, dingin, bioskop, dll. `polos` = tanpa filter. Semua resep: `FILTERS` di `engine/render.py`. |
+| `filter_warna` (`pakai`, `daftar`) | Gameplay diberi filter warna acak tiap video (hangat, dingin, bioskop, dll.). **Nonaktif secara default: warna gameplay asli.** Aktifkan dengan `pakai: true`. Semua resep: `FILTERS` di `engine/render.py`. |
 | `caption_per_kata`, `teks_per_kata` | Caption klip dan teks besar muncul kata demi kata dengan hentakan. |
 | `tunjuk_otomatis` (+ `tunjuk_teks`, `tunjuk_maks`) | Musuh dicari otomatis di frame kill/knock (`engine/musuh.py`: nama merah; kalau tidak kelihatan, pakai tengah layar) lalu dilingkari. Tetap bisa ditulis tangan lewat `tunjuk=[(frame, x, y, "teks")]`. |
 | `musik_tambahan` | Kira-kira separuh video memakai lagu tambahan dari pool (`musik_lagu`); sisanya 2 lagu andalan. Musik pendek kini diulang, tidak hening. |
 | `efek_overlay` | Overlay ledakan/kilat/api muncul sebentar di momen multi/wipe. |
+| `efek_kecil` | Bintang pusing / asap / tinta muncul sebentar di momen knock. |
+| `stiker_potong`, `stiker_outline` | Latar polos stiker dibuang supaya jadi potongan bebas, dengan garis putih di pinggir (ala stiker chibi referensi v5). |
+| `kamera_jatuh` | Layar turun dan miring saat pemain kena/roboh (referensi v2 & v5). |
+| `penghitung` | Penghitung KILL / KNOCK di pojok kanan atas, bertambah tiap momen. |
+| `loading` (`pakai`, `peluang`, `dtk`, `caption`) | Adegan "loading" ala referensi v2: gambar masuk bergantian dari samping, kartu, bilah progres. |
+| `split_awal` | Adegan gameplay pertama jadi split-screen: meme di bawah + caption (referensi v5). |
+| `judul_bars` | Bilah hitam atas-bawah saat judul (referensi video 22). |
+| `bingkai` | Bingkai warna mengelilingi layar (referensi video 22). Nonaktif default. |
 
 Dari config juga bisa: `buat(..., filter="bioskop")` untuk memaksa satu filter.
 Setelah build, `tools/qa.py` otomatis membandingkan angka gaya hasil render (potongan/menit, % kilat, % hitam, % goyang)
 dengan video di `referensi/`, lalu mengecek rasio, fps, loudness, dan ukuran versi WA. Yang melenceng ditandai `PERINGATAN` / `di luar rentang`.
 
 ## Jenis di config
-Adegan: title, black, game (pts = detik sumber dan kecepatan), insert (GIF/MP4/gambar, opsi caption="teks bawah"), freeze (gambar diam), kartu (teks animasi; opsi rays=True sunburst berputar, exit="spin" keluar berputar).
+Adegan: title, black, loading (ala ref v2), game (pts = detik sumber dan kecepatan), insert (GIF/MP4/gambar, opsi caption="teks bawah"), freeze (gambar diam), kartu (teks animasi; opsi rays=True sunburst berputar, exit="spin" keluar berputar).
 Masuk adegan: tin = zoom/flash/whip; xin = dissolve/red/push/flash/mosaic (blok pixel)/glitch (blok putih kelap-kelip)/shatter (sobekan merah, cocok untuk kartu)/wash (dip ke putih); tout = flash/wave; xout = detik. Adegan split = gameplay atas + klip meme blur bawah (frac = porsi bawah).
 Efek: flash, shake, punch, squash, red, bars (gepeng), spot (sorot musuh), circle (lingkaran+panah+perbesaran), text (teks besar hantaman ala "PEGAL"; opsi lines, size, dur, y).
-Stiker: melar, pop, lempar, naik, koin, samping (meluncur dari sisi terdekat).
+Stiker: melar, pop, lempar, naik, koin (item pop-up berputar dari kanan), samping/geser, jatuh, putar, balik, hantam.
 Resep tiap referensi ada di docs/AUDIT-REFERENSI*.md; audit referensi "SKORP MODE" terbaru = docs/AUDIT-REFERENSI-V4.md.
 
 ## Keterbatasan yang jujur
 - Sound dipilih dari nama file; belum pernah didengar oleh pembuat edit. Minta pemilik cek.
 - Klip reaksi video bersuara masih sedikit; sebagian selingan memakai GIF kecil (agak buram di layar penuh).
-- Belum ada stiker potongan tangan/tinju tanpa latar seperti referensi.
+- Stiker berlatar polos kini dipotong latarnya (`stiker_potong`); stiker meme berlatar penuh tetap tampil sebagai kotak bergaris putih.
 - Frame sumber 960x720 dibesarkan ke 1280x960.
 
 ## Bahan tidak ikut di repo ini
